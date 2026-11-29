@@ -1,5 +1,3 @@
-{:created 1795654550184, :description "Idiomatic Clojure wrapper over the official Datadog java-dogstatsd-client (DogStatsD metrics, events, service checks).", :group_name "net.clojars.savya", :jar_name "dogstatsd", :version "0.6.1"}
-{:created 1795654647459, :description "PostgreSQL helpers for Clojure: environment- and .pgpass-aware connection specs, HikariCP pooling, and next.jdbc type coercion for JSON/JSONB, arrays, inet and enums. PostGIS support lives in the psql-clj-gis companion.", :group_name "net.clojars.savya", :jar_name "psql-clj", :version "2.4.7"}
 {:created 1795654662034, :description "AWS RDS/Aurora IAM authentication for psql-clj: build a db-spec whose password is a short-lived RDS IAM auth token.", :group_name "net.clojars.savya", :jar_name "psql-clj-aws", :version "3.0.6"}
 {:created 1795655192740, :description "Expose local services to the internet in one line of code: instant public HTTPS URLs with automatic TLS, through NAT and firewalls, no signup. Webhook-friendly ngrok-style reverse tunnel, with SDKs in 20 languages and a single-binary Go server.", :group_name "dev.ggcode", :jar_name "etunnel-clj", :version "1.7.49"}
 {:created 1795655582565, :description "Idiomatic Clojure wrapper over the official OpenAI Java SDK.", :group_name "net.clojars.savya", :jar_name "openai-clj", :version "0.53.0"}
@@ -254,3 +252,5 @@
 {:created 1795937707723, :description "Konserve RocksDB Backend", :group_name "org.replikativ", :jar_name "konserve-rocksdb", :version "0.2.25"}
 {:created 1795938044385, :description "Durable cross-platform key-value store protocol with core.async.", :group_name "org.replikativ", :jar_name "konserve", :version "0.9.408"}
 {:created 1795939280215, :description nil, :group_name "org.replikativ", :jar_name "pg-datahike", :version "0.1.458"}
+{:created 1795939494068, :description "Core utils library for Clojure/Script", :group_name "com.taoensso", :jar_name "encore", :version "3.173.0"}
+{:created 1795941762723, :description "Konserve DynamoDB Backend", :group_name "org.replikativ", :jar_name "konserve-dynamodb", :version "0.1.36"}
