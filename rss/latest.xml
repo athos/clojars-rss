@@ -4,41 +4,62 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Sun, 29 Nov 2026 01:02:31 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 02:02:47 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/io.github.imitelis/schemallic/versions/0.9.4</guid>
+    <title>[io.github.imitelis/schemallic &quot;0.9.4&quot;]</title>
+    <link>https://clojars.org/io.github.imitelis/schemallic/versions/0.9.4</link>
+    <description>schemallic = schema + malli + pydantic</description>
+    <pubDate>Sun, 29 Nov 2026 01:30:49 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/io.github.pfeodrippe/bomsom-viz/versions/0.1.0-SNAPSHOT</guid>
     <title>[io.github.pfeodrippe/bomsom-viz &quot;0.1.0-SNAPSHOT&quot;]</title>
     <link>https://clojars.org/io.github.pfeodrippe/bomsom-viz/versions/0.1.0-SNAPSHOT</link>
     <description>bomsom&#39;s cards for the cards window: the server, its levels, a scope, a spectrum and the synths with their controls, drawn every frame.</description>
-    <pubDate>Sun, 29 Nov 2026 00:44:17 +0000</pubDate>
+    <pubDate>Sun, 29 Nov 2026 01:23:52 +0000</pubDate>
   </item>
   <item>
     <guid>https://clojars.org/io.github.pfeodrippe/bomsom/versions/0.1.0-SNAPSHOT</guid>
     <title>[io.github.pfeodrippe/bomsom &quot;0.1.0-SNAPSHOT&quot;]</title>
     <link>https://clojars.org/io.github.pfeodrippe/bomsom/versions/0.1.0-SNAPSHOT</link>
     <description>Sound from jank: SuperCollider&#39;s server in the process (supercollider-sys), driven from the REPL.</description>
-    <pubDate>Sun, 29 Nov 2026 00:44:08 +0000</pubDate>
+    <pubDate>Sun, 29 Nov 2026 01:23:43 +0000</pubDate>
   </item>
   <item>
     <guid>https://clojars.org/io.github.pfeodrippe/cards/versions/0.1.0-SNAPSHOT</guid>
     <title>[io.github.pfeodrippe/cards &quot;0.1.0-SNAPSHOT&quot;]</title>
     <link>https://clojars.org/io.github.pfeodrippe/cards/versions/0.1.0-SNAPSHOT</link>
     <description>A window of cards (Dear ImGui) following a jank REPL: each evaluation drawn by what its value is.</description>
-    <pubDate>Sun, 29 Nov 2026 00:43:58 +0000</pubDate>
+    <pubDate>Sun, 29 Nov 2026 01:23:33 +0000</pubDate>
   </item>
   <item>
     <guid>https://clojars.org/io.github.pfeodrippe/jankifier/versions/0.1.0-SNAPSHOT</guid>
     <title>[io.github.pfeodrippe/jankifier &quot;0.1.0-SNAPSHOT&quot;]</title>
     <link>https://clojars.org/io.github.pfeodrippe/jankifier/versions/0.1.0-SNAPSHOT</link>
     <description>Utils for writing more jank than C++.</description>
-    <pubDate>Sun, 29 Nov 2026 00:43:49 +0000</pubDate>
+    <pubDate>Sun, 29 Nov 2026 01:23:24 +0000</pubDate>
   </item>
   <item>
     <guid>https://clojars.org/io.github.pfeodrippe/supercollider-sys/versions/0.1.0-SNAPSHOT</guid>
     <title>[io.github.pfeodrippe/supercollider-sys &quot;0.1.0-SNAPSHOT&quot;]</title>
     <link>https://clojars.org/io.github.pfeodrippe/supercollider-sys/versions/0.1.0-SNAPSHOT</link>
     <description>SuperCollider&#39;s server as a library (libscsynth), its UGen plugins and its C API, and its language (sclang), for jank.</description>
-    <pubDate>Sun, 29 Nov 2026 00:43:39 +0000</pubDate>
+    <pubDate>Sun, 29 Nov 2026 01:23:14 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/ansatz-lean-jvm/versions/0.2.681</guid>
+    <title>[org.replikativ/ansatz-lean-jvm &quot;0.2.681&quot;]</title>
+    <link>https://clojars.org/org.replikativ/ansatz-lean-jvm/versions/0.2.681</link>
+    <description>Optional Ansatz Lean JVM interpreter runtime</description>
+    <pubDate>Sun, 29 Nov 2026 01:12:01 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/ansatz/versions/0.2.681</guid>
+    <title>[org.replikativ/ansatz &quot;0.2.681&quot;]</title>
+    <link>https://clojars.org/org.replikativ/ansatz/versions/0.2.681</link>
+    <description>Verified Clojure via Lean 4 Mathlib — write Clojure, prove it correct</description>
+    <pubDate>Sun, 29 Nov 2026 01:11:40 +0000</pubDate>
   </item>
   <item>
     <guid>https://clojars.org/org.replikativ/ansatz-lean-jvm/versions/0.2.680</guid>
@@ -1775,27 +1796,6 @@
     <link>https://clojars.org/org.replikativ/datahike/versions/0.8.1950</link>
     <description>A durable datalog implementation adaptable for distribution.</description>
     <pubDate>Wed, 25 Nov 2026 20:46:47 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.clj-commons/slingshot/versions/0.14.24</guid>
-    <title>[org.clj-commons/slingshot &quot;0.14.24&quot;]</title>
-    <link>https://clojars.org/org.clj-commons/slingshot/versions/0.14.24</link>
-    <description>Enhanced throw, try, leveraging Clojure&#39;s capabilities.</description>
-    <pubDate>Wed, 25 Nov 2026 20:34:16 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/dev.ggcode/etunnel-clj/versions/1.7.45</guid>
-    <title>[dev.ggcode/etunnel-clj &quot;1.7.45&quot;]</title>
-    <link>https://clojars.org/dev.ggcode/etunnel-clj/versions/1.7.45</link>
-    <description>Expose local services to the internet in one line of code: instant public HTTPS URLs with automatic TLS, through NAT and firewalls, no signup. Webhook-friendly ngrok-style reverse tunnel, with SDKs in 20 languages and a single-binary Go server.</description>
-    <pubDate>Wed, 25 Nov 2026 20:13:29 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.clj-commons/slingshot/versions/0.13.23</guid>
-    <title>[org.clj-commons/slingshot &quot;0.13.23&quot;]</title>
-    <link>https://clojars.org/org.clj-commons/slingshot/versions/0.13.23</link>
-    <description>Enhanced throw, try, leveraging Clojure&#39;s capabilities.</description>
-    <pubDate>Wed, 25 Nov 2026 19:57:34 +0000</pubDate>
   </item>
   </channel>
 </rss>
