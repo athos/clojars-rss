@@ -1,14 +1,3 @@
-{:created 1795655582565, :description "Idiomatic Clojure wrapper over the official OpenAI Java SDK.", :group_name "net.clojars.savya", :jar_name "openai-clj", :version "0.53.0"}
-{:created 1795655645074, :description "Idiomatic Clojure wrapper over the official Anthropic Java SDK", :group_name "net.clojars.savya", :jar_name "anthropic-clj", :version "0.53.0"}
-{:created 1795655933597, :description "Frame change audit utilities", :group_name "net.clojars.yanyuzz", :jar_name "live-frame-audit", :version "0.1.0"}
-{:created 1795655959229, :description "Statement reconciliation utilities", :group_name "net.clojars.yanyuzz", :jar_name "bank-statement-check", :version "0.1.0"}
-{:created 1795655970066, :description "Pixel comparison utilities", :group_name "net.clojars.yanyuzz", :jar_name "image-pixel-compare", :version "0.1.0"}
-{:created 1795658864253, :description "svar — answer in Swedish. Type-safe LLM output for Clojure, inspired by BAML. Schemaless JSON parsing, token counting, guardrails, and agentic reasoning loops.", :group_name "com.blockether", :jar_name "svar", :version "0.7.250"}
-{:created 1795659624656, :description nil, :group_name "org.replikativ", :jar_name "pg-datahike", :version "0.1.428"}
-{:created 1795661460346, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.1951"}
-{:created 1795661510489, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.1951"}
-{:created 1795666553058, :description "Expose local services to the internet in one line of code: instant public HTTPS URLs with automatic TLS, through NAT and firewalls, no signup. Webhook-friendly ngrok-style reverse tunnel, with SDKs in 20 languages and a single-binary Go server.", :group_name "dev.ggcode", :jar_name "etunnel-clj", :version "1.7.50"}
-{:created 1795674921613, :description "The latest Telegram Bot API specification and client lib for Clojure-based apps.", :group_name "com.github.marksto", :jar_name "clj-tg-bot-api", :version "1.4.347"}
 {:created 1795674927000, :description "Optional tooling for receiving Telegram Bot API updates with `clj-tg-bot-api`.", :group_name "com.github.marksto", :jar_name "clj-tg-bot-api.updates", :version "1.4.347"}
 {:created 1795681925374, :description "Verified Clojure via Lean 4 Mathlib — write Clojure, prove it correct", :group_name "org.replikativ", :jar_name "ansatz", :version "0.2.658"}
 {:created 1795681949170, :description "Optional Ansatz Lean JVM interpreter runtime", :group_name "org.replikativ", :jar_name "ansatz-lean-jvm", :version "0.2.658"}
@@ -254,3 +243,14 @@
 {:created 1795941762723, :description "Konserve DynamoDB Backend", :group_name "org.replikativ", :jar_name "konserve-dynamodb", :version "0.1.36"}
 {:created 1795945018458, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.1963"}
 {:created 1795945068510, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.1963"}
+{:created 1795950762045, :description "Core utils library for Clojure/Script", :group_name "com.taoensso", :jar_name "encore", :version "3.172.2"}
+{:created 1795952882397, :description "Clojure/Script library for making MCP servers and clients", :group_name "io.github.plumce", :jar_name "plumcp.core", :version "0.4.0-alpha2"}
+{:created 1795952918422, :description "Auth module for PluMCP", :group_name "io.github.plumce", :jar_name "plumcp.core-auth", :version "0.4.0-alpha2"}
+{:created 1795952950724, :description "Dev module for PluMCP", :group_name "io.github.plumce", :jar_name "plumcp.core-dev", :version "0.4.0-alpha2"}
+{:created 1795953012170, :description "JSON (charred library) module for PluMCP", :group_name "io.github.plumce", :jar_name "plumcp.core-json-charred", :version "0.4.0-alpha2"}
+{:created 1795953040424, :description "Verified Clojure via Lean 4 Mathlib — write Clojure, prove it correct", :group_name "org.replikativ", :jar_name "ansatz", :version "0.2.684"}
+{:created 1795953060357, :description "JSON (cheshire library) module for PluMCP", :group_name "io.github.plumce", :jar_name "plumcp.core-json-cheshire", :version "0.4.0-alpha2"}
+{:created 1795953065553, :description "Optional Ansatz Lean JVM interpreter runtime", :group_name "org.replikativ", :jar_name "ansatz-lean-jvm", :version "0.2.684"}
+{:created 1795953101254, :description "JSON (clojure/data.json library) module for PluMCP", :group_name "io.github.plumce", :jar_name "plumcp.core-json-datajson", :version "0.4.0-alpha2"}
+{:created 1795953136503, :description "JSON (jsonista library) module for PluMCP", :group_name "io.github.plumce", :jar_name "plumcp.core-json-jsonista", :version "0.4.0-alpha2"}
+{:created 1795953174318, :description "YAML module for PluMCP", :group_name "io.github.plumce", :jar_name "plumcp.core-yaml", :version "0.4.0-alpha2"}
