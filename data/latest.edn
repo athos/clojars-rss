@@ -1,15 +1,3 @@
-{:created 1795651439616, :description "Write and prove functions in Lean 4, run them on the JVM from Clojure.", :group_name "io.github.conao3", :jar_name "leanfran", :version "0.13.3"}
-{:created 1795654429507, :description "DuckDB type coercion and helpers for Clojure over next.jdbc: LIST, STRUCT, MAP, and more.", :group_name "net.clojars.savya", :jar_name "duckdb-clj", :version "0.9.3"}
-{:created 1795654521639, :description nil, :group_name "net.clojars.savya", :jar_name "buddy-auth", :version "6.0.1"}
-{:created 1795654550184, :description "Idiomatic Clojure wrapper over the official Datadog java-dogstatsd-client (DogStatsD metrics, events, service checks).", :group_name "net.clojars.savya", :jar_name "dogstatsd", :version "0.6.1"}
-{:created 1795654647459, :description "PostgreSQL helpers for Clojure: environment- and .pgpass-aware connection specs, HikariCP pooling, and next.jdbc type coercion for JSON/JSONB, arrays, inet and enums. PostGIS support lives in the psql-clj-gis companion.", :group_name "net.clojars.savya", :jar_name "psql-clj", :version "2.4.7"}
-{:created 1795654662034, :description "AWS RDS/Aurora IAM authentication for psql-clj: build a db-spec whose password is a short-lived RDS IAM auth token.", :group_name "net.clojars.savya", :jar_name "psql-clj-aws", :version "3.0.6"}
-{:created 1795655192740, :description "Expose local services to the internet in one line of code: instant public HTTPS URLs with automatic TLS, through NAT and firewalls, no signup. Webhook-friendly ngrok-style reverse tunnel, with SDKs in 20 languages and a single-binary Go server.", :group_name "dev.ggcode", :jar_name "etunnel-clj", :version "1.7.49"}
-{:created 1795655582565, :description "Idiomatic Clojure wrapper over the official OpenAI Java SDK.", :group_name "net.clojars.savya", :jar_name "openai-clj", :version "0.53.0"}
-{:created 1795655645074, :description "Idiomatic Clojure wrapper over the official Anthropic Java SDK", :group_name "net.clojars.savya", :jar_name "anthropic-clj", :version "0.53.0"}
-{:created 1795655933597, :description "Frame change audit utilities", :group_name "net.clojars.yanyuzz", :jar_name "live-frame-audit", :version "0.1.0"}
-{:created 1795655959229, :description "Statement reconciliation utilities", :group_name "net.clojars.yanyuzz", :jar_name "bank-statement-check", :version "0.1.0"}
-{:created 1795655970066, :description "Pixel comparison utilities", :group_name "net.clojars.yanyuzz", :jar_name "image-pixel-compare", :version "0.1.0"}
 {:created 1795658864253, :description "svar — answer in Swedish. Type-safe LLM output for Clojure, inspired by BAML. Schemaless JSON parsing, token counting, guardrails, and agentic reasoning loops.", :group_name "com.blockether", :jar_name "svar", :version "0.7.250"}
 {:created 1795659624656, :description nil, :group_name "org.replikativ", :jar_name "pg-datahike", :version "0.1.428"}
 {:created 1795661460346, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.1951"}
@@ -254,3 +242,15 @@
 {:created 1795928769417, :description "Kafka's favorite sister", :group_name "com.joshuadavey", :jar_name "ottla", :version "0.7.0"}
 {:created 1795930083756, :description "A synchronization layer for konserve key-value stores", :group_name "org.replikativ", :jar_name "konserve-sync", :version "0.1.42"}
 {:created 1795930417864, :description "Durable cross-platform key-value store protocol with core.async.", :group_name "org.replikativ", :jar_name "konserve", :version "0.9.406"}
+{:created 1795932421043, :description nil, :group_name "org.replikativ", :jar_name "pg-datahike", :version "0.1.456"}
+{:created 1795932753757, :description "Durable cross-platform key-value store protocol with core.async.", :group_name "org.replikativ", :jar_name "konserve", :version "0.9.407"}
+{:created 1795933339965, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-test", :version "0.5.4"}
+{:created 1795933633280, :description "A personalized song gift with their name in the chorus, written from your story. Clojure brief validator and deep-link builder for personalized-song-gift.com.", :group_name "io.github.hanshs474", :jar_name "personalized-song-gift", :version "0.1.0"}
+{:created 1795933932599, :description "Verified Clojure via Lean 4 Mathlib — write Clojure, prove it correct", :group_name "org.replikativ", :jar_name "ansatz", :version "0.2.683"}
+{:created 1795933993622, :description "Optional Ansatz Lean JVM interpreter runtime", :group_name "org.replikativ", :jar_name "ansatz-lean-jvm", :version "0.2.683"}
+{:created 1795934889627, :description "A generic JDBC backend for konserve.", :group_name "org.replikativ", :jar_name "konserve-jdbc", :version "0.2.103"}
+{:created 1795934893979, :description "Konserve Redis Backend", :group_name "org.replikativ", :jar_name "konserve-redis", :version "0.1.30"}
+{:created 1795935088983, :description "Konserve GCS Backend", :group_name "org.replikativ", :jar_name "konserve-gcs", :version "0.1.22"}
+{:created 1795935264303, :description "Konserve DynamoDB Backend", :group_name "org.replikativ", :jar_name "konserve-dynamodb", :version "0.1.35"}
+{:created 1795935438508, :description "Konserve RocksDB Backend", :group_name "org.replikativ", :jar_name "konserve-rocksdb", :version "0.2.24"}
+{:created 1795935581716, :description "Azure Blob Storage backend for konserve", :group_name "org.replikativ", :jar_name "konserve-azure-blob", :version "0.1.6"}
