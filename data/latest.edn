@@ -1,11 +1,3 @@
-{:created 1795746949750, :description "OpenAI model provider extension for AgentScope Java", :group_name "org.clojars.menghuanruiqi", :jar_name "agentscope-extensions-model-openai", :version "2.1.0-874c9cb-1"}
-{:created 1795746953045, :description "Anthropic model provider extension for AgentScope Java", :group_name "org.clojars.menghuanruiqi", :jar_name "agentscope-extensions-model-anthropic", :version "2.1.0-874c9cb-1"}
-{:created 1795746956151, :description "A2A integration for AgentScope Java", :group_name "org.clojars.menghuanruiqi", :jar_name "agentscope-extensions-a2a", :version "2.1.0-874c9cb-1"}
-{:created 1795746959347, :description "AgentScope Extensions - Agent to call remote Agent by A2A protocol", :group_name "org.clojars.menghuanruiqi", :jar_name "agentscope-extensions-a2a-client", :version "2.1.0-874c9cb-1"}
-{:created 1795746963398, :description "AgentScope Extensions - Server to export Agent as A2A protocol", :group_name "org.clojars.menghuanruiqi", :jar_name "agentscope-extensions-a2a-server", :version "2.1.0-874c9cb-1"}
-{:created 1795746966497, :description "AgentScope Dependencies Bom", :group_name "org.clojars.menghuanruiqi", :jar_name "agentscope-dependencies-bom", :version "2.1.0-874c9cb-1"}
-{:created 1795746969622, :description "Bill of Materials POM (BOM) for the AgentScope Java modules", :group_name "org.clojars.menghuanruiqi", :jar_name "agentscope-bom", :version "2.1.0-874c9cb-1"}
-{:created 1795749311653, :description nil, :group_name "org.replikativ", :jar_name "pg-datahike", :version "0.1.433"}
 {:created 1795749860762, :description "svar — answer in Swedish. Type-safe LLM output for Clojure, inspired by BAML. Schemaless JSON parsing, token counting, guardrails, and agentic reasoning loops.", :group_name "com.blockether", :jar_name "svar", :version "0.7.251"}
 {:created 1795753276338, :description "Verified Clojure via Lean 4 Mathlib — write Clojure, prove it correct", :group_name "org.replikativ", :jar_name "ansatz", :version "0.2.674"}
 {:created 1795753298129, :description "Optional Ansatz Lean JVM interpreter runtime", :group_name "org.replikativ", :jar_name "ansatz-lean-jvm", :version "0.2.674"}
@@ -117,11 +109,6 @@
 {:created 1795910344625, :description "Optional Ansatz Lean JVM interpreter runtime", :group_name "org.replikativ", :jar_name "ansatz-lean-jvm", :version "0.2.680"}
 {:created 1795914700267, :description "Verified Clojure via Lean 4 Mathlib — write Clojure, prove it correct", :group_name "org.replikativ", :jar_name "ansatz", :version "0.2.681"}
 {:created 1795914721874, :description "Optional Ansatz Lean JVM interpreter runtime", :group_name "org.replikativ", :jar_name "ansatz-lean-jvm", :version "0.2.681"}
-{:created 1795915394480, :description "SuperCollider's server as a library (libscsynth), its UGen plugins and its C API, and its language (sclang), for jank.", :group_name "io.github.pfeodrippe", :jar_name "supercollider-sys", :version "0.1.0-SNAPSHOT"}
-{:created 1795915404048, :description "Utils for writing more jank than C++.", :group_name "io.github.pfeodrippe", :jar_name "jankifier", :version "0.1.0-SNAPSHOT"}
-{:created 1795915413553, :description "A window of cards (Dear ImGui) following a jank REPL: each evaluation drawn by what its value is.", :group_name "io.github.pfeodrippe", :jar_name "cards", :version "0.1.0-SNAPSHOT"}
-{:created 1795915423065, :description "Sound from jank: SuperCollider's server in the process (supercollider-sys), driven from the REPL.", :group_name "io.github.pfeodrippe", :jar_name "bomsom", :version "0.1.0-SNAPSHOT"}
-{:created 1795915432953, :description "bomsom's cards for the cards window: the server, its levels, a scope, a spectrum and the synths with their controls, drawn every frame.", :group_name "io.github.pfeodrippe", :jar_name "bomsom-viz", :version "0.1.0-SNAPSHOT"}
 {:created 1795915849815, :description "schemallic = schema + malli + pydantic", :group_name "io.github.imitelis", :jar_name "schemallic", :version "0.9.4"}
 {:created 1795919007111, :description "Verified Clojure via Lean 4 Mathlib — write Clojure, prove it correct", :group_name "org.replikativ", :jar_name "ansatz", :version "0.2.682"}
 {:created 1795919062070, :description "Optional Ansatz Lean JVM interpreter runtime", :group_name "org.replikativ", :jar_name "ansatz-lean-jvm", :version "0.2.682"}
@@ -203,7 +190,6 @@
 {:created 1795978540562, :description "Clojure tools for Vis: format, lint, tests, managed nREPL and reader validation.", :group_name "com.blockether", :jar_name "vis-lang-clojure", :version "1.20.31"}
 {:created 1795978546032, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.1967"}
 {:created 1795978602791, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.1967"}
-{:created 1795978680365, :description "A plotting library for Clojure: plots are plain maps of data, mappings and charts", :group_name "org.clojars.generateme", :jar_name "cljplot2", :version "0.1.0-SNAPSHOT"}
 {:created 1795980869698, :description "Verified Clojure via Lean 4 Mathlib — write Clojure, prove it correct", :group_name "org.replikativ", :jar_name "ansatz", :version "0.2.691"}
 {:created 1795980892299, :description "Optional Ansatz Lean JVM interpreter runtime", :group_name "org.replikativ", :jar_name "ansatz-lean-jvm", :version "0.2.691"}
 {:created 1795981303293, :description nil, :group_name "org.replikativ", :jar_name "pg-datahike", :version "0.1.461"}
@@ -254,3 +240,17 @@
 {:created 1795996825519, :description "Optional Ansatz Lean JVM interpreter runtime", :group_name "org.replikativ", :jar_name "ansatz-lean-jvm", :version "0.2.701"}
 {:created 1795997020231, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.1971"}
 {:created 1795997079506, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.1971"}
+{:created 1795997636172, :description nil, :group_name "org.replikativ", :jar_name "pg-datahike", :version "0.1.464"}
+{:created 1795997926817, :description "project-pangolin: a from-scratch implementation of Clojure (clojure.lang, clojure.core and the bundled libs)", :group_name "org.clojars.jj", :jar_name "project-pangolin", :version "0.1.0-SNAPSHOT"}
+{:created 1795997936487, :description "Benchmark harness: warms a fn up until the JIT has settled, then reports ns per call, GC time and bytes allocated per call as one EDN line. Portable: runs on Clojure and on project-pangolin.", :group_name "org.clojars.jj", :jar_name "bench-harness", :version "0.1.0-SNAPSHOT"}
+{:created 1795997987357, :description "SuperCollider's server as a library (libscsynth), its UGen plugins and its C API, and its language (sclang), for jank.", :group_name "io.github.pfeodrippe", :jar_name "supercollider-sys", :version "0.1.0-SNAPSHOT"}
+{:created 1795997996165, :description "Utils for writing more jank than C++.", :group_name "io.github.pfeodrippe", :jar_name "jankifier", :version "0.1.0-SNAPSHOT"}
+{:created 1795998005023, :description "A window of cards (Dear ImGui) following a jank REPL: each evaluation drawn by what its value is.", :group_name "io.github.pfeodrippe", :jar_name "cards", :version "0.1.0-SNAPSHOT"}
+{:created 1795998013842, :description "Sound from jank: SuperCollider's server in the process (supercollider-sys), driven from the REPL.", :group_name "io.github.pfeodrippe", :jar_name "bomsom", :version "0.1.0-SNAPSHOT"}
+{:created 1795998022726, :description "bomsom's cards for the cards window: the server, its levels, a scope, a spectrum and the synths with their controls, drawn every frame.", :group_name "io.github.pfeodrippe", :jar_name "bomsom-viz", :version "0.1.0-SNAPSHOT"}
+{:created 1796000049199, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.1973"}
+{:created 1796000098736, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.1973"}
+{:created 1796000256258, :description "A plotting library for Clojure: plots are plain maps of data, mappings and charts", :group_name "org.clojars.generateme", :jar_name "cljplot2", :version "0.1.0-SNAPSHOT"}
+{:created 1796000523287, :description "com.blockether/vis-contract - vis monorepo package.", :group_name "com.blockether", :jar_name "vis-contract", :version "0.7.1"}
+{:created 1796000528982, :description "com.blockether/vis-presentation - vis monorepo package.", :group_name "com.blockether", :jar_name "vis-presentation", :version "0.7.1"}
+{:created 1796000535161, :description "vis - single-namespace SDK + iteration runtime + binary entry point.", :group_name "com.blockether", :jar_name "vis", :version "0.7.1"}
