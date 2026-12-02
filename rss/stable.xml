@@ -4,7 +4,91 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Wed, 2 Dec 2026 04:03:16 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 2 Dec 2026 05:02:43 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/org.replikativ/zstd-java/versions/0.1.16</guid>
+    <title>[org.replikativ/zstd-java &quot;0.1.16&quot;]</title>
+    <link>https://clojars.org/org.replikativ/zstd-java/versions/0.1.16</link>
+    <description>Pure-Java Zstandard without sun.misc.Unsafe or native code.</description>
+    <pubDate>Wed, 2 Dec 2026 04:33:32 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-server-jetty/versions/0.8.463</guid>
+    <title>[im.ttalk/clj-agent-server-jetty &quot;0.8.463&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-server-jetty/versions/0.8.463</link>
+    <description>clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server</description>
+    <pubDate>Wed, 2 Dec 2026 04:29:57 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-server/versions/0.8.463</guid>
+    <title>[im.ttalk/clj-agent-server &quot;0.8.463&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-server/versions/0.8.463</link>
+    <description>clj-agent Server - AG-UI and MCP HTTP endpoints as Ring handlers (routing / guard / SSE / adapter shims)</description>
+    <pubDate>Wed, 2 Dec 2026 04:29:47 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-tools/versions/0.8.463</guid>
+    <title>[im.ttalk/clj-agent-tools &quot;0.8.463&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-tools/versions/0.8.463</link>
+    <description>clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)</description>
+    <pubDate>Wed, 2 Dec 2026 04:29:37 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-agui/versions/0.8.463</guid>
+    <title>[im.ttalk/clj-agent-agui &quot;0.8.463&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-agui/versions/0.8.463</link>
+    <description>clj-agent AGUI - Agent runtime backend (run registry / event stream / AG-UI codec)</description>
+    <pubDate>Wed, 2 Dec 2026 04:29:26 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-mcp/versions/0.8.463</guid>
+    <title>[im.ttalk/clj-agent-mcp &quot;0.8.463&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-mcp/versions/0.8.463</link>
+    <description>clj-agent MCP - Model Context Protocol client + server (Streamable HTTP / stdio)</description>
+    <pubDate>Wed, 2 Dec 2026 04:29:16 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-provider/versions/0.8.463</guid>
+    <title>[im.ttalk/clj-agent-provider &quot;0.8.463&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-provider/versions/0.8.463</link>
+    <description>clj-agent LLM - LLM Provider Abstraction Module</description>
+    <pubDate>Wed, 2 Dec 2026 04:29:06 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-client/versions/0.8.463</guid>
+    <title>[im.ttalk/clj-agent-client &quot;0.8.463&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-client/versions/0.8.463</link>
+    <description>clj-agent Client - Agent runtime (client / ReAct loop / memory / subagent)</description>
+    <pubDate>Wed, 2 Dec 2026 04:28:55 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-core/versions/0.8.463</guid>
+    <title>[im.ttalk/clj-agent-core &quot;0.8.463&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-core/versions/0.8.463</link>
+    <description>clj-agent Core - ChatClient / ChatModel 原语与协议（对齐 Spring AI 命名）</description>
+    <pubDate>Wed, 2 Dec 2026 04:28:45 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-http-netty/versions/0.8.463</guid>
+    <title>[im.ttalk/clj-http-netty &quot;0.8.463&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-http-netty/versions/0.8.463</link>
+    <description>im.ttalk clj-http-netty - optional Netty HTTP/1.1 transport</description>
+    <pubDate>Wed, 2 Dec 2026 04:28:34 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-http-apache/versions/0.8.463</guid>
+    <title>[im.ttalk/clj-http-apache &quot;0.8.463&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-http-apache/versions/0.8.463</link>
+    <description>im.ttalk clj-http-apache - optional Apache HttpClient 5 async transport</description>
+    <pubDate>Wed, 2 Dec 2026 04:28:23 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-http/versions/0.8.463</guid>
+    <title>[im.ttalk/clj-http &quot;0.8.463&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-http/versions/0.8.463</link>
+    <description>im.ttalk clj-http - general-purpose zero-dependency HTTP client on java.net.http (request / async / line streaming / SSE / proxy)</description>
+    <pubDate>Wed, 2 Dec 2026 04:28:14 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/org.replikativ/ansatz-lean-jvm/versions/0.2.731</guid>
     <title>[org.replikativ/ansatz-lean-jvm &quot;0.2.731&quot;]</title>
@@ -1726,90 +1810,6 @@
     <link>https://clojars.org/com.alpha-prosoft/edd-router/versions/2.344.0</link>
     <description></description>
     <pubDate>Sun, 29 Nov 2026 17:31:59 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.alpha-prosoft/edd-java-lambda-runtime/versions/2.344.0</guid>
-    <title>[com.alpha-prosoft/edd-java-lambda-runtime &quot;2.344.0&quot;]</title>
-    <link>https://clojars.org/com.alpha-prosoft/edd-java-lambda-runtime/versions/2.344.0</link>
-    <description></description>
-    <pubDate>Sun, 29 Nov 2026 17:31:49 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.alpha-prosoft/edd-core-xlsx/versions/2.344.0</guid>
-    <title>[com.alpha-prosoft/edd-core-xlsx &quot;2.344.0&quot;]</title>
-    <link>https://clojars.org/com.alpha-prosoft/edd-core-xlsx/versions/2.344.0</link>
-    <description></description>
-    <pubDate>Sun, 29 Nov 2026 17:31:40 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.alpha-prosoft/edd-core-view-store-postgres/versions/2.344.0</guid>
-    <title>[com.alpha-prosoft/edd-core-view-store-postgres &quot;2.344.0&quot;]</title>
-    <link>https://clojars.org/com.alpha-prosoft/edd-core-view-store-postgres/versions/2.344.0</link>
-    <description></description>
-    <pubDate>Sun, 29 Nov 2026 17:31:20 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.alpha-prosoft/edd-core-undertow/versions/2.344.0</guid>
-    <title>[com.alpha-prosoft/edd-core-undertow &quot;2.344.0&quot;]</title>
-    <link>https://clojars.org/com.alpha-prosoft/edd-core-undertow/versions/2.344.0</link>
-    <description></description>
-    <pubDate>Sun, 29 Nov 2026 17:31:10 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.alpha-prosoft/edd-core-sqs/versions/2.344.0</guid>
-    <title>[com.alpha-prosoft/edd-core-sqs &quot;2.344.0&quot;]</title>
-    <link>https://clojars.org/com.alpha-prosoft/edd-core-sqs/versions/2.344.0</link>
-    <description></description>
-    <pubDate>Sun, 29 Nov 2026 17:31:00 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.alpha-prosoft/edd-core-security/versions/2.344.0</guid>
-    <title>[com.alpha-prosoft/edd-core-security &quot;2.344.0&quot;]</title>
-    <link>https://clojars.org/com.alpha-prosoft/edd-core-security/versions/2.344.0</link>
-    <description></description>
-    <pubDate>Sun, 29 Nov 2026 17:30:51 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.alpha-prosoft/edd-core-scaffold/versions/2.344.0</guid>
-    <title>[com.alpha-prosoft/edd-core-scaffold &quot;2.344.0&quot;]</title>
-    <link>https://clojars.org/com.alpha-prosoft/edd-core-scaffold/versions/2.344.0</link>
-    <description></description>
-    <pubDate>Sun, 29 Nov 2026 17:30:42 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.alpha-prosoft/edd-core-parquet/versions/2.344.0</guid>
-    <title>[com.alpha-prosoft/edd-core-parquet &quot;2.344.0&quot;]</title>
-    <link>https://clojars.org/com.alpha-prosoft/edd-core-parquet/versions/2.344.0</link>
-    <description></description>
-    <pubDate>Sun, 29 Nov 2026 17:30:31 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.alpha-prosoft/edd-core-opensearch/versions/2.344.0</guid>
-    <title>[com.alpha-prosoft/edd-core-opensearch &quot;2.344.0&quot;]</title>
-    <link>https://clojars.org/com.alpha-prosoft/edd-core-opensearch/versions/2.344.0</link>
-    <description></description>
-    <pubDate>Sun, 29 Nov 2026 17:30:22 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.alpha-prosoft/edd-core-nippy/versions/2.344.0</guid>
-    <title>[com.alpha-prosoft/edd-core-nippy &quot;2.344.0&quot;]</title>
-    <link>https://clojars.org/com.alpha-prosoft/edd-core-nippy/versions/2.344.0</link>
-    <description></description>
-    <pubDate>Sun, 29 Nov 2026 17:30:12 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.alpha-prosoft/edd-core-kafka/versions/2.344.0</guid>
-    <title>[com.alpha-prosoft/edd-core-kafka &quot;2.344.0&quot;]</title>
-    <link>https://clojars.org/com.alpha-prosoft/edd-core-kafka/versions/2.344.0</link>
-    <description></description>
-    <pubDate>Sun, 29 Nov 2026 17:30:01 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.alpha-prosoft/edd-core-json/versions/2.344.0</guid>
-    <title>[com.alpha-prosoft/edd-core-json &quot;2.344.0&quot;]</title>
-    <link>https://clojars.org/com.alpha-prosoft/edd-core-json/versions/2.344.0</link>
-    <description></description>
-    <pubDate>Sun, 29 Nov 2026 17:29:51 +0000</pubDate>
   </item>
   </channel>
 </rss>
