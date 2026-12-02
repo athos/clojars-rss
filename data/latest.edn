@@ -1,23 +1,3 @@
-{:created 1795991595475, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.1970"}
-{:created 1795991790144, :description nil, :group_name "org.replikativ", :jar_name "pg-datahike", :version "0.1.463"}
-{:created 1795993161627, :description "Templating engine for clojure", :group_name "org.clojars.jj", :jar_name "majavat", :version "2.5.6-SNAPSHOT"}
-{:created 1795993206485, :description "Clojure tools for Vis: format, lint, tests, managed nREPL and reader validation.", :group_name "com.blockether", :jar_name "vis-lang-clojure", :version "1.20.32"}
-{:created 1795993536502, :description nil, :group_name "com.dcj", :jar_name "clj-hrrr", :version "0.1.0"}
-{:created 1795994175723, :description "aws kinesis client", :group_name "com.tolitius", :jar_name "kinetic", :version "0.1.8"}
-{:created 1795994980608, :description "DIY i18n library for Clojure/Script", :group_name "tongue", :jar_name "tongue", :version "0.5.0"}
-{:created 1795996252853, :description "A collection of utilities that improve Clojure experience", :group_name "io.github.tonsky", :jar_name "clojure-plus", :version "1.8.1"}
-{:created 1795996740464, :description "Verified Clojure via Lean 4 Mathlib — write Clojure, prove it correct", :group_name "org.replikativ", :jar_name "ansatz", :version "0.2.701"}
-{:created 1795996825519, :description "Optional Ansatz Lean JVM interpreter runtime", :group_name "org.replikativ", :jar_name "ansatz-lean-jvm", :version "0.2.701"}
-{:created 1795997020231, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.1971"}
-{:created 1795997079506, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.1971"}
-{:created 1795997636172, :description nil, :group_name "org.replikativ", :jar_name "pg-datahike", :version "0.1.464"}
-{:created 1795997926817, :description "project-pangolin: a from-scratch implementation of Clojure (clojure.lang, clojure.core and the bundled libs)", :group_name "org.clojars.jj", :jar_name "project-pangolin", :version "0.1.0-SNAPSHOT"}
-{:created 1795997936487, :description "Benchmark harness: warms a fn up until the JIT has settled, then reports ns per call, GC time and bytes allocated per call as one EDN line. Portable: runs on Clojure and on project-pangolin.", :group_name "org.clojars.jj", :jar_name "bench-harness", :version "0.1.0-SNAPSHOT"}
-{:created 1795997987357, :description "SuperCollider's server as a library (libscsynth), its UGen plugins and its C API, and its language (sclang), for jank.", :group_name "io.github.pfeodrippe", :jar_name "supercollider-sys", :version "0.1.0-SNAPSHOT"}
-{:created 1795997996165, :description "Utils for writing more jank than C++.", :group_name "io.github.pfeodrippe", :jar_name "jankifier", :version "0.1.0-SNAPSHOT"}
-{:created 1795998005023, :description "A window of cards (Dear ImGui) following a jank REPL: each evaluation drawn by what its value is.", :group_name "io.github.pfeodrippe", :jar_name "cards", :version "0.1.0-SNAPSHOT"}
-{:created 1795998013842, :description "Sound from jank: SuperCollider's server in the process (supercollider-sys), driven from the REPL.", :group_name "io.github.pfeodrippe", :jar_name "bomsom", :version "0.1.0-SNAPSHOT"}
-{:created 1795998022726, :description "bomsom's cards for the cards window: the server, its levels, a scope, a spectrum and the synths with their controls, drawn every frame.", :group_name "io.github.pfeodrippe", :jar_name "bomsom-viz", :version "0.1.0-SNAPSHOT"}
 {:created 1796000049199, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.1973"}
 {:created 1796000098736, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.1973"}
 {:created 1796000523287, :description "com.blockether/vis-contract - vis monorepo package.", :group_name "com.blockether", :jar_name "vis-contract", :version "0.7.1"}
@@ -254,3 +234,23 @@
 {:created 1796218937005, :description nil, :group_name "io.pedestal", :jar_name "pedestal.jetty", :version "0.8.4"}
 {:created 1796218942982, :description nil, :group_name "io.pedestal", :jar_name "pedestal.http-kit", :version "0.8.4"}
 {:created 1796218949086, :description nil, :group_name "io.pedestal", :jar_name "pedestal.embedded", :version "0.8.4"}
+{:created 1796221542489, :description nil, :group_name "com.alpha-prosoft", :jar_name "edd-core-web", :version "2.276.0"}
+{:created 1796221552241, :description nil, :group_name "com.alpha-prosoft", :jar_name "edd-core-web-playwright", :version "2.276.0"}
+{:created 1796221561970, :description nil, :group_name "com.alpha-prosoft", :jar_name "edd-web-frame", :version "2.276.0"}
+{:created 1796221573081, :description "MUI based Reagent/re-frame web primitives.", :group_name "com.alpha-prosoft", :jar_name "edd-web-primitives", :version "2.276.0"}
+{:created 1796221582979, :description "Playwright actions for edd-web-primitives, addressed by el-id.", :group_name "com.alpha-prosoft", :jar_name "edd-web-primitives-ui-sdk", :version "2.276.0"}
+{:created 1796221592430, :description nil, :group_name "com.alpha-prosoft", :jar_name "edd-web-widgets", :version "2.276.0"}
+{:created 1796222359063, :description nil, :group_name "io.pedestal", :jar_name "pedestal.common", :version "1.0.0-beta-2"}
+{:created 1796222364253, :description nil, :group_name "io.pedestal", :jar_name "pedestal.telemetry", :version "1.0.0-beta-2"}
+{:created 1796222369166, :description nil, :group_name "io.pedestal", :jar_name "pedestal.log", :version "1.0.0-beta-2"}
+{:created 1796222374177, :description nil, :group_name "io.pedestal", :jar_name "pedestal.interceptor", :version "1.0.0-beta-2"}
+{:created 1796222379356, :description nil, :group_name "io.pedestal", :jar_name "pedestal.error", :version "1.0.0-beta-2"}
+{:created 1796222384354, :description nil, :group_name "io.pedestal", :jar_name "pedestal.route", :version "1.0.0-beta-2"}
+{:created 1796222389321, :description nil, :group_name "io.pedestal", :jar_name "pedestal.service", :version "1.0.0-beta-2"}
+{:created 1796222394592, :description nil, :group_name "io.pedestal", :jar_name "pedestal.servlet", :version "1.0.0-beta-2"}
+{:created 1796222399534, :description nil, :group_name "io.pedestal", :jar_name "pedestal.jetty", :version "1.0.0-beta-2"}
+{:created 1796222404868, :description nil, :group_name "io.pedestal", :jar_name "pedestal.http-kit", :version "1.0.0-beta-2"}
+{:created 1796222410067, :description nil, :group_name "io.pedestal", :jar_name "pedestal.embedded", :version "1.0.0-beta-2"}
+{:created 1796223298772, :description "Fast serialization library for Clojure", :group_name "com.taoensso", :jar_name "nippy", :version "3.10.0"}
+{:created 1796223318422, :description "Expose local services to the internet in one line of code: instant public HTTPS URLs with automatic TLS, through NAT and firewalls, no signup. Webhook-friendly ngrok-style reverse tunnel, with SDKs in 20 languages and a single-binary Go server.", :group_name "dev.ggcode", :jar_name "etunnel-clj", :version "1.7.56"}
+{:created 1796223462546, :description "Redis client + message queue for Clojure", :group_name "com.taoensso", :jar_name "carmine", :version "3.8.0"}
