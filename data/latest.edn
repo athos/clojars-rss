@@ -1,4 +1,3 @@
-{:created 1796127321092, :description "Verified Clojure via Lean 4 Mathlib — write Clojure, prove it correct", :group_name "org.replikativ", :jar_name "ansatz", :version "0.2.725"}
 {:created 1796127343595, :description "CljCore: a kernel model of Clojure's core language for Ansatz (EPL-1.0 module)", :group_name "org.replikativ", :jar_name "ansatz-clj-core", :version "0.2.725"}
 {:created 1796127343958, :description "Optional Ansatz Lean JVM interpreter runtime", :group_name "org.replikativ", :jar_name "ansatz-lean-jvm", :version "0.2.725"}
 {:created 1796127628693, :description "A small, local, browser-based editor for Clojure.", :group_name "com.github.avanelsas", :jar_name "bareedit", :version "0.6.1"}
@@ -146,7 +145,6 @@
 {:created 1796244308730, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.1995"}
 {:created 1796244354669, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.1995"}
 {:created 1796244547234, :description "Typed defn for Clojure and ClojureScript: one signature gives Typed Clojure static checks, compile-time literal-call checks, clj-kondo editor types, malli runtime contracts and example tests — and a call costs a positional call.", :group_name "io.github.hyperfocusdisordered", :jar_name "defn-typed", :version "0.3.8"}
-{:created 1796245153667, :description "An in-process task-queue that is backed by disk.", :group_name "org.clj-commons", :jar_name "durable-queue", :version "0.3.9-SNAPSHOT"}
 {:created 1796246568542, :description "Library for managing tasks synchronized with a CalDAV server", :group_name "com.github.dgknght", :jar_name "clj-tasks", :version "0.1.1"}
 {:created 1796246959162, :description nil, :group_name "com.noahbogart", :jar_name "cond-plus", :version "1.5.0"}
 {:created 1796247431985, :description "Durable cross-platform key-value store protocol with core.async.", :group_name "org.replikativ", :jar_name "konserve", :version "0.9.415"}
@@ -254,3 +252,5 @@
 {:created 1796319323720, :description "Leiningen template for my personal Advent of Code projects", :group_name "org.clojars.hading", :jar_name "lein-template.aoc", :version "8.0.5"}
 {:created 1796323679445, :description "A log4j2 alternative to clojure.tools.logging.", :group_name "com.github.seancorfield", :jar_name "logging4j2", :version "1.0.11-SNAPSHOT"}
 {:created 1796323687322, :description "SQL as Clojure data structures.", :group_name "com.github.seancorfield", :jar_name "honeysql", :version "2.8.86-SNAPSHOT"}
+{:created 1796324735395, :description "An in-process task-queue that is backed by disk.", :group_name "org.clj-commons", :jar_name "durable-queue", :version "0.3.9-SNAPSHOT"}
+{:created 1796326799510, :description "svar — answer in Swedish. Type-safe LLM output for Clojure, inspired by BAML. Schemaless JSON parsing, token counting, guardrails, and agentic reasoning loops.", :group_name "com.blockether", :jar_name "svar", :version "0.7.254"}
