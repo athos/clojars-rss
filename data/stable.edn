@@ -1,4 +1,3 @@
-{:created 1796174586114, :description "Optional Ansatz Lean JVM interpreter runtime", :group_name "org.replikativ", :jar_name "ansatz-lean-jvm", :version "0.2.729"}
 {:created 1796174608967, :description "CljCore: a kernel model of Clojure's core language for Ansatz (EPL-1.0 module)", :group_name "org.replikativ", :jar_name "ansatz-clj-core", :version "0.2.729"}
 {:created 1796174928240, :description "Pure-Java Zstandard without sun.misc.Unsafe or native code.", :group_name "org.replikativ", :jar_name "zstd-java", :version "0.1.14"}
 {:created 1796179300446, :description "Pure-Java Zstandard without sun.misc.Unsafe or native code.", :group_name "org.replikativ", :jar_name "zstd-java", :version "0.1.15"}
@@ -254,3 +253,4 @@
 {:created 1796380646418, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2018"}
 {:created 1796380699528, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2018"}
 {:created 1796381835035, :description "Hierarchical state machines as Clojure data: nested states, guards, actions and invokes, run by one transition function or as a core.async flow. XState-style, extracted from taia.ds.", :group_name "io.github.danbunea", :jar_name "taia.state-machines", :version "0.2.7"}
+{:created 1796387499111, :description "Server-side UI component framework over Datastar SSE (hierarchical state machines, discovery by naming convention, async push).", :group_name "io.github.danbunea", :jar_name "taia.ds", :version "0.6.0"}
