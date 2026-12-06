@@ -1,8 +1,3 @@
-{:created 1796244308730, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.1995"}
-{:created 1796244354669, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.1995"}
-{:created 1796244547234, :description "Typed defn for Clojure and ClojureScript: one signature gives Typed Clojure static checks, compile-time literal-call checks, clj-kondo editor types, malli runtime contracts and example tests — and a call costs a positional call.", :group_name "io.github.hyperfocusdisordered", :jar_name "defn-typed", :version "0.3.8"}
-{:created 1796246568542, :description "Library for managing tasks synchronized with a CalDAV server", :group_name "com.github.dgknght", :jar_name "clj-tasks", :version "0.1.1"}
-{:created 1796246959162, :description nil, :group_name "com.noahbogart", :jar_name "cond-plus", :version "1.5.0"}
 {:created 1796247431985, :description "Durable cross-platform key-value store protocol with core.async.", :group_name "org.replikativ", :jar_name "konserve", :version "0.9.415"}
 {:created 1796247951383, :description "Konserve DynamoDB Backend", :group_name "org.replikativ", :jar_name "konserve-dynamodb", :version "0.1.37"}
 {:created 1796248004108, :description "Konserve Redis Backend", :group_name "org.replikativ", :jar_name "konserve-redis", :version "0.1.31"}
@@ -254,3 +249,8 @@
 {:created 1796577496225, :description "Test suite for project-pangolin", :group_name "org.clojars.jj", :jar_name "project-pangolin-test", :version "0.1.0-SNAPSHOT"}
 {:created 1796577505194, :description "Benchmark harness: warms a fn up until the JIT has settled, then reports ns per call, GC time and bytes allocated per call as one EDN line. Portable: runs on Clojure and on project-pangolin.", :group_name "org.clojars.jj", :jar_name "bench-harness", :version "0.1.0-SNAPSHOT"}
 {:created 1796579275797, :description "One atom state management for clojure apps", :group_name "com.danboykis", :jar_name "abk", :version "0.1.3-SNAPSHOT"}
+{:created 1796583050643, :description "Idiomatic Clojure JOSE: JWS, JWE, JWK/JWKS, and JWT (signed, encrypted, nested) over Nimbus JOSE+JWT.", :group_name "net.clojars.savya", :jar_name "jose-clj", :version "0.9.3"}
+{:created 1796583107626, :description "PostgreSQL helpers for Clojure: environment- and .pgpass-aware connection specs, HikariCP pooling, and next.jdbc type coercion for JSON/JSONB, arrays, inet and enums. PostGIS support lives in the psql-clj-gis companion.", :group_name "net.clojars.savya", :jar_name "psql-clj", :version "2.4.8"}
+{:created 1796583122443, :description "AWS RDS/Aurora IAM authentication for psql-clj: build a db-spec whose password is a short-lived RDS IAM auth token.", :group_name "net.clojars.savya", :jar_name "psql-clj-aws", :version "3.0.7"}
+{:created 1796583157108, :description "Idiomatic Clojure wrapper over the official Anthropic Java SDK", :group_name "net.clojars.savya", :jar_name "anthropic-clj", :version "0.55.0"}
+{:created 1796583194486, :description "Idiomatic Clojure wrapper over the official OpenAI Java SDK.", :group_name "net.clojars.savya", :jar_name "openai-clj", :version "0.57.0"}

@@ -1,8 +1,3 @@
-{:created 1796232367527, :description nil, :group_name "io.github.clojure-quant", :jar_name "itera-plot", :version "0.1.76"}
-{:created 1796232380661, :description nil, :group_name "io.github.clojure-quant", :jar_name "itera-pixi-timeseries", :version "0.1.76"}
-{:created 1796233382534, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.1990"}
-{:created 1796233431065, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.1990"}
-{:created 1796237844152, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.1991"}
 {:created 1796237897012, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.1991"}
 {:created 1796238754963, :description nil, :group_name "io.pedestal", :jar_name "pedestal.common", :version "0.8.5"}
 {:created 1796238759853, :description nil, :group_name "io.pedestal", :jar_name "pedestal.telemetry", :version "0.8.5"}
@@ -254,3 +249,8 @@
 {:created 1796569102453, :description "Fressian binary serialization for Clojure and ClojureScript", :group_name "com.github.pkpkpk", :jar_name "fress", :version "0.4.323"}
 {:created 1796571447792, :description "Clojure tools for Vis: format, lint, tests, managed nREPL and reader validation.", :group_name "com.blockether", :jar_name "vis-lang-clojure", :version "2.1.2"}
 {:created 1796571999474, :description "schemallic = schema + malli + pydantic", :group_name "io.github.imitelis", :jar_name "schemallic", :version "0.9.5"}
+{:created 1796583050643, :description "Idiomatic Clojure JOSE: JWS, JWE, JWK/JWKS, and JWT (signed, encrypted, nested) over Nimbus JOSE+JWT.", :group_name "net.clojars.savya", :jar_name "jose-clj", :version "0.9.3"}
+{:created 1796583107626, :description "PostgreSQL helpers for Clojure: environment- and .pgpass-aware connection specs, HikariCP pooling, and next.jdbc type coercion for JSON/JSONB, arrays, inet and enums. PostGIS support lives in the psql-clj-gis companion.", :group_name "net.clojars.savya", :jar_name "psql-clj", :version "2.4.8"}
+{:created 1796583122443, :description "AWS RDS/Aurora IAM authentication for psql-clj: build a db-spec whose password is a short-lived RDS IAM auth token.", :group_name "net.clojars.savya", :jar_name "psql-clj-aws", :version "3.0.7"}
+{:created 1796583157108, :description "Idiomatic Clojure wrapper over the official Anthropic Java SDK", :group_name "net.clojars.savya", :jar_name "anthropic-clj", :version "0.55.0"}
+{:created 1796583194486, :description "Idiomatic Clojure wrapper over the official OpenAI Java SDK.", :group_name "net.clojars.savya", :jar_name "openai-clj", :version "0.57.0"}
