@@ -1,9 +1,3 @@
-{:created 1796265847291, :description "clj-agent Client - Agent runtime (client / ReAct loop / memory / subagent)", :group_name "im.ttalk", :jar_name "clj-agent-client", :version "0.8.465"}
-{:created 1796265859798, :description "clj-agent LLM - LLM Provider Abstraction Module", :group_name "im.ttalk", :jar_name "clj-agent-provider", :version "0.8.465"}
-{:created 1796265872938, :description "clj-agent MCP - Model Context Protocol client + server (Streamable HTTP / stdio)", :group_name "im.ttalk", :jar_name "clj-agent-mcp", :version "0.8.465"}
-{:created 1796265883428, :description "clj-agent AGUI - Agent runtime backend (run registry / event stream / AG-UI codec)", :group_name "im.ttalk", :jar_name "clj-agent-agui", :version "0.8.465"}
-{:created 1796265892862, :description "clj-agent A2A - Agent2Agent protocol 1.0 (tasks / store & executor adapters / framework-neutral endpoint / client)", :group_name "im.ttalk", :jar_name "clj-agent-a2a", :version "0.8.465"}
-{:created 1796265904011, :description "clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)", :group_name "im.ttalk", :jar_name "clj-agent-tools", :version "0.8.465"}
 {:created 1796265914724, :description "clj-agent Server - AG-UI, MCP and A2A HTTP endpoints as Ring handlers (routing / guard / SSE / adapter shims)", :group_name "im.ttalk", :jar_name "clj-agent-server", :version "0.8.465"}
 {:created 1796265925288, :description "clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server", :group_name "im.ttalk", :jar_name "clj-agent-server-jetty", :version "0.8.465"}
 {:created 1796266353409, :description "Konserve RocksDB Backend", :group_name "org.replikativ", :jar_name "konserve-rocksdb", :version "0.2.28"}
@@ -194,9 +188,6 @@
 {:created 1796569102453, :description "Fressian binary serialization for Clojure and ClojureScript", :group_name "com.github.pkpkpk", :jar_name "fress", :version "0.4.323"}
 {:created 1796571447792, :description "Clojure tools for Vis: format, lint, tests, managed nREPL and reader validation.", :group_name "com.blockether", :jar_name "vis-lang-clojure", :version "2.1.2"}
 {:created 1796571999474, :description "schemallic = schema + malli + pydantic", :group_name "io.github.imitelis", :jar_name "schemallic", :version "0.9.5"}
-{:created 1796577485837, :description "project-pangolin: a from-scratch implementation of Clojure (clojure.lang, clojure.core and the bundled libs)", :group_name "org.clojars.jj", :jar_name "project-pangolin", :version "0.1.0-SNAPSHOT"}
-{:created 1796577496225, :description "Test suite for project-pangolin", :group_name "org.clojars.jj", :jar_name "project-pangolin-test", :version "0.1.0-SNAPSHOT"}
-{:created 1796577505194, :description "Benchmark harness: warms a fn up until the JIT has settled, then reports ns per call, GC time and bytes allocated per call as one EDN line. Portable: runs on Clojure and on project-pangolin.", :group_name "org.clojars.jj", :jar_name "bench-harness", :version "0.1.0-SNAPSHOT"}
 {:created 1796579275797, :description "One atom state management for clojure apps", :group_name "com.danboykis", :jar_name "abk", :version "0.1.3-SNAPSHOT"}
 {:created 1796583050643, :description "Idiomatic Clojure JOSE: JWS, JWE, JWK/JWKS, and JWT (signed, encrypted, nested) over Nimbus JOSE+JWT.", :group_name "net.clojars.savya", :jar_name "jose-clj", :version "0.9.3"}
 {:created 1796583107626, :description "PostgreSQL helpers for Clojure: environment- and .pgpass-aware connection specs, HikariCP pooling, and next.jdbc type coercion for JSON/JSONB, arrays, inet and enums. PostGIS support lives in the psql-clj-gis companion.", :group_name "net.clojars.savya", :jar_name "psql-clj", :version "2.4.8"}
@@ -220,7 +211,6 @@
 {:created 1796594565114, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-spi", :version "1.5.1"}
 {:created 1796594667939, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-test", :version "0.6.1"}
 {:created 1796598513378, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-mcp", :version "1.20.1"}
-{:created 1796599166205, :description "Library for generating slim JARs", :group_name "io.core0", :jar_name "slim-build-tools", :version "1.0.0-SNAPSHOT"}
 {:created 1796599444475, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-spi", :version "1.5.2"}
 {:created 1796601383049, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2022"}
 {:created 1796601433143, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2022"}
@@ -253,4 +243,14 @@
 {:created 1796620064528, :description "clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)", :group_name "im.ttalk", :jar_name "clj-agent-tools", :version "0.9.468"}
 {:created 1796620075277, :description "clj-agent Server - AG-UI, MCP and A2A HTTP endpoints as Ring handlers (routing / guard / SSE / adapter shims)", :group_name "im.ttalk", :jar_name "clj-agent-server", :version "0.9.468"}
 {:created 1796620085455, :description "clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server", :group_name "im.ttalk", :jar_name "clj-agent-server-jetty", :version "0.9.468"}
-{:created 1796624801762, :description "Opinionated library with client namespaces", :group_name "io.core0", :jar_name "prism", :version "2.2.0-SNAPSHOT"}
+{:created 1796627715120, :description "Opinionated library with client namespaces", :group_name "io.core0", :jar_name "prism", :version "2.2.0-SNAPSHOT"}
+{:created 1796628756027, :description "Library for generating slim JARs", :group_name "io.core0", :jar_name "slim-build-tools", :version "1.0.0-SNAPSHOT"}
+{:created 1796630203058, :description "project-pangolin: a from-scratch implementation of Clojure (clojure.lang, clojure.core and the bundled libs)", :group_name "org.clojars.jj", :jar_name "project-pangolin", :version "0.1.0-SNAPSHOT"}
+{:created 1796630210439, :description "Test suite for project-pangolin", :group_name "org.clojars.jj", :jar_name "project-pangolin-test", :version "0.1.0-SNAPSHOT"}
+{:created 1796630217090, :description "Benchmark harness: warms a fn up until the JIT has settled, then reports ns per call, GC time and bytes allocated per call as one EDN line. Portable: runs on Clojure and on project-pangolin.", :group_name "org.clojars.jj", :jar_name "bench-harness", :version "0.1.0-SNAPSHOT"}
+{:created 1796630437421, :description nil, :group_name "com.alpha-prosoft", :jar_name "edd-core-web", :version "2.278.0"}
+{:created 1796630447829, :description nil, :group_name "com.alpha-prosoft", :jar_name "edd-core-web-playwright", :version "2.278.0"}
+{:created 1796630457636, :description nil, :group_name "com.alpha-prosoft", :jar_name "edd-web-frame", :version "2.278.0"}
+{:created 1796630468308, :description "MUI based Reagent/re-frame web primitives.", :group_name "com.alpha-prosoft", :jar_name "edd-web-primitives", :version "2.278.0"}
+{:created 1796630478493, :description "Playwright actions for edd-web-primitives, addressed by el-id.", :group_name "com.alpha-prosoft", :jar_name "edd-web-primitives-ui-sdk", :version "2.278.0"}
+{:created 1796630488688, :description nil, :group_name "com.alpha-prosoft", :jar_name "edd-web-widgets", :version "2.278.0"}
