@@ -4,7 +4,87 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Mon, 7 Dec 2026 20:02:08 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 7 Dec 2026 21:01:39 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/net.clojars.savya/psql-clj-aws/versions/3.0.8</guid>
+    <title>[net.clojars.savya/psql-clj-aws &quot;3.0.8&quot;]</title>
+    <link>https://clojars.org/net.clojars.savya/psql-clj-aws/versions/3.0.8</link>
+    <description>AWS RDS/Aurora IAM authentication for psql-clj: build a db-spec whose password is a short-lived RDS IAM auth token.</description>
+    <pubDate>Mon, 7 Dec 2026 20:53:48 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/net.clojars.savya/psql-clj/versions/2.4.9</guid>
+    <title>[net.clojars.savya/psql-clj &quot;2.4.9&quot;]</title>
+    <link>https://clojars.org/net.clojars.savya/psql-clj/versions/2.4.9</link>
+    <description>PostgreSQL helpers for Clojure: environment- and .pgpass-aware connection specs, HikariCP pooling, and next.jdbc type coercion for JSON/JSONB, arrays, inet and enums. PostGIS support lives in the psql-clj-gis companion.</description>
+    <pubDate>Mon, 7 Dec 2026 20:53:36 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.clojars.roklenarcic/memento/versions/3.1.104</guid>
+    <title>[org.clojars.roklenarcic/memento &quot;3.1.104&quot;]</title>
+    <link>https://clojars.org/org.clojars.roklenarcic/memento/versions/3.1.104</link>
+    <description>A library for function memoization.</description>
+    <pubDate>Mon, 7 Dec 2026 20:53:23 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/net.clojars.muthuishere/toolnexus/versions/0.31.0</guid>
+    <title>[net.clojars.muthuishere/toolnexus &quot;0.31.0&quot;]</title>
+    <link>https://clojars.org/net.clojars.muthuishere/toolnexus/versions/0.31.0</link>
+    <description>Dynamic MCP servers, agent skills, native functions, HTTP endpoints and A2A agents as one uniform Tool interface, with a built-in tool-calling client loop.</description>
+    <pubDate>Mon, 7 Dec 2026 20:50:34 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.github.dgknght/clj-tasks/versions/0.1.6</guid>
+    <title>[com.github.dgknght/clj-tasks &quot;0.1.6&quot;]</title>
+    <link>https://clojars.org/com.github.dgknght/clj-tasks/versions/0.1.6</link>
+    <description>Library for managing tasks synchronized with a CalDAV server</description>
+    <pubDate>Mon, 7 Dec 2026 20:49:58 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/net.clojars.savya/buddy-auth/versions/6.0.2</guid>
+    <title>[net.clojars.savya/buddy-auth &quot;6.0.2&quot;]</title>
+    <link>https://clojars.org/net.clojars.savya/buddy-auth/versions/6.0.2</link>
+    <description></description>
+    <pubDate>Mon, 7 Dec 2026 20:46:37 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/net.clojars.savya/inet.data/versions/3.0.4</guid>
+    <title>[net.clojars.savya/inet.data &quot;3.0.4&quot;]</title>
+    <link>https://clojars.org/net.clojars.savya/inet.data/versions/3.0.4</link>
+    <description>Represent and manipulate various Internet entities as data.</description>
+    <pubDate>Mon, 7 Dec 2026 20:43:41 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/net.clojars.savya/vector-search-clj/versions/0.8.1</guid>
+    <title>[net.clojars.savya/vector-search-clj &quot;0.8.1&quot;]</title>
+    <link>https://clojars.org/net.clojars.savya/vector-search-clj/versions/0.8.1</link>
+    <description>Embedded approximate-nearest-neighbor vector search for Clojure: an in-process ANN index.</description>
+    <pubDate>Mon, 7 Dec 2026 20:39:52 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/net.clojars.savya/anthropic-clj/versions/1.0.0</guid>
+    <title>[net.clojars.savya/anthropic-clj &quot;1.0.0&quot;]</title>
+    <link>https://clojars.org/net.clojars.savya/anthropic-clj/versions/1.0.0</link>
+    <description>Idiomatic Clojure wrapper over the official Anthropic Java SDK</description>
+    <pubDate>Mon, 7 Dec 2026 20:37:35 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.yamlscript/clj-yamlscript/versions/0.3.8</guid>
+    <title>[org.yamlscript/clj-yamlscript &quot;0.3.8&quot;]</title>
+    <link>https://clojars.org/org.yamlscript/clj-yamlscript/versions/0.3.8</link>
+    <description>YAMLScript is a functional programming language whose syntax is encoded in
+  YAML.</description>
+    <pubDate>Mon, 7 Dec 2026 20:11:46 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.yamlscript/ys.v0/versions/0.3.8</guid>
+    <title>[org.yamlscript/ys.v0 &quot;0.3.8&quot;]</title>
+    <link>https://clojars.org/org.yamlscript/ys.v0/versions/0.3.8</link>
+    <description>The YS (YAMLScript) v0 standard library for Clojure runtimes.
+  Code compiled with `ys -T bb|clj|jolt|glj` runs on babashka, JVM
+  Clojure, jolt and glojure with this library on the classpath.</description>
+    <pubDate>Mon, 7 Dec 2026 20:10:42 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/org.replikativ/stratum/versions/0.3.88</guid>
     <title>[org.replikativ/stratum &quot;0.3.88&quot;]</title>
@@ -1719,83 +1799,6 @@
     <link>https://clojars.org/org.replikativ/skuld/versions/0.1.22</link>
     <description>A Datahike ledger with Tendermint consensus.</description>
     <pubDate>Thu, 3 Dec 2026 23:36:22 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/urd/versions/0.1.22</guid>
-    <title>[org.replikativ/urd &quot;0.1.22&quot;]</title>
-    <link>https://clojars.org/org.replikativ/urd/versions/0.1.22</link>
-    <description>Portable consensus algorithms for Clojure and ClojureScript.</description>
-    <pubDate>Thu, 3 Dec 2026 23:12:18 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/geheimnis/versions/0.2.43</guid>
-    <title>[org.replikativ/geheimnis &quot;0.2.43&quot;]</title>
-    <link>https://clojars.org/org.replikativ/geheimnis/versions/0.2.43</link>
-    <description>Cross-platform cryptography between cljs and clj</description>
-    <pubDate>Thu, 3 Dec 2026 22:59:46 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/kabel/versions/0.3.147</guid>
-    <title>[org.replikativ/kabel &quot;0.3.147&quot;]</title>
-    <link>https://clojars.org/org.replikativ/kabel/versions/0.3.147</link>
-    <description>A library for simple wire-like connectivity semantics.</description>
-    <pubDate>Thu, 3 Dec 2026 22:59:46 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.squint-cljs/squint/versions/0.16.216</guid>
-    <title>[io.github.squint-cljs/squint &quot;0.16.216&quot;]</title>
-    <link>https://clojars.org/io.github.squint-cljs/squint/versions/0.16.216</link>
-    <description>Light-weight ClojureScript dialect</description>
-    <pubDate>Thu, 3 Dec 2026 22:48:52 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2000</guid>
-    <title>[org.replikativ/datahike-http-server &quot;0.8.2000&quot;]</title>
-    <link>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2000</link>
-    <description>A durable datalog implementation adaptable for distribution.</description>
-    <pubDate>Thu, 3 Dec 2026 22:45:56 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/datahike/versions/0.8.2000</guid>
-    <title>[org.replikativ/datahike &quot;0.8.2000&quot;]</title>
-    <link>https://clojars.org/org.replikativ/datahike/versions/0.8.2000</link>
-    <description>A durable datalog implementation adaptable for distribution.</description>
-    <pubDate>Thu, 3 Dec 2026 22:45:07 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/urd/versions/0.1.21</guid>
-    <title>[org.replikativ/urd &quot;0.1.21&quot;]</title>
-    <link>https://clojars.org/org.replikativ/urd/versions/0.1.21</link>
-    <description>Portable consensus algorithms for Clojure and ClojureScript.</description>
-    <pubDate>Thu, 3 Dec 2026 22:24:34 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/netz/versions/0.1.106</guid>
-    <title>[org.replikativ/netz &quot;0.1.106&quot;]</title>
-    <link>https://clojars.org/org.replikativ/netz/versions/0.1.106</link>
-    <description>Authenticated P2P dissemination and state synchronization for Kabel.</description>
-    <pubDate>Thu, 3 Dec 2026 22:05:08 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.clojars.hading/lein-template.aoc/versions/8.0.6</guid>
-    <title>[org.clojars.hading/lein-template.aoc &quot;8.0.6&quot;]</title>
-    <link>https://clojars.org/org.clojars.hading/lein-template.aoc/versions/8.0.6</link>
-    <description>Leiningen template for my personal Advent of Code projects</description>
-    <pubDate>Thu, 3 Dec 2026 22:04:19 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.clojars.hading/had-utils/versions/8.0.6</guid>
-    <title>[org.clojars.hading/had-utils &quot;8.0.6&quot;]</title>
-    <link>https://clojars.org/org.clojars.hading/had-utils/versions/8.0.6</link>
-    <description>Personal utilites</description>
-    <pubDate>Thu, 3 Dec 2026 22:02:34 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/netz/versions/0.1.105</guid>
-    <title>[org.replikativ/netz &quot;0.1.105&quot;]</title>
-    <link>https://clojars.org/org.replikativ/netz/versions/0.1.105</link>
-    <description>Authenticated P2P dissemination and state synchronization for Kabel.</description>
-    <pubDate>Thu, 3 Dec 2026 21:44:45 +0000</pubDate>
   </item>
   </channel>
 </rss>
