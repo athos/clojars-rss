@@ -4,7 +4,56 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Tue, 8 Dec 2026 05:02:15 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 8 Dec 2026 06:02:59 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/org.clojars.huahaiy/datalevin-federation-file/versions/1.2.11</guid>
+    <title>[org.clojars.huahaiy/datalevin-federation-file &quot;1.2.11&quot;]</title>
+    <link>https://clojars.org/org.clojars.huahaiy/datalevin-federation-file/versions/1.2.11</link>
+    <description>Bounded immutable EDN Lines exports for Datalevin federation</description>
+    <pubDate>Tue, 8 Dec 2026 06:01:47 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.clojars.huahaiy/datalevin-federation-postgres/versions/1.2.11</guid>
+    <title>[org.clojars.huahaiy/datalevin-federation-postgres &quot;1.2.11&quot;]</title>
+    <link>https://clojars.org/org.clojars.huahaiy/datalevin-federation-postgres/versions/1.2.11</link>
+    <description>Snapshot PostgreSQL table access for Datalevin federation</description>
+    <pubDate>Tue, 8 Dec 2026 05:55:16 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.clojars.huahaiy/datalevin-federation-github/versions/1.2.11</guid>
+    <title>[org.clojars.huahaiy/datalevin-federation-github &quot;1.2.11&quot;]</title>
+    <link>https://clojars.org/org.clojars.huahaiy/datalevin-federation-github/versions/1.2.11</link>
+    <description>Bounded GitHub work-item lookups for Datalevin federation</description>
+    <pubDate>Tue, 8 Dec 2026 05:55:16 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.clojars.huahaiy/datalevin-federation-local/versions/1.2.11</guid>
+    <title>[org.clojars.huahaiy/datalevin-federation-local &quot;1.2.11&quot;]</title>
+    <link>https://clojars.org/org.clojars.huahaiy/datalevin-federation-local/versions/1.2.11</link>
+    <description>Declared-schema local relation adapter for Datalevin federation</description>
+    <pubDate>Tue, 8 Dec 2026 05:55:14 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.clojars.huahaiy/datalevin-federation-core/versions/1.2.11</guid>
+    <title>[org.clojars.huahaiy/datalevin-federation-core &quot;1.2.11&quot;]</title>
+    <link>https://clojars.org/org.clojars.huahaiy/datalevin-federation-core/versions/1.2.11</link>
+    <description>Shared semantic mapping and fingerprint contracts for Datalevin federation</description>
+    <pubDate>Tue, 8 Dec 2026 05:54:38 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/net.clojars.indifferentliyang/multichain-memo-address-validator/versions/0.1.0</guid>
+    <title>[net.clojars.indifferentliyang/multichain-memo-address-validator &quot;0.1.0&quot;]</title>
+    <link>https://clojars.org/net.clojars.indifferentliyang/multichain-memo-address-validator/versions/0.1.0</link>
+    <description>Zero-dependency Clojure validator for multi-chain cryptocurrency addresses and destination memo/tag requirements.</description>
+    <pubDate>Tue, 8 Dec 2026 05:38:54 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.github.tamizhvendan/honeyeql/versions/2.0.10</guid>
+    <title>[com.github.tamizhvendan/honeyeql &quot;2.0.10&quot;]</title>
+    <link>https://clojars.org/com.github.tamizhvendan/honeyeql/versions/2.0.10</link>
+    <description>HoneyEQL enables you to query database using the EQL.</description>
+    <pubDate>Tue, 8 Dec 2026 05:11:56 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/io.github.funcnado/jaal/versions/0.1.0</guid>
     <title>[io.github.funcnado/jaal &quot;0.1.0&quot;]</title>
@@ -1750,55 +1799,6 @@
     <link>https://clojars.org/io.pedestal/pedestal.embedded/versions/1.0.0-rc-1</link>
     <description></description>
     <pubDate>Fri, 4 Dec 2026 13:43:56 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.pedestal/pedestal.http-kit/versions/1.0.0-rc-1</guid>
-    <title>[io.pedestal/pedestal.http-kit &quot;1.0.0-rc-1&quot;]</title>
-    <link>https://clojars.org/io.pedestal/pedestal.http-kit/versions/1.0.0-rc-1</link>
-    <description></description>
-    <pubDate>Fri, 4 Dec 2026 13:43:51 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.pedestal/pedestal.jetty/versions/1.0.0-rc-1</guid>
-    <title>[io.pedestal/pedestal.jetty &quot;1.0.0-rc-1&quot;]</title>
-    <link>https://clojars.org/io.pedestal/pedestal.jetty/versions/1.0.0-rc-1</link>
-    <description></description>
-    <pubDate>Fri, 4 Dec 2026 13:43:46 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.pedestal/pedestal.servlet/versions/1.0.0-rc-1</guid>
-    <title>[io.pedestal/pedestal.servlet &quot;1.0.0-rc-1&quot;]</title>
-    <link>https://clojars.org/io.pedestal/pedestal.servlet/versions/1.0.0-rc-1</link>
-    <description></description>
-    <pubDate>Fri, 4 Dec 2026 13:43:41 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.pedestal/pedestal.service/versions/1.0.0-rc-1</guid>
-    <title>[io.pedestal/pedestal.service &quot;1.0.0-rc-1&quot;]</title>
-    <link>https://clojars.org/io.pedestal/pedestal.service/versions/1.0.0-rc-1</link>
-    <description></description>
-    <pubDate>Fri, 4 Dec 2026 13:43:36 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.pedestal/pedestal.route/versions/1.0.0-rc-1</guid>
-    <title>[io.pedestal/pedestal.route &quot;1.0.0-rc-1&quot;]</title>
-    <link>https://clojars.org/io.pedestal/pedestal.route/versions/1.0.0-rc-1</link>
-    <description></description>
-    <pubDate>Fri, 4 Dec 2026 13:43:32 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.pedestal/pedestal.error/versions/1.0.0-rc-1</guid>
-    <title>[io.pedestal/pedestal.error &quot;1.0.0-rc-1&quot;]</title>
-    <link>https://clojars.org/io.pedestal/pedestal.error/versions/1.0.0-rc-1</link>
-    <description></description>
-    <pubDate>Fri, 4 Dec 2026 13:43:27 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.pedestal/pedestal.interceptor/versions/1.0.0-rc-1</guid>
-    <title>[io.pedestal/pedestal.interceptor &quot;1.0.0-rc-1&quot;]</title>
-    <link>https://clojars.org/io.pedestal/pedestal.interceptor/versions/1.0.0-rc-1</link>
-    <description></description>
-    <pubDate>Fri, 4 Dec 2026 13:43:22 +0000</pubDate>
   </item>
   </channel>
 </rss>
