@@ -1,5 +1,3 @@
-{:created 1796523102267, :description "Planning math for a wall-mounted TV: screen size from the diagonal, screen-center height (42-48 in clamp on a plain wall, mantel + gap + half the height over a mantel), vertical viewing angles and a bracket rating of 1.5 x TV weight. Reference ranges follow the guides of Santa Clarita TV Mounting, an independent local installer (not a licensed contractor). Planning aid, not a quote.", :group_name "net.clojars.santaclaritatvmounting", :jar_name "tv-mount-planner", :version "0.1.2"}
-{:created 1796528419008, :description nil, :group_name "io.github.clojure-quant", :jar_name "quanta-calendar", :version "0.6.34"}
 {:created 1796536717990, :description "A super-micro-framework for server-rendered Clojure web applications: routing, sessions, errors, a page shell, htmx.", :group_name "dev.arkaitz", :jar_name "web-base", :version "0.31.0"}
 {:created 1796540989308, :description "Data security framework for Clojure", :group_name "com.taoensso", :jar_name "tempel", :version "1.3.0-alpha1"}
 {:created 1796545619434, :description "Fast, portable CBOR serialization for Clojure and ClojureScript, in a format other languages can read.", :group_name "org.replikativ", :jar_name "boring", :version "0.1.43"}
@@ -230,9 +228,6 @@
 {:created 1796767089847, :description "Reactive computation you can fork. Incremental reactive computation for Clojure/ClojureScript with cached spins, mutable signals, copy-on-write forking, and a typed delta algebra.", :group_name "org.replikativ", :jar_name "spindel", :version "0.2.204"}
 {:created 1796769442010, :description "Unified copy-on-write memory model protocols for heterogeneous storage systems", :group_name "org.replikativ", :jar_name "yggdrasil", :version "0.4.54"}
 {:created 1796770676973, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-ansatz", :version "0.1.6"}
-{:created 1796770687164, :description "project-pangolin: a from-scratch implementation of Clojure (clojure.lang, clojure.core and the bundled libs)", :group_name "org.clojars.jj", :jar_name "project-pangolin", :version "0.1.0-SNAPSHOT"}
-{:created 1796770695114, :description "Test suite for project-pangolin", :group_name "org.clojars.jj", :jar_name "project-pangolin-test", :version "0.1.0-SNAPSHOT"}
-{:created 1796770702063, :description "Benchmark harness: warms a fn up until the JIT has settled, then reports ns per call, GC time and bytes allocated per call as one EDN line. Portable: runs on Clojure and on project-pangolin.", :group_name "org.clojars.jj", :jar_name "bench-harness", :version "0.1.0-SNAPSHOT"}
 {:created 1796772593030, :description "Unified copy-on-write memory model protocols for heterogeneous storage systems", :group_name "org.replikativ", :jar_name "yggdrasil", :version "0.4.64"}
 {:created 1796772687609, :description "Official Clojure client for the copy.top API (https://copy.top): what top fomo, pumpfun and Hyperliquid traders buy and sell. No account or key needed; nothing here places an order.", :group_name "net.clojars.copytop", :jar_name "copytop", :version "0.1.1"}
 {:created 1796776787013, :description "Probabilistic inference in forkable worlds: SMC, particle MCMC, MCMC over traces, HMC blocks, variational inference and counterfactuals on spindel savepoints.", :group_name "org.replikativ", :jar_name "foerster", :version "0.2.142"}
@@ -254,3 +249,8 @@
 {:created 1796800590690, :description "Simple, high-performance event-driven HTTP client+server for Clojure", :group_name "http-kit", :jar_name "http-kit", :version "2.9.0"}
 {:created 1796803173827, :description "CLJS development tools", :group_name "thheller", :jar_name "shadow-cljs", :version "3.6.0"}
 {:created 1796803356140, :description "A collection of nREPL middleware designed to enhance Clojure editors.", :group_name "cider", :jar_name "cider-nrepl", :version "0.65.0-alpha2"}
+{:created 1796804860377, :description "project-pangolin: a from-scratch implementation of Clojure (clojure.lang, clojure.core and the bundled libs)", :group_name "org.clojars.jj", :jar_name "project-pangolin", :version "0.1.0-SNAPSHOT"}
+{:created 1796804867655, :description "Test suite for project-pangolin", :group_name "org.clojars.jj", :jar_name "project-pangolin-test", :version "0.1.0-SNAPSHOT"}
+{:created 1796804874600, :description "Benchmark harness: warms a fn up until the JIT has settled, then reports ns per call, GC time and bytes allocated per call as one EDN line. Portable: runs on Clojure and on project-pangolin.", :group_name "org.clojars.jj", :jar_name "bench-harness", :version "0.1.0-SNAPSHOT"}
+{:created 1796806180961, :description "A fertile ground for Clojure tooling", :group_name "cider", :jar_name "orchard", :version "0.50.0"}
+{:created 1796806957390, :description "A collection of nREPL middleware designed to enhance Clojure editors.", :group_name "cider", :jar_name "cider-nrepl", :version "0.65.0-alpha3"}

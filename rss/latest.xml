@@ -4,7 +4,42 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Wed, 9 Dec 2026 08:03:04 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 9 Dec 2026 09:02:53 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/cider/cider-nrepl/versions/0.65.0-alpha3</guid>
+    <title>[cider/cider-nrepl &quot;0.65.0-alpha3&quot;]</title>
+    <link>https://clojars.org/cider/cider-nrepl/versions/0.65.0-alpha3</link>
+    <description>A collection of nREPL middleware designed to enhance Clojure editors.</description>
+    <pubDate>Wed, 9 Dec 2026 09:02:37 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/cider/orchard/versions/0.50.0</guid>
+    <title>[cider/orchard &quot;0.50.0&quot;]</title>
+    <link>https://clojars.org/cider/orchard/versions/0.50.0</link>
+    <description>A fertile ground for Clojure tooling</description>
+    <pubDate>Wed, 9 Dec 2026 08:49:40 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.clojars.jj/bench-harness/versions/0.1.0-SNAPSHOT</guid>
+    <title>[org.clojars.jj/bench-harness &quot;0.1.0-SNAPSHOT&quot;]</title>
+    <link>https://clojars.org/org.clojars.jj/bench-harness/versions/0.1.0-SNAPSHOT</link>
+    <description>Benchmark harness: warms a fn up until the JIT has settled, then reports ns per call, GC time and bytes allocated per call as one EDN line. Portable: runs on Clojure and on project-pangolin.</description>
+    <pubDate>Wed, 9 Dec 2026 08:27:54 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.clojars.jj/project-pangolin-test/versions/0.1.0-SNAPSHOT</guid>
+    <title>[org.clojars.jj/project-pangolin-test &quot;0.1.0-SNAPSHOT&quot;]</title>
+    <link>https://clojars.org/org.clojars.jj/project-pangolin-test/versions/0.1.0-SNAPSHOT</link>
+    <description>Test suite for project-pangolin</description>
+    <pubDate>Wed, 9 Dec 2026 08:27:47 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.clojars.jj/project-pangolin/versions/0.1.0-SNAPSHOT</guid>
+    <title>[org.clojars.jj/project-pangolin &quot;0.1.0-SNAPSHOT&quot;]</title>
+    <link>https://clojars.org/org.clojars.jj/project-pangolin/versions/0.1.0-SNAPSHOT</link>
+    <description>project-pangolin: a from-scratch implementation of Clojure (clojure.lang, clojure.core and the bundled libs)</description>
+    <pubDate>Wed, 9 Dec 2026 08:27:40 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/cider/cider-nrepl/versions/0.65.0-alpha2</guid>
     <title>[cider/cider-nrepl &quot;0.65.0-alpha2&quot;]</title>
@@ -151,27 +186,6 @@
     <link>https://clojars.org/org.replikativ/yggdrasil/versions/0.4.64</link>
     <description>Unified copy-on-write memory model protocols for heterogeneous storage systems</description>
     <pubDate>Tue, 8 Dec 2026 23:29:53 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.clojars.jj/bench-harness/versions/0.1.0-SNAPSHOT</guid>
-    <title>[org.clojars.jj/bench-harness &quot;0.1.0-SNAPSHOT&quot;]</title>
-    <link>https://clojars.org/org.clojars.jj/bench-harness/versions/0.1.0-SNAPSHOT</link>
-    <description>Benchmark harness: warms a fn up until the JIT has settled, then reports ns per call, GC time and bytes allocated per call as one EDN line. Portable: runs on Clojure and on project-pangolin.</description>
-    <pubDate>Tue, 8 Dec 2026 22:58:22 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.clojars.jj/project-pangolin-test/versions/0.1.0-SNAPSHOT</guid>
-    <title>[org.clojars.jj/project-pangolin-test &quot;0.1.0-SNAPSHOT&quot;]</title>
-    <link>https://clojars.org/org.clojars.jj/project-pangolin-test/versions/0.1.0-SNAPSHOT</link>
-    <description>Test suite for project-pangolin</description>
-    <pubDate>Tue, 8 Dec 2026 22:58:15 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.clojars.jj/project-pangolin/versions/0.1.0-SNAPSHOT</guid>
-    <title>[org.clojars.jj/project-pangolin &quot;0.1.0-SNAPSHOT&quot;]</title>
-    <link>https://clojars.org/org.clojars.jj/project-pangolin/versions/0.1.0-SNAPSHOT</link>
-    <description>project-pangolin: a from-scratch implementation of Clojure (clojure.lang, clojure.core and the bundled libs)</description>
-    <pubDate>Tue, 8 Dec 2026 22:58:07 +0000</pubDate>
   </item>
   <item>
     <guid>https://clojars.org/io.github.hive-agi/hive-ansatz/versions/0.1.6</guid>
@@ -1785,20 +1799,6 @@
     <link>https://clojars.org/dev.arkaitz/web-base/versions/0.31.0</link>
     <description>A super-micro-framework for server-rendered Clojure web applications: routing, sessions, errors, a page shell, htmx.</description>
     <pubDate>Sun, 6 Dec 2026 05:58:37 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.clojure-quant/quanta-calendar/versions/0.6.34</guid>
-    <title>[io.github.clojure-quant/quanta-calendar &quot;0.6.34&quot;]</title>
-    <link>https://clojars.org/io.github.clojure-quant/quanta-calendar/versions/0.6.34</link>
-    <description></description>
-    <pubDate>Sun, 6 Dec 2026 03:40:19 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/net.clojars.santaclaritatvmounting/tv-mount-planner/versions/0.1.2</guid>
-    <title>[net.clojars.santaclaritatvmounting/tv-mount-planner &quot;0.1.2&quot;]</title>
-    <link>https://clojars.org/net.clojars.santaclaritatvmounting/tv-mount-planner/versions/0.1.2</link>
-    <description>Planning math for a wall-mounted TV: screen size from the diagonal, screen-center height (42-48 in clamp on a plain wall, mantel + gap + half the height over a mantel), vertical viewing angles and a bracket rating of 1.5 x TV weight. Reference ranges follow the guides of Santa Clarita TV Mounting, an independent local installer (not a licensed contractor). Planning aid, not a quote.</description>
-    <pubDate>Sun, 6 Dec 2026 02:11:42 +0000</pubDate>
   </item>
   </channel>
 </rss>
