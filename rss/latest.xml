@@ -4,7 +4,105 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Thu, 10 Dec 2026 08:02:57 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 09:02:46 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/clj-kondo/versions/2026.12.08-SNAPSHOT</guid>
+    <title>[clj-kondo &quot;2026.12.08-SNAPSHOT&quot;]</title>
+    <link>https://clojars.org/clj-kondo/versions/2026.12.08-SNAPSHOT</link>
+    <description>A linter for Clojure that sparks joy.</description>
+    <pubDate>Thu, 10 Dec 2026 08:57:54 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-server-jetty/versions/0.10.470</guid>
+    <title>[im.ttalk/clj-agent-server-jetty &quot;0.10.470&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-server-jetty/versions/0.10.470</link>
+    <description>clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server</description>
+    <pubDate>Thu, 10 Dec 2026 08:08:21 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-server/versions/0.10.470</guid>
+    <title>[im.ttalk/clj-agent-server &quot;0.10.470&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-server/versions/0.10.470</link>
+    <description>clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)</description>
+    <pubDate>Thu, 10 Dec 2026 08:08:10 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-server-core/versions/0.10.470</guid>
+    <title>[im.ttalk/clj-agent-server-core &quot;0.10.470&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-server-core/versions/0.10.470</link>
+    <description>clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push</description>
+    <pubDate>Thu, 10 Dec 2026 08:07:57 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-tools/versions/0.10.470</guid>
+    <title>[im.ttalk/clj-agent-tools &quot;0.10.470&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-tools/versions/0.10.470</link>
+    <description>clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)</description>
+    <pubDate>Thu, 10 Dec 2026 08:07:46 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-a2a/versions/0.10.470</guid>
+    <title>[im.ttalk/clj-agent-a2a &quot;0.10.470&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-a2a/versions/0.10.470</link>
+    <description>clj-agent A2A - Agent2Agent protocol 1.0 (tasks / store &amp; executor adapters / framework-neutral endpoint / client)</description>
+    <pubDate>Thu, 10 Dec 2026 08:07:34 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-agui/versions/0.10.470</guid>
+    <title>[im.ttalk/clj-agent-agui &quot;0.10.470&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-agui/versions/0.10.470</link>
+    <description>clj-agent AGUI - Agent runtime backend (run registry / event stream / AG-UI codec)</description>
+    <pubDate>Thu, 10 Dec 2026 08:07:23 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-mcp/versions/0.10.470</guid>
+    <title>[im.ttalk/clj-agent-mcp &quot;0.10.470&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-mcp/versions/0.10.470</link>
+    <description>clj-agent MCP - Model Context Protocol client + server (Streamable HTTP / stdio)</description>
+    <pubDate>Thu, 10 Dec 2026 08:07:11 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-provider/versions/0.10.470</guid>
+    <title>[im.ttalk/clj-agent-provider &quot;0.10.470&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-provider/versions/0.10.470</link>
+    <description>clj-agent LLM - LLM Provider Abstraction Module</description>
+    <pubDate>Thu, 10 Dec 2026 08:07:00 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-client/versions/0.10.470</guid>
+    <title>[im.ttalk/clj-agent-client &quot;0.10.470&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-client/versions/0.10.470</link>
+    <description>clj-agent Client - Agent runtime (client / ReAct loop / memory / subagent)</description>
+    <pubDate>Thu, 10 Dec 2026 08:06:48 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-core/versions/0.10.470</guid>
+    <title>[im.ttalk/clj-agent-core &quot;0.10.470&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-core/versions/0.10.470</link>
+    <description>clj-agent Core - ChatClient / ChatModel 原语与协议（对齐 Spring AI 命名）</description>
+    <pubDate>Thu, 10 Dec 2026 08:06:35 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-http-netty/versions/0.10.470</guid>
+    <title>[im.ttalk/clj-http-netty &quot;0.10.470&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-http-netty/versions/0.10.470</link>
+    <description>im.ttalk clj-http-netty - optional Netty HTTP/1.1 transport</description>
+    <pubDate>Thu, 10 Dec 2026 08:06:23 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-http-apache/versions/0.10.470</guid>
+    <title>[im.ttalk/clj-http-apache &quot;0.10.470&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-http-apache/versions/0.10.470</link>
+    <description>im.ttalk clj-http-apache - optional Apache HttpClient 5 async transport</description>
+    <pubDate>Thu, 10 Dec 2026 08:06:11 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-http/versions/0.10.470</guid>
+    <title>[im.ttalk/clj-http &quot;0.10.470&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-http/versions/0.10.470</link>
+    <description>im.ttalk clj-http - general-purpose zero-dependency HTTP client on java.net.http (request / async / line streaming / SSE / proxy)</description>
+    <pubDate>Thu, 10 Dec 2026 08:05:58 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/io.github.hanshs474/luroa-mcp/versions/0.1.0</guid>
     <title>[io.github.hanshs474/luroa-mcp &quot;0.1.0&quot;]</title>
@@ -1248,13 +1346,6 @@
     <pubDate>Mon, 7 Dec 2026 15:09:53 +0000</pubDate>
   </item>
   <item>
-    <guid>https://clojars.org/clj-kondo/versions/2026.12.08-SNAPSHOT</guid>
-    <title>[clj-kondo &quot;2026.12.08-SNAPSHOT&quot;]</title>
-    <link>https://clojars.org/clj-kondo/versions/2026.12.08-SNAPSHOT</link>
-    <description>A linter for Clojure that sparks joy.</description>
-    <pubDate>Mon, 7 Dec 2026 14:57:28 +0000</pubDate>
-  </item>
-  <item>
     <guid>https://clojars.org/io.github.hive-agi/hive-mcp/versions/1.20.2</guid>
     <title>[io.github.hive-agi/hive-mcp &quot;1.20.2&quot;]</title>
     <link>https://clojars.org/io.github.hive-agi/hive-mcp/versions/1.20.2</link>
@@ -1708,97 +1799,6 @@
     <link>https://clojars.org/net.clojars.savya/openai-clj/versions/1.0.0</link>
     <description>Idiomatic Clojure wrapper over the official OpenAI Java SDK.</description>
     <pubDate>Mon, 7 Dec 2026 01:39:40 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.clojure-quant/itera-pixi-timeseries/versions/0.1.84</guid>
-    <title>[io.github.clojure-quant/itera-pixi-timeseries &quot;0.1.84&quot;]</title>
-    <link>https://clojars.org/io.github.clojure-quant/itera-pixi-timeseries/versions/0.1.84</link>
-    <description></description>
-    <pubDate>Mon, 7 Dec 2026 01:02:52 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.clojure-quant/itera-plot/versions/0.1.84</guid>
-    <title>[io.github.clojure-quant/itera-plot &quot;0.1.84&quot;]</title>
-    <link>https://clojars.org/io.github.clojure-quant/itera-plot/versions/0.1.84</link>
-    <description></description>
-    <pubDate>Mon, 7 Dec 2026 01:02:40 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.clojure-quant/itera/versions/0.1.84</guid>
-    <title>[io.github.clojure-quant/itera &quot;0.1.84&quot;]</title>
-    <link>https://clojars.org/io.github.clojure-quant/itera/versions/0.1.84</link>
-    <description></description>
-    <pubDate>Mon, 7 Dec 2026 01:02:27 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2024</guid>
-    <title>[org.replikativ/datahike-http-server &quot;0.8.2024&quot;]</title>
-    <link>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2024</link>
-    <description>A durable datalog implementation adaptable for distribution.</description>
-    <pubDate>Mon, 7 Dec 2026 00:46:34 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/datahike/versions/0.8.2024</guid>
-    <title>[org.replikativ/datahike &quot;0.8.2024&quot;]</title>
-    <link>https://clojars.org/org.replikativ/datahike/versions/0.8.2024</link>
-    <description>A durable datalog implementation adaptable for distribution.</description>
-    <pubDate>Mon, 7 Dec 2026 00:45:40 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2022</guid>
-    <title>[org.replikativ/datahike-http-server &quot;0.8.2022&quot;]</title>
-    <link>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2022</link>
-    <description>A durable datalog implementation adaptable for distribution.</description>
-    <pubDate>Sun, 6 Dec 2026 23:57:13 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/datahike/versions/0.8.2022</guid>
-    <title>[org.replikativ/datahike &quot;0.8.2022&quot;]</title>
-    <link>https://clojars.org/org.replikativ/datahike/versions/0.8.2022</link>
-    <description>A durable datalog implementation adaptable for distribution.</description>
-    <pubDate>Sun, 6 Dec 2026 23:56:23 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.hive-agi/hive-spi/versions/1.5.2</guid>
-    <title>[io.github.hive-agi/hive-spi &quot;1.5.2&quot;]</title>
-    <link>https://clojars.org/io.github.hive-agi/hive-spi/versions/1.5.2</link>
-    <description></description>
-    <pubDate>Sun, 6 Dec 2026 23:24:04 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.hive-agi/hive-mcp/versions/1.20.1</guid>
-    <title>[io.github.hive-agi/hive-mcp &quot;1.20.1&quot;]</title>
-    <link>https://clojars.org/io.github.hive-agi/hive-mcp/versions/1.20.1</link>
-    <description></description>
-    <pubDate>Sun, 6 Dec 2026 23:08:33 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.hive-agi/hive-test/versions/0.6.1</guid>
-    <title>[io.github.hive-agi/hive-test &quot;0.6.1&quot;]</title>
-    <link>https://clojars.org/io.github.hive-agi/hive-test/versions/0.6.1</link>
-    <description></description>
-    <pubDate>Sun, 6 Dec 2026 22:04:27 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.hive-agi/hive-spi/versions/1.5.1</guid>
-    <title>[io.github.hive-agi/hive-spi &quot;1.5.1&quot;]</title>
-    <link>https://clojars.org/io.github.hive-agi/hive-spi/versions/1.5.1</link>
-    <description></description>
-    <pubDate>Sun, 6 Dec 2026 22:02:45 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.hive-agi/hive-dsl/versions/0.8.0</guid>
-    <title>[io.github.hive-agi/hive-dsl &quot;0.8.0&quot;]</title>
-    <link>https://clojars.org/io.github.hive-agi/hive-dsl/versions/0.8.0</link>
-    <description></description>
-    <pubDate>Sun, 6 Dec 2026 22:02:19 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.hive-agi/hive-mcp/versions/1.20.0</guid>
-    <title>[io.github.hive-agi/hive-mcp &quot;1.20.0&quot;]</title>
-    <link>https://clojars.org/io.github.hive-agi/hive-mcp/versions/1.20.0</link>
-    <description></description>
-    <pubDate>Sun, 6 Dec 2026 21:38:17 +0000</pubDate>
   </item>
   </channel>
 </rss>
