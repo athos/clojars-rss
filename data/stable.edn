@@ -1,4 +1,3 @@
-{:created 1796630468308, :description "MUI based Reagent/re-frame web primitives.", :group_name "com.alpha-prosoft", :jar_name "edd-web-primitives", :version "2.278.0"}
 {:created 1796630478493, :description "Playwright actions for edd-web-primitives, addressed by el-id.", :group_name "com.alpha-prosoft", :jar_name "edd-web-primitives-ui-sdk", :version "2.278.0"}
 {:created 1796630488688, :description nil, :group_name "com.alpha-prosoft", :jar_name "edd-web-widgets", :version "2.278.0"}
 {:created 1796632947390, :description "A fork of Re-frame, with the reactivity provided by Signaali via Siagent", :group_name "fi.metosin", :jar_name "si-frame", :version "1.4.3.1"}
@@ -254,3 +253,4 @@
 {:created 1796967317423, :description "clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push", :group_name "im.ttalk", :jar_name "clj-agent-server-core", :version "0.10.471"}
 {:created 1796967328160, :description "clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)", :group_name "im.ttalk", :jar_name "clj-agent-server", :version "0.10.471"}
 {:created 1796967339216, :description "clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server", :group_name "im.ttalk", :jar_name "clj-agent-server-jetty", :version "0.10.471"}
+{:created 1796973744159, :description "Reactive computation you can fork. Incremental reactive computation for Clojure/ClojureScript with cached spins, mutable signals, copy-on-write forking, and a typed delta algebra.", :group_name "org.replikativ", :jar_name "spindel", :version "0.2.205"}
