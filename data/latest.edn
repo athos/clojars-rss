@@ -1,19 +1,3 @@
-{:created 1796669621477, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-olympus-vscode", :version "0.1.1"}
-{:created 1796673321702, :description "speclj: Pronounced 'speckle', is a Behavior Driven Development framework for Clojure.", :group_name "speclj", :jar_name "speclj", :version "3.14.1"}
-{:created 1796673350923, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-spi", :version "1.5.6"}
-{:created 1796673437470, :description "SIMD-accelerated columnar analytics for the JVM", :group_name "org.replikativ", :jar_name "stratum", :version "0.3.88"}
-{:created 1796674242539, :description "The YS (YAMLScript) v0 standard library for Clojure runtimes.\n  Code compiled with `ys -T bb|clj|jolt|glj` runs on babashka, JVM\n  Clojure, jolt and glojure with this library on the classpath.", :group_name "org.yamlscript", :jar_name "ys.v0", :version "0.3.8"}
-{:created 1796674306275, :description "YAMLScript is a functional programming language whose syntax is encoded in\n  YAML.", :group_name "org.yamlscript", :jar_name "clj-yamlscript", :version "0.3.8"}
-{:created 1796675855410, :description "Idiomatic Clojure wrapper over the official Anthropic Java SDK", :group_name "net.clojars.savya", :jar_name "anthropic-clj", :version "1.0.0"}
-{:created 1796675992967, :description "Embedded approximate-nearest-neighbor vector search for Clojure: an in-process ANN index.", :group_name "net.clojars.savya", :jar_name "vector-search-clj", :version "0.8.1"}
-{:created 1796676221542, :description "Represent and manipulate various Internet entities as data.", :group_name "net.clojars.savya", :jar_name "inet.data", :version "3.0.4"}
-{:created 1796676397050, :description nil, :group_name "net.clojars.savya", :jar_name "buddy-auth", :version "6.0.2"}
-{:created 1796676598895, :description "Library for managing tasks synchronized with a CalDAV server", :group_name "com.github.dgknght", :jar_name "clj-tasks", :version "0.1.6"}
-{:created 1796676634355, :description "Dynamic MCP servers, agent skills, native functions, HTTP endpoints and A2A agents as one uniform Tool interface, with a built-in tool-calling client loop.", :group_name "net.clojars.muthuishere", :jar_name "toolnexus", :version "0.31.0"}
-{:created 1796676803976, :description "A library for function memoization.", :group_name "org.clojars.roklenarcic", :jar_name "memento", :version "3.1.104"}
-{:created 1796676816381, :description "PostgreSQL helpers for Clojure: environment- and .pgpass-aware connection specs, HikariCP pooling, and next.jdbc type coercion for JSON/JSONB, arrays, inet and enums. PostGIS support lives in the psql-clj-gis companion.", :group_name "net.clojars.savya", :jar_name "psql-clj", :version "2.4.9"}
-{:created 1796676828778, :description "AWS RDS/Aurora IAM authentication for psql-clj: build a db-spec whose password is a short-lived RDS IAM auth token.", :group_name "net.clojars.savya", :jar_name "psql-clj-aws", :version "3.0.8"}
-{:created 1796678187955, :description "Enhanced throw, try, leveraging Clojure's capabilities.", :group_name "org.clj-commons", :jar_name "slingshot", :version "0.14.25-SNAPSHOT"}
 {:created 1796678307802, :description "composable plotting in Clojure", :group_name "org.scicloj", :jar_name "plotje", :version "0.19.0"}
 {:created 1796680394384, :description "Raw package for magic (libmagic).", :group_name "org.jank-lang.commons", :jar_name "magic-sys", :version "2026.12-1"}
 {:created 1796683826530, :description "Idiomatic Clojure wrapper over DJL's HuggingFace tokenizers (native Rust tokenizers via JNI): encode, decode, and count tokens.", :group_name "net.clojars.savya", :jar_name "tokenizers-clj", :version "0.11.3"}
@@ -254,3 +238,19 @@
 {:created 1797109321534, :description "Reactive computation you can fork. Incremental reactive computation for Clojure/ClojureScript with cached spins, mutable signals, copy-on-write forking, and a typed delta algebra.", :group_name "org.replikativ", :jar_name "spindel", :version "0.2.213"}
 {:created 1797109822237, :description "Persistent logs, snapshots and restartable projections for Spindel", :group_name "org.replikativ", :jar_name "spindel-streams", :version "0.1.7"}
 {:created 1797111001169, :description "Spindel RPC, signal sync and durable stream replication over Kabel", :group_name "org.replikativ", :jar_name "spindel-distributed", :version "0.1.66"}
+{:created 1797115351914, :description nil, :group_name "com.biffweb", :jar_name "stuff", :version "2.0.8"}
+{:created 1797115359650, :description nil, :group_name "com.biffweb", :jar_name "core", :version "2.0.8"}
+{:created 1797115367306, :description nil, :group_name "com.biffweb", :jar_name "config", :version "2.0.8"}
+{:created 1797115375087, :description nil, :group_name "com.biffweb", :jar_name "fx", :version "2.0.8"}
+{:created 1797115382971, :description nil, :group_name "com.biffweb", :jar_name "graph", :version "2.0.8"}
+{:created 1797115390775, :description nil, :group_name "com.biffweb", :jar_name "sqlite", :version "2.0.8"}
+{:created 1797115398715, :description nil, :group_name "com.biffweb", :jar_name "xtdb", :version "2.0.8"}
+{:created 1797115406488, :description nil, :group_name "com.biffweb", :jar_name "ring", :version "2.0.8"}
+{:created 1797115414354, :description nil, :group_name "com.biffweb", :jar_name "datastar", :version "2.0.8"}
+{:created 1797115422122, :description nil, :group_name "com.biffweb", :jar_name "run", :version "2.0.8"}
+{:created 1797115431514, :description nil, :group_name "com.biffweb", :jar_name "tasks", :version "2.0.8"}
+{:created 1797115439176, :description nil, :group_name "com.biffweb", :jar_name "background", :version "2.0.8"}
+{:created 1797115447282, :description nil, :group_name "com.biffweb", :jar_name "authenticate", :version "2.0.8"}
+{:created 1797115455108, :description nil, :group_name "com.biffweb", :jar_name "admin", :version "2.0.8"}
+{:created 1797115462976, :description nil, :group_name "com.biffweb", :jar_name "defaults", :version "2.0.8"}
+{:created 1797116004513, :description "Lightweight Clojure/ClojureScript library for partial continuation-passing style transformations.", :group_name "org.replikativ", :jar_name "partial-cps", :version "0.1.75"}
