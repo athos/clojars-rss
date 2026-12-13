@@ -4,7 +4,42 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Sun, 13 Dec 2026 17:01:12 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 18:02:43 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/io.github.pfeodrippe/bomsom-viz/versions/0.1.0-SNAPSHOT</guid>
+    <title>[io.github.pfeodrippe/bomsom-viz &quot;0.1.0-SNAPSHOT&quot;]</title>
+    <link>https://clojars.org/io.github.pfeodrippe/bomsom-viz/versions/0.1.0-SNAPSHOT</link>
+    <description>bomsom&#39;s cards for the cards window: the server, its levels, a scope, a spectrum and the synths with their controls, drawn every frame.</description>
+    <pubDate>Sun, 13 Dec 2026 17:41:48 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/io.github.pfeodrippe/bomsom/versions/0.1.0-SNAPSHOT</guid>
+    <title>[io.github.pfeodrippe/bomsom &quot;0.1.0-SNAPSHOT&quot;]</title>
+    <link>https://clojars.org/io.github.pfeodrippe/bomsom/versions/0.1.0-SNAPSHOT</link>
+    <description>Sound from jank: SuperCollider&#39;s server in the process (supercollider-sys), driven from the REPL.</description>
+    <pubDate>Sun, 13 Dec 2026 17:41:40 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/io.github.pfeodrippe/cards/versions/0.1.0-SNAPSHOT</guid>
+    <title>[io.github.pfeodrippe/cards &quot;0.1.0-SNAPSHOT&quot;]</title>
+    <link>https://clojars.org/io.github.pfeodrippe/cards/versions/0.1.0-SNAPSHOT</link>
+    <description>A window of cards (Dear ImGui) following a jank REPL: each evaluation drawn by what its value is.</description>
+    <pubDate>Sun, 13 Dec 2026 17:41:31 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/io.github.pfeodrippe/jankifier/versions/0.1.0-SNAPSHOT</guid>
+    <title>[io.github.pfeodrippe/jankifier &quot;0.1.0-SNAPSHOT&quot;]</title>
+    <link>https://clojars.org/io.github.pfeodrippe/jankifier/versions/0.1.0-SNAPSHOT</link>
+    <description>Utils for writing more jank than C++.</description>
+    <pubDate>Sun, 13 Dec 2026 17:41:23 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/io.github.pfeodrippe/supercollider-sys/versions/0.1.0-SNAPSHOT</guid>
+    <title>[io.github.pfeodrippe/supercollider-sys &quot;0.1.0-SNAPSHOT&quot;]</title>
+    <link>https://clojars.org/io.github.pfeodrippe/supercollider-sys/versions/0.1.0-SNAPSHOT</link>
+    <description>SuperCollider&#39;s server as a library (libscsynth), its UGen plugins and its C API, and its language (sclang), for jank.</description>
+    <pubDate>Sun, 13 Dec 2026 17:41:15 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/org.clojars.frozenlock/dresser-impl-bbolt/versions/0.4.0</guid>
     <title>[org.clojars.frozenlock/dresser-impl-bbolt &quot;0.4.0&quot;]</title>
@@ -1761,41 +1796,6 @@
     <link>https://clojars.org/org.clojars.gixxi/lambdaroyal-memory/versions/1.6.0</link>
     <description>STM-based in-memory database storing persistent data structures</description>
     <pubDate>Tue, 8 Dec 2026 10:42:08 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.github.tamizhvendan/honeyeql/versions/2.0.11</guid>
-    <title>[com.github.tamizhvendan/honeyeql &quot;2.0.11&quot;]</title>
-    <link>https://clojars.org/com.github.tamizhvendan/honeyeql/versions/2.0.11</link>
-    <description>HoneyEQL enables you to query database using the EQL.</description>
-    <pubDate>Tue, 8 Dec 2026 09:42:16 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/cc.scarlet/anyver/versions/0.4.0</guid>
-    <title>[cc.scarlet/anyver &quot;0.4.0&quot;]</title>
-    <link>https://clojars.org/cc.scarlet/anyver/versions/0.4.0</link>
-    <description></description>
-    <pubDate>Tue, 8 Dec 2026 09:12:21 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/lupapiste/document-search-commons/versions/3.1.0</guid>
-    <title>[lupapiste/document-search-commons &quot;3.1.0&quot;]</title>
-    <link>https://clojars.org/lupapiste/document-search-commons/versions/3.1.0</link>
-    <description>Common document search related code shared between lupadoku and onkalo applications</description>
-    <pubDate>Tue, 8 Dec 2026 08:27:12 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/net.clojars.campkitchen/camp-units/versions/0.1.0</guid>
-    <title>[net.clojars.campkitchen/camp-units &quot;0.1.0&quot;]</title>
-    <link>https://clojars.org/net.clojars.campkitchen/camp-units/versions/0.1.0</link>
-    <description>Exact US customary / metric unit conversion (volume and mass), Fahrenheit/Celsius, recipe scaling and a trip water multiplier for camp cooking. Pure Clojure, no dependencies beyond Clojure itself.</description>
-    <pubDate>Tue, 8 Dec 2026 08:24:39 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.domaindrivenarchitecture/dda-build-clj/versions/3.3.18</guid>
-    <title>[org.domaindrivenarchitecture/dda-build-clj &quot;3.3.18&quot;]</title>
-    <link>https://clojars.org/org.domaindrivenarchitecture/dda-build-clj/versions/3.3.18</link>
-    <description>build script support lib</description>
-    <pubDate>Tue, 8 Dec 2026 08:17:13 +0000</pubDate>
   </item>
   </channel>
 </rss>
