@@ -1,4 +1,3 @@
-{:created 1796676816381, :description "PostgreSQL helpers for Clojure: environment- and .pgpass-aware connection specs, HikariCP pooling, and next.jdbc type coercion for JSON/JSONB, arrays, inet and enums. PostGIS support lives in the psql-clj-gis companion.", :group_name "net.clojars.savya", :jar_name "psql-clj", :version "2.4.9"}
 {:created 1796676828778, :description "AWS RDS/Aurora IAM authentication for psql-clj: build a db-spec whose password is a short-lived RDS IAM auth token.", :group_name "net.clojars.savya", :jar_name "psql-clj-aws", :version "3.0.8"}
 {:created 1796678307802, :description "composable plotting in Clojure", :group_name "org.scicloj", :jar_name "plotje", :version "0.19.0"}
 {:created 1796680394384, :description "Raw package for magic (libmagic).", :group_name "org.jank-lang.commons", :jar_name "magic-sys", :version "2026.12-1"}
@@ -254,3 +253,4 @@
 {:created 1797139656366, :description "Lithuanian public holidays (nedarbo dienos), memorial days and moveable feasts: dates for any year and working day checks.", :group_name "net.clojars.ellolt", :jar_name "lietuvos-sventes", :version "1.0.0"}
 {:created 1797150003788, :description "Lightweight Clojure/ClojureScript library for partial continuation-passing style transformations.", :group_name "org.replikativ", :jar_name "partial-cps", :version "0.1.77"}
 {:created 1797152087247, :description "A memento cache using Redis", :group_name "org.clojars.roklenarcic", :jar_name "memento-redis", :version "3.1.46"}
+{:created 1797152970281, :description "Reactive computation you can fork. Incremental reactive computation for Clojure/ClojureScript with cached spins, mutable signals, copy-on-write forking, and a typed delta algebra.", :group_name "org.replikativ", :jar_name "spindel", :version "0.2.214"}
