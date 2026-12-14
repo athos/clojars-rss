@@ -1,8 +1,3 @@
-{:created 1796792308555, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.2.395"}
-{:created 1796792323546, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.2.395"}
-{:created 1796795306476, :description "A zero-dependency, pure-functional graph and network analysis library for Clojure, ClojureScript, and Babashka.", :group_name "io.github.funcnado", :jar_name "jaal", :version "0.2.0"}
-{:created 1796799256200, :description "Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work. Zero-dependency Clojure spec helper for Luroa.", :group_name "io.github.hanshs474", :jar_name "luroa-spec", :version "0.1.0"}
-{:created 1796800590690, :description "Simple, high-performance event-driven HTTP client+server for Clojure", :group_name "http-kit", :jar_name "http-kit", :version "2.9.0"}
 {:created 1796803173827, :description "CLJS development tools", :group_name "thheller", :jar_name "shadow-cljs", :version "3.6.0"}
 {:created 1796803356140, :description "A collection of nREPL middleware designed to enhance Clojure editors.", :group_name "cider", :jar_name "cider-nrepl", :version "0.65.0-alpha2"}
 {:created 1796806180961, :description "A fertile ground for Clojure tooling", :group_name "cider", :jar_name "orchard", :version "0.50.0"}
@@ -254,3 +249,8 @@
 {:created 1797239928362, :description "clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push", :group_name "im.ttalk", :jar_name "clj-agent-server-core", :version "1.0.477"}
 {:created 1797239938788, :description "clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)", :group_name "im.ttalk", :jar_name "clj-agent-server", :version "1.0.477"}
 {:created 1797239949291, :description "clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server", :group_name "im.ttalk", :jar_name "clj-agent-server-jetty", :version "1.0.477"}
+{:created 1797242975528, :description "Durable cross-platform key-value store protocol with core.async.", :group_name "org.replikativ", :jar_name "konserve", :version "0.9.418"}
+{:created 1797243426473, :description "Light-weight ClojureScript dialect", :group_name "io.github.squint-cljs", :jar_name "squint", :version "0.16.218"}
+{:created 1797244416329, :description "HTTP client for Clojure and Babashka built on java.net.http", :group_name "org.babashka", :jar_name "http-client", :version "0.4.27"}
+{:created 1797245152129, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2029"}
+{:created 1797245198667, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2029"}
