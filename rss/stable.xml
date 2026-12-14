@@ -4,7 +4,77 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Mon, 14 Dec 2026 04:02:41 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 05:02:41 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/org.replikativ/konserve-jdbc/versions/0.2.105</guid>
+    <title>[org.replikativ/konserve-jdbc &quot;0.2.105&quot;]</title>
+    <link>https://clojars.org/org.replikativ/konserve-jdbc/versions/0.2.105</link>
+    <description>A generic JDBC backend for konserve.</description>
+    <pubDate>Mon, 14 Dec 2026 04:54:33 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/konserve-s3/versions/0.1.50</guid>
+    <title>[org.replikativ/konserve-s3 &quot;0.1.50&quot;]</title>
+    <link>https://clojars.org/org.replikativ/konserve-s3/versions/0.1.50</link>
+    <description>Konserve S3 Backend</description>
+    <pubDate>Mon, 14 Dec 2026 04:54:25 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/konserve-lmdb/versions/0.1.22</guid>
+    <title>[org.replikativ/konserve-lmdb &quot;0.1.22&quot;]</title>
+    <link>https://clojars.org/org.replikativ/konserve-lmdb/versions/0.1.22</link>
+    <description></description>
+    <pubDate>Mon, 14 Dec 2026 04:53:42 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/konserve-redis/versions/0.1.32</guid>
+    <title>[org.replikativ/konserve-redis &quot;0.1.32&quot;]</title>
+    <link>https://clojars.org/org.replikativ/konserve-redis/versions/0.1.32</link>
+    <description>Konserve Redis Backend</description>
+    <pubDate>Mon, 14 Dec 2026 04:53:06 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/konserve-dynamodb/versions/0.1.38</guid>
+    <title>[org.replikativ/konserve-dynamodb &quot;0.1.38&quot;]</title>
+    <link>https://clojars.org/org.replikativ/konserve-dynamodb/versions/0.1.38</link>
+    <description>Konserve DynamoDB Backend</description>
+    <pubDate>Mon, 14 Dec 2026 04:53:06 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/konserve-gcs/versions/0.1.25</guid>
+    <title>[org.replikativ/konserve-gcs &quot;0.1.25&quot;]</title>
+    <link>https://clojars.org/org.replikativ/konserve-gcs/versions/0.1.25</link>
+    <description>Konserve GCS Backend</description>
+    <pubDate>Mon, 14 Dec 2026 04:52:57 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/konserve-rocksdb/versions/0.2.29</guid>
+    <title>[org.replikativ/konserve-rocksdb &quot;0.2.29&quot;]</title>
+    <link>https://clojars.org/org.replikativ/konserve-rocksdb/versions/0.2.29</link>
+    <description>Konserve RocksDB Backend</description>
+    <pubDate>Mon, 14 Dec 2026 04:52:06 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/konserve-azure-blob/versions/0.1.7</guid>
+    <title>[org.replikativ/konserve-azure-blob &quot;0.1.7&quot;]</title>
+    <link>https://clojars.org/org.replikativ/konserve-azure-blob/versions/0.1.7</link>
+    <description>Azure Blob Storage backend for konserve</description>
+    <pubDate>Mon, 14 Dec 2026 04:52:06 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/konserve/versions/0.9.417</guid>
+    <title>[org.replikativ/konserve &quot;0.9.417&quot;]</title>
+    <link>https://clojars.org/org.replikativ/konserve/versions/0.9.417</link>
+    <description>Durable cross-platform key-value store protocol with core.async.</description>
+    <pubDate>Mon, 14 Dec 2026 04:27:33 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/foerster/versions/0.2.147</guid>
+    <title>[org.replikativ/foerster &quot;0.2.147&quot;]</title>
+    <link>https://clojars.org/org.replikativ/foerster/versions/0.2.147</link>
+    <description>Probabilistic inference in forkable worlds: SMC, particle MCMC, MCMC over traces, HMC blocks, variational inference and counterfactuals on spindel savepoints.</description>
+    <pubDate>Mon, 14 Dec 2026 04:24:48 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/im.ttalk/clj-agent-server-jetty/versions/1.0.475</guid>
     <title>[im.ttalk/clj-agent-server-jetty &quot;1.0.475&quot;]</title>
@@ -1726,76 +1796,6 @@
     <link>https://clojars.org/org.openvoxproject/puppetdb/versions/9.3.0</link>
     <description>OpenVox-integrated catalog and fact storage</description>
     <pubDate>Tue, 8 Dec 2026 18:46:45 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/dev.arkaitz/auth-base/versions/0.21.0</guid>
-    <title>[dev.arkaitz/auth-base &quot;0.21.0&quot;]</title>
-    <link>https://clojars.org/dev.arkaitz/auth-base/versions/0.21.0</link>
-    <description>Magic-link authentication as a web-base plugin: issue a challenge, redeem it once, hand back a subject, with a standard, brandable sign-in. The ceremony itself runs under any Ring host.</description>
-    <pubDate>Tue, 8 Dec 2026 18:09:40 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.github.dgknght/clj-tasks/versions/0.1.7</guid>
-    <title>[com.github.dgknght/clj-tasks &quot;0.1.7&quot;]</title>
-    <link>https://clojars.org/com.github.dgknght/clj-tasks/versions/0.1.7</link>
-    <description>Library for managing tasks synchronized with a CalDAV server</description>
-    <pubDate>Tue, 8 Dec 2026 18:04:40 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.openvoxproject/puppetserver/versions/9.3.0</guid>
-    <title>[org.openvoxproject/puppetserver &quot;9.3.0&quot;]</title>
-    <link>https://clojars.org/org.openvoxproject/puppetserver/versions/9.3.0</link>
-    <description>OpenVox Server</description>
-    <pubDate>Tue, 8 Dec 2026 15:58:21 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.openvoxproject/trapperkeeper-authorization/versions/2.5.1</guid>
-    <title>[org.openvoxproject/trapperkeeper-authorization &quot;2.5.1&quot;]</title>
-    <link>https://clojars.org/org.openvoxproject/trapperkeeper-authorization/versions/2.5.1</link>
-    <description>Trapperkeeper authorization system</description>
-    <pubDate>Tue, 8 Dec 2026 14:20:13 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.jepsen/redis/versions/0.2.0</guid>
-    <title>[io.jepsen/redis &quot;0.2.0&quot;]</title>
-    <link>https://clojars.org/io.jepsen/redis/versions/0.2.0</link>
-    <description>Jepsen tests for Redis</description>
-    <pubDate>Tue, 8 Dec 2026 13:41:26 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.pedestal/pedestal.embedded/versions/1.0.0-rc-2</guid>
-    <title>[io.pedestal/pedestal.embedded &quot;1.0.0-rc-2&quot;]</title>
-    <link>https://clojars.org/io.pedestal/pedestal.embedded/versions/1.0.0-rc-2</link>
-    <description></description>
-    <pubDate>Tue, 8 Dec 2026 13:19:05 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.pedestal/pedestal.http-kit/versions/1.0.0-rc-2</guid>
-    <title>[io.pedestal/pedestal.http-kit &quot;1.0.0-rc-2&quot;]</title>
-    <link>https://clojars.org/io.pedestal/pedestal.http-kit/versions/1.0.0-rc-2</link>
-    <description></description>
-    <pubDate>Tue, 8 Dec 2026 13:19:00 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.pedestal/pedestal.jetty/versions/1.0.0-rc-2</guid>
-    <title>[io.pedestal/pedestal.jetty &quot;1.0.0-rc-2&quot;]</title>
-    <link>https://clojars.org/io.pedestal/pedestal.jetty/versions/1.0.0-rc-2</link>
-    <description></description>
-    <pubDate>Tue, 8 Dec 2026 13:18:55 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.pedestal/pedestal.servlet/versions/1.0.0-rc-2</guid>
-    <title>[io.pedestal/pedestal.servlet &quot;1.0.0-rc-2&quot;]</title>
-    <link>https://clojars.org/io.pedestal/pedestal.servlet/versions/1.0.0-rc-2</link>
-    <description></description>
-    <pubDate>Tue, 8 Dec 2026 13:18:50 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.pedestal/pedestal.service/versions/1.0.0-rc-2</guid>
-    <title>[io.pedestal/pedestal.service &quot;1.0.0-rc-2&quot;]</title>
-    <link>https://clojars.org/io.pedestal/pedestal.service/versions/1.0.0-rc-2</link>
-    <description></description>
-    <pubDate>Tue, 8 Dec 2026 13:18:46 +0000</pubDate>
   </item>
   </channel>
 </rss>
