@@ -4,7 +4,49 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Mon, 14 Dec 2026 19:01:13 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 20:02:25 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/net.clojars.savya/openai-clj/versions/1.3.0</guid>
+    <title>[net.clojars.savya/openai-clj &quot;1.3.0&quot;]</title>
+    <link>https://clojars.org/net.clojars.savya/openai-clj/versions/1.3.0</link>
+    <description>Idiomatic Clojure wrapper over the official OpenAI Java SDK.</description>
+    <pubDate>Mon, 14 Dec 2026 19:45:34 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.bhauman/rebel-readline-nrepl/versions/0.1.12</guid>
+    <title>[com.bhauman/rebel-readline-nrepl &quot;0.1.12&quot;]</title>
+    <link>https://clojars.org/com.bhauman/rebel-readline-nrepl/versions/0.1.12</link>
+    <description></description>
+    <pubDate>Mon, 14 Dec 2026 19:41:01 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.bhauman/rebel-readline-cljs/versions/0.1.12</guid>
+    <title>[com.bhauman/rebel-readline-cljs &quot;0.1.12&quot;]</title>
+    <link>https://clojars.org/com.bhauman/rebel-readline-cljs/versions/0.1.12</link>
+    <description></description>
+    <pubDate>Mon, 14 Dec 2026 19:40:52 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.bhauman/rebel-readline/versions/0.1.12</guid>
+    <title>[com.bhauman/rebel-readline &quot;0.1.12&quot;]</title>
+    <link>https://clojars.org/com.bhauman/rebel-readline/versions/0.1.12</link>
+    <description></description>
+    <pubDate>Mon, 14 Dec 2026 19:40:35 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.cnuernber/charred/versions/1.050</guid>
+    <title>[com.cnuernber/charred &quot;1.050&quot;]</title>
+    <link>https://clojars.org/com.cnuernber/charred/versions/1.050</link>
+    <description></description>
+    <pubDate>Mon, 14 Dec 2026 19:17:31 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/io.github.hive-agi/autonomous/versions/0.3.7</guid>
+    <title>[io.github.hive-agi/autonomous &quot;0.3.7&quot;]</title>
+    <link>https://clojars.org/io.github.hive-agi/autonomous/versions/0.3.7</link>
+    <description></description>
+    <pubDate>Mon, 14 Dec 2026 19:07:44 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/io.github.hive-agi/hive-mcp/versions/1.20.4</guid>
     <title>[io.github.hive-agi/hive-mcp &quot;1.20.4&quot;]</title>
@@ -1754,48 +1796,6 @@
     <link>https://clojars.org/im.ttalk/clj-agent-provider/versions/0.10.470</link>
     <description>clj-agent LLM - LLM Provider Abstraction Module</description>
     <pubDate>Thu, 10 Dec 2026 08:07:00 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-agent-client/versions/0.10.470</guid>
-    <title>[im.ttalk/clj-agent-client &quot;0.10.470&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-agent-client/versions/0.10.470</link>
-    <description>clj-agent Client - Agent runtime (client / ReAct loop / memory / subagent)</description>
-    <pubDate>Thu, 10 Dec 2026 08:06:48 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-agent-core/versions/0.10.470</guid>
-    <title>[im.ttalk/clj-agent-core &quot;0.10.470&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-agent-core/versions/0.10.470</link>
-    <description>clj-agent Core - ChatClient / ChatModel 原语与协议（对齐 Spring AI 命名）</description>
-    <pubDate>Thu, 10 Dec 2026 08:06:35 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-http-netty/versions/0.10.470</guid>
-    <title>[im.ttalk/clj-http-netty &quot;0.10.470&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-http-netty/versions/0.10.470</link>
-    <description>im.ttalk clj-http-netty - optional Netty HTTP/1.1 transport</description>
-    <pubDate>Thu, 10 Dec 2026 08:06:23 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-http-apache/versions/0.10.470</guid>
-    <title>[im.ttalk/clj-http-apache &quot;0.10.470&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-http-apache/versions/0.10.470</link>
-    <description>im.ttalk clj-http-apache - optional Apache HttpClient 5 async transport</description>
-    <pubDate>Thu, 10 Dec 2026 08:06:11 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-http/versions/0.10.470</guid>
-    <title>[im.ttalk/clj-http &quot;0.10.470&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-http/versions/0.10.470</link>
-    <description>im.ttalk clj-http - general-purpose zero-dependency HTTP client on java.net.http (request / async / line streaming / SSE / proxy)</description>
-    <pubDate>Thu, 10 Dec 2026 08:05:58 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.hanshs474/luroa-mcp/versions/0.1.0</guid>
-    <title>[io.github.hanshs474/luroa-mcp &quot;0.1.0&quot;]</title>
-    <link>https://clojars.org/io.github.hanshs474/luroa-mcp/versions/0.1.0</link>
-    <description>Unlimited AI video &amp; image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work. Zero-dependency Clojure MCP manifest &amp; live pricing.md spec helper for Luroa.</description>
-    <pubDate>Thu, 10 Dec 2026 08:00:26 +0000</pubDate>
   </item>
   </channel>
 </rss>
