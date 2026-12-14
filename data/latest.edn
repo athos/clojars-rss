@@ -1,13 +1,3 @@
-{:created 1796889971405, :description "im.ttalk clj-http-apache - optional Apache HttpClient 5 async transport", :group_name "im.ttalk", :jar_name "clj-http-apache", :version "0.10.470"}
-{:created 1796889983214, :description "im.ttalk clj-http-netty - optional Netty HTTP/1.1 transport", :group_name "im.ttalk", :jar_name "clj-http-netty", :version "0.10.470"}
-{:created 1796889995552, :description "clj-agent Core - ChatClient / ChatModel 原语与协议（对齐 Spring AI 命名）", :group_name "im.ttalk", :jar_name "clj-agent-core", :version "0.10.470"}
-{:created 1796890008543, :description "clj-agent Client - Agent runtime (client / ReAct loop / memory / subagent)", :group_name "im.ttalk", :jar_name "clj-agent-client", :version "0.10.470"}
-{:created 1796890020621, :description "clj-agent LLM - LLM Provider Abstraction Module", :group_name "im.ttalk", :jar_name "clj-agent-provider", :version "0.10.470"}
-{:created 1796890031681, :description "clj-agent MCP - Model Context Protocol client + server (Streamable HTTP / stdio)", :group_name "im.ttalk", :jar_name "clj-agent-mcp", :version "0.10.470"}
-{:created 1796890043128, :description "clj-agent AGUI - Agent runtime backend (run registry / event stream / AG-UI codec)", :group_name "im.ttalk", :jar_name "clj-agent-agui", :version "0.10.470"}
-{:created 1796890054532, :description "clj-agent A2A - Agent2Agent protocol 1.0 (tasks / store & executor adapters / framework-neutral endpoint / client)", :group_name "im.ttalk", :jar_name "clj-agent-a2a", :version "0.10.470"}
-{:created 1796890066080, :description "clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)", :group_name "im.ttalk", :jar_name "clj-agent-tools", :version "0.10.470"}
-{:created 1796890077402, :description "clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push", :group_name "im.ttalk", :jar_name "clj-agent-server-core", :version "0.10.470"}
 {:created 1796890090043, :description "clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)", :group_name "im.ttalk", :jar_name "clj-agent-server", :version "0.10.470"}
 {:created 1796890101093, :description "clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server", :group_name "im.ttalk", :jar_name "clj-agent-server-jetty", :version "0.10.470"}
 {:created 1796894792781, :description "Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work.", :group_name "io.github.hanshs474", :jar_name "luroa-pricing", :version "0.1.0"}
@@ -254,3 +244,13 @@
 {:created 1797263250758, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-dirge", :version "0.2.6"}
 {:created 1797263382934, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-tmux", :version "0.2.13"}
 {:created 1797263432072, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-hot", :version "0.2.7"}
+{:created 1797264902891, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-overarch", :version "0.2.6"}
+{:created 1797265095870, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-gimp", :version "0.3.7"}
+{:created 1797265888539, :description nil, :group_name "com.alpha-prosoft", :jar_name "edd-core-web", :version "2.279.0"}
+{:created 1797265898578, :description nil, :group_name "com.alpha-prosoft", :jar_name "edd-core-web-playwright", :version "2.279.0"}
+{:created 1797265908561, :description nil, :group_name "com.alpha-prosoft", :jar_name "edd-web-frame", :version "2.279.0"}
+{:created 1797265918494, :description "MUI based Reagent/re-frame web primitives.", :group_name "com.alpha-prosoft", :jar_name "edd-web-primitives", :version "2.279.0"}
+{:created 1797265928823, :description "Playwright actions for edd-web-primitives, addressed by el-id.", :group_name "com.alpha-prosoft", :jar_name "edd-web-primitives-ui-sdk", :version "2.279.0"}
+{:created 1797265938847, :description nil, :group_name "com.alpha-prosoft", :jar_name "edd-web-widgets", :version "2.279.0"}
+{:created 1797266138849, :description "A framework for asynchronous communication", :group_name "aleph", :jar_name "aleph", :version "0.9.13"}
+{:created 1797266592979, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-ansatz", :version "0.1.7"}
