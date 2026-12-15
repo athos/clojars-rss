@@ -1,17 +1,3 @@
-{:created 1796968830687, :description "Library for generating slim JARs", :group_name "io.core0", :jar_name "slim-build-tools", :version "1.0.0-SNAPSHOT"}
-{:created 1796973744159, :description "Reactive computation you can fork. Incremental reactive computation for Clojure/ClojureScript with cached spins, mutable signals, copy-on-write forking, and a typed delta algebra.", :group_name "org.replikativ", :jar_name "spindel", :version "0.2.205"}
-{:created 1796976951493, :description "Calculate a corrected stencil print size from a measured calibration ruler.", :group_name "net.clojars.js-upup", :jar_name "stencil-print-calibration", :version "0.1.0"}
-{:created 1796978544254, :description "Descriptive completed-episode drawdown severity histogram, depth percentiles, and time-under-water calculator (Clojure companion to Drawdown Severity Histogram [oisigma] on TradingView).", :group_name "org.clojars.vinayak255", :jar_name "oisigma-drawdown", :version "0.1.1"}
-{:created 1796985299152, :description "A memento cache using Redis", :group_name "org.clojars.roklenarcic", :jar_name "memento-redis", :version "3.1.44"}
-{:created 1796988451592, :description "Reactive computation you can fork. Incremental reactive computation for Clojure/ClojureScript with cached spins, mutable signals, copy-on-write forking, and a typed delta algebra.", :group_name "org.replikativ", :jar_name "spindel", :version "0.2.206"}
-{:created 1796988827759, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2027"}
-{:created 1796988878205, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2027"}
-{:created 1796997337182, :description "Clojure wrapper for Microsoft Playwright - browser automation, testing, and codegen", :group_name "com.blockether", :jar_name "spel", :version "0.9.61"}
-{:created 1797000489761, :description nil, :group_name "cljfx", :jar_name "cljfx", :version "1.10.370"}
-{:created 1797000696868, :description "global malli registry & utilities for gcp bindings", :group_name "com.github.pkpkpk", :jar_name "gcp.global", :version "2026.12.11.145017"}
-{:created 1797000707731, :description "edn bindings for the google-cloud-pubsub sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.pubsub", :version "1.162.0.0"}
-{:created 1797001106444, :description "A boolean expression evaluator for CircleCI pipeline expressions", :group_name "com.circleci", :jar_name "expr", :version "1.0.169-e4d6927"}
-{:created 1797004154424, :description "edn bindings for the google-cloud-pubsub sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.pubsub", :version "1.162.0.1"}
 {:created 1797005988826, :description "A colour engine that derives an accessible palette, light and dark, from one brand colour, a CSS kit whose every rule a host can override, and Hiccup components for web-base hosts.", :group_name "dev.arkaitz", :jar_name "uikit-base", :version "0.10.2"}
 {:created 1797006017156, :description "A super-micro-framework for server-rendered Clojure web applications: routing, sessions, errors, a page shell, htmx.", :group_name "dev.arkaitz", :jar_name "web-base", :version "0.31.1"}
 {:created 1797011723236, :description "build script support lib", :group_name "org.domaindrivenarchitecture", :jar_name "dda-build-clj", :version "4.0.0"}
@@ -254,3 +240,17 @@
 {:created 1797306361482, :description "Idiomatic Clojure JOSE: JWS, JWE, JWK/JWKS, and JWT (signed, encrypted, nested) over Nimbus JOSE+JWT.", :group_name "net.clojars.savya", :jar_name "jose-clj", :version "0.9.4"}
 {:created 1797306641529, :description "PostgreSQL helpers for Clojure: environment- and .pgpass-aware connection specs, HikariCP pooling, and next.jdbc type coercion for JSON/JSONB, arrays, inet and enums. PostGIS support lives in the psql-clj-gis companion.", :group_name "net.clojars.savya", :jar_name "psql-clj", :version "2.4.10"}
 {:created 1797306653167, :description "AWS RDS/Aurora IAM authentication for psql-clj: build a db-spec whose password is a short-lived RDS IAM auth token.", :group_name "net.clojars.savya", :jar_name "psql-clj-aws", :version "3.0.9"}
+{:created 1797307642733, :description "im.ttalk clj-http - general-purpose zero-dependency HTTP client on java.net.http (request / async / line streaming / SSE / proxy)", :group_name "im.ttalk", :jar_name "clj-http", :version "1.1.1"}
+{:created 1797307654056, :description "im.ttalk clj-http-apache - optional Apache HttpClient 5 async transport", :group_name "im.ttalk", :jar_name "clj-http-apache", :version "1.1.1"}
+{:created 1797307665531, :description "im.ttalk clj-http-netty - optional Netty HTTP/1.1 transport", :group_name "im.ttalk", :jar_name "clj-http-netty", :version "1.1.1"}
+{:created 1797307676567, :description "clj-agent Core - ChatClient / ChatModel 原语与协议（对齐 Spring AI 命名）", :group_name "im.ttalk", :jar_name "clj-agent-core", :version "1.1.1"}
+{:created 1797307687447, :description "clj-agent Client - Agent runtime (client / ReAct loop / memory / subagent)", :group_name "im.ttalk", :jar_name "clj-agent-client", :version "1.1.1"}
+{:created 1797307698384, :description "clj-agent LLM - LLM Provider Abstraction Module", :group_name "im.ttalk", :jar_name "clj-agent-provider", :version "1.1.1"}
+{:created 1797307710179, :description "clj-agent MCP - Model Context Protocol client + server (Streamable HTTP / stdio)", :group_name "im.ttalk", :jar_name "clj-agent-mcp", :version "1.1.1"}
+{:created 1797307720872, :description "clj-agent AGUI - Agent runtime backend (run registry / event stream / AG-UI codec)", :group_name "im.ttalk", :jar_name "clj-agent-agui", :version "1.1.1"}
+{:created 1797307732731, :description "clj-agent A2A - Agent2Agent protocol 1.0 (tasks / store & executor adapters / framework-neutral endpoint / client)", :group_name "im.ttalk", :jar_name "clj-agent-a2a", :version "1.1.1"}
+{:created 1797307743766, :description "clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)", :group_name "im.ttalk", :jar_name "clj-agent-tools", :version "1.1.1"}
+{:created 1797307754389, :description "clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push", :group_name "im.ttalk", :jar_name "clj-agent-server-core", :version "1.1.1"}
+{:created 1797307767149, :description "clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)", :group_name "im.ttalk", :jar_name "clj-agent-server", :version "1.1.1"}
+{:created 1797307778745, :description "clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server", :group_name "im.ttalk", :jar_name "clj-agent-server-jetty", :version "1.1.1"}
+{:created 1797309279632, :description "Clojure data manipulation DSL built on tech.ml.dataset", :group_name "com.github.clojure-finance", :jar_name "datajure", :version "2.7.13"}
