@@ -1,6 +1,3 @@
-{:created 1796967284617, :description "clj-agent AGUI - Agent runtime backend (run registry / event stream / AG-UI codec)", :group_name "im.ttalk", :jar_name "clj-agent-agui", :version "0.10.471"}
-{:created 1796967295324, :description "clj-agent A2A - Agent2Agent protocol 1.0 (tasks / store & executor adapters / framework-neutral endpoint / client)", :group_name "im.ttalk", :jar_name "clj-agent-a2a", :version "0.10.471"}
-{:created 1796967306585, :description "clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)", :group_name "im.ttalk", :jar_name "clj-agent-tools", :version "0.10.471"}
 {:created 1796967317423, :description "clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push", :group_name "im.ttalk", :jar_name "clj-agent-server-core", :version "0.10.471"}
 {:created 1796967328160, :description "clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)", :group_name "im.ttalk", :jar_name "clj-agent-server", :version "0.10.471"}
 {:created 1796967339216, :description "clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server", :group_name "im.ttalk", :jar_name "clj-agent-server-jetty", :version "0.10.471"}
@@ -254,3 +251,6 @@
 {:created 1797298994786, :description "clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push", :group_name "im.ttalk", :jar_name "clj-agent-server-core", :version "1.1.0"}
 {:created 1797299006138, :description "clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)", :group_name "im.ttalk", :jar_name "clj-agent-server", :version "1.1.0"}
 {:created 1797299017204, :description "clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server", :group_name "im.ttalk", :jar_name "clj-agent-server-jetty", :version "1.1.0"}
+{:created 1797300721292, :description "Idiomatic Clojure wrapper over the official OpenAI Java SDK.", :group_name "net.clojars.savya", :jar_name "openai-clj", :version "1.4.0"}
+{:created 1797301018550, :description "Idiomatic Clojure wrapper over the official Anthropic Java SDK", :group_name "net.clojars.savya", :jar_name "anthropic-clj", :version "1.4.0"}
+{:created 1797301223514, :description "Solon — Declarative decision-model rules and behavioral governance for codebases", :group_name "tech.thomascothran", :jar_name "solon", :version "0.1.10"}
