@@ -1,7 +1,3 @@
-{:created 1796953807307, :description "A functional Clojure(script) BEncode serialization library", :group_name "com.jamesleonis", :jar_name "bencode-cljc", :version "0.2.3"}
-{:created 1796958171908, :description "A zero-dependency, pure-functional graph and network analysis library for Clojure, ClojureScript, and Babashka.", :group_name "io.github.funcnado", :jar_name "jaal", :version "0.3.0"}
-{:created 1796967208756, :description "im.ttalk clj-http - general-purpose zero-dependency HTTP client on java.net.http (request / async / line streaming / SSE / proxy)", :group_name "im.ttalk", :jar_name "clj-http", :version "0.10.471"}
-{:created 1796967219595, :description "im.ttalk clj-http-apache - optional Apache HttpClient 5 async transport", :group_name "im.ttalk", :jar_name "clj-http-apache", :version "0.10.471"}
 {:created 1796967229805, :description "im.ttalk clj-http-netty - optional Netty HTTP/1.1 transport", :group_name "im.ttalk", :jar_name "clj-http-netty", :version "0.10.471"}
 {:created 1796967240236, :description "clj-agent Core - ChatClient / ChatModel 原语与协议（对齐 Spring AI 命名）", :group_name "im.ttalk", :jar_name "clj-agent-core", :version "0.10.471"}
 {:created 1796967250986, :description "clj-agent Client - Agent runtime (client / ReAct loop / memory / subagent)", :group_name "im.ttalk", :jar_name "clj-agent-client", :version "0.10.471"}
@@ -254,3 +250,7 @@
 {:created 1797300721292, :description "Idiomatic Clojure wrapper over the official OpenAI Java SDK.", :group_name "net.clojars.savya", :jar_name "openai-clj", :version "1.4.0"}
 {:created 1797301018550, :description "Idiomatic Clojure wrapper over the official Anthropic Java SDK", :group_name "net.clojars.savya", :jar_name "anthropic-clj", :version "1.4.0"}
 {:created 1797301223514, :description "Solon — Declarative decision-model rules and behavioral governance for codebases", :group_name "tech.thomascothran", :jar_name "solon", :version "0.1.10"}
+{:created 1797306154890, :description "Local text-embedding inference for Clojure: run sentence-transformers ONNX models in-process.", :group_name "net.clojars.savya", :jar_name "embeddings-clj", :version "0.7.5"}
+{:created 1797306361482, :description "Idiomatic Clojure JOSE: JWS, JWE, JWK/JWKS, and JWT (signed, encrypted, nested) over Nimbus JOSE+JWT.", :group_name "net.clojars.savya", :jar_name "jose-clj", :version "0.9.4"}
+{:created 1797306641529, :description "PostgreSQL helpers for Clojure: environment- and .pgpass-aware connection specs, HikariCP pooling, and next.jdbc type coercion for JSON/JSONB, arrays, inet and enums. PostGIS support lives in the psql-clj-gis companion.", :group_name "net.clojars.savya", :jar_name "psql-clj", :version "2.4.10"}
+{:created 1797306653167, :description "AWS RDS/Aurora IAM authentication for psql-clj: build a db-spec whose password is a short-lived RDS IAM auth token.", :group_name "net.clojars.savya", :jar_name "psql-clj-aws", :version "3.0.9"}

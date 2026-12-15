@@ -1,7 +1,3 @@
-{:created 1796967317423, :description "clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push", :group_name "im.ttalk", :jar_name "clj-agent-server-core", :version "0.10.471"}
-{:created 1796967328160, :description "clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)", :group_name "im.ttalk", :jar_name "clj-agent-server", :version "0.10.471"}
-{:created 1796967339216, :description "clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server", :group_name "im.ttalk", :jar_name "clj-agent-server-jetty", :version "0.10.471"}
-{:created 1796968791775, :description "Opinionated library with client namespaces", :group_name "io.core0", :jar_name "prism", :version "2.2.1-SNAPSHOT"}
 {:created 1796968830687, :description "Library for generating slim JARs", :group_name "io.core0", :jar_name "slim-build-tools", :version "1.0.0-SNAPSHOT"}
 {:created 1796973744159, :description "Reactive computation you can fork. Incremental reactive computation for Clojure/ClojureScript with cached spins, mutable signals, copy-on-write forking, and a typed delta algebra.", :group_name "org.replikativ", :jar_name "spindel", :version "0.2.205"}
 {:created 1796976951493, :description "Calculate a corrected stencil print size from a measured calibration ruler.", :group_name "net.clojars.js-upup", :jar_name "stencil-print-calibration", :version "0.1.0"}
@@ -254,3 +250,7 @@
 {:created 1797300721292, :description "Idiomatic Clojure wrapper over the official OpenAI Java SDK.", :group_name "net.clojars.savya", :jar_name "openai-clj", :version "1.4.0"}
 {:created 1797301018550, :description "Idiomatic Clojure wrapper over the official Anthropic Java SDK", :group_name "net.clojars.savya", :jar_name "anthropic-clj", :version "1.4.0"}
 {:created 1797301223514, :description "Solon — Declarative decision-model rules and behavioral governance for codebases", :group_name "tech.thomascothran", :jar_name "solon", :version "0.1.10"}
+{:created 1797306154890, :description "Local text-embedding inference for Clojure: run sentence-transformers ONNX models in-process.", :group_name "net.clojars.savya", :jar_name "embeddings-clj", :version "0.7.5"}
+{:created 1797306361482, :description "Idiomatic Clojure JOSE: JWS, JWE, JWK/JWKS, and JWT (signed, encrypted, nested) over Nimbus JOSE+JWT.", :group_name "net.clojars.savya", :jar_name "jose-clj", :version "0.9.4"}
+{:created 1797306641529, :description "PostgreSQL helpers for Clojure: environment- and .pgpass-aware connection specs, HikariCP pooling, and next.jdbc type coercion for JSON/JSONB, arrays, inet and enums. PostGIS support lives in the psql-clj-gis companion.", :group_name "net.clojars.savya", :jar_name "psql-clj", :version "2.4.10"}
+{:created 1797306653167, :description "AWS RDS/Aurora IAM authentication for psql-clj: build a db-spec whose password is a short-lived RDS IAM auth token.", :group_name "net.clojars.savya", :jar_name "psql-clj-aws", :version "3.0.9"}
