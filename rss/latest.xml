@@ -4,7 +4,98 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Wed, 16 Dec 2026 02:02:09 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 03:02:04 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-server-jetty/versions/1.1.2</guid>
+    <title>[im.ttalk/clj-agent-server-jetty &quot;1.1.2&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-server-jetty/versions/1.1.2</link>
+    <description>clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server</description>
+    <pubDate>Wed, 16 Dec 2026 02:24:32 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-server/versions/1.1.2</guid>
+    <title>[im.ttalk/clj-agent-server &quot;1.1.2&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-server/versions/1.1.2</link>
+    <description>clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)</description>
+    <pubDate>Wed, 16 Dec 2026 02:24:24 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-server-core/versions/1.1.2</guid>
+    <title>[im.ttalk/clj-agent-server-core &quot;1.1.2&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-server-core/versions/1.1.2</link>
+    <description>clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push</description>
+    <pubDate>Wed, 16 Dec 2026 02:24:14 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-tools/versions/1.1.2</guid>
+    <title>[im.ttalk/clj-agent-tools &quot;1.1.2&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-tools/versions/1.1.2</link>
+    <description>clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)</description>
+    <pubDate>Wed, 16 Dec 2026 02:24:05 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-a2a/versions/1.1.2</guid>
+    <title>[im.ttalk/clj-agent-a2a &quot;1.1.2&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-a2a/versions/1.1.2</link>
+    <description>clj-agent A2A - Agent2Agent protocol 1.0 (tasks / store &amp; executor adapters / framework-neutral endpoint / client)</description>
+    <pubDate>Wed, 16 Dec 2026 02:23:50 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-agui/versions/1.1.2</guid>
+    <title>[im.ttalk/clj-agent-agui &quot;1.1.2&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-agui/versions/1.1.2</link>
+    <description>clj-agent AGUI - Agent runtime backend (run registry / event stream / AG-UI codec)</description>
+    <pubDate>Wed, 16 Dec 2026 02:23:40 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-mcp/versions/1.1.2</guid>
+    <title>[im.ttalk/clj-agent-mcp &quot;1.1.2&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-mcp/versions/1.1.2</link>
+    <description>clj-agent MCP - Model Context Protocol client + server (Streamable HTTP / stdio)</description>
+    <pubDate>Wed, 16 Dec 2026 02:23:31 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-provider/versions/1.1.2</guid>
+    <title>[im.ttalk/clj-agent-provider &quot;1.1.2&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-provider/versions/1.1.2</link>
+    <description>clj-agent LLM - LLM Provider Abstraction Module</description>
+    <pubDate>Wed, 16 Dec 2026 02:23:19 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-client/versions/1.1.2</guid>
+    <title>[im.ttalk/clj-agent-client &quot;1.1.2&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-client/versions/1.1.2</link>
+    <description>clj-agent Client - Agent runtime (client / ReAct loop / memory / subagent)</description>
+    <pubDate>Wed, 16 Dec 2026 02:23:08 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-core/versions/1.1.2</guid>
+    <title>[im.ttalk/clj-agent-core &quot;1.1.2&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-core/versions/1.1.2</link>
+    <description>clj-agent Core - ChatClient / ChatModel 原语与协议（对齐 Spring AI 命名）</description>
+    <pubDate>Wed, 16 Dec 2026 02:22:58 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-http-netty/versions/1.1.2</guid>
+    <title>[im.ttalk/clj-http-netty &quot;1.1.2&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-http-netty/versions/1.1.2</link>
+    <description>im.ttalk clj-http-netty - optional Netty HTTP/1.1 transport</description>
+    <pubDate>Wed, 16 Dec 2026 02:22:47 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-http-apache/versions/1.1.2</guid>
+    <title>[im.ttalk/clj-http-apache &quot;1.1.2&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-http-apache/versions/1.1.2</link>
+    <description>im.ttalk clj-http-apache - optional Apache HttpClient 5 async transport</description>
+    <pubDate>Wed, 16 Dec 2026 02:22:38 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-http/versions/1.1.2</guid>
+    <title>[im.ttalk/clj-http &quot;1.1.2&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-http/versions/1.1.2</link>
+    <description>im.ttalk clj-http - general-purpose zero-dependency HTTP client on java.net.http (request / async / line streaming / SSE / proxy)</description>
+    <pubDate>Wed, 16 Dec 2026 02:22:23 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/org.replikativ/superficie/versions/0.2.43</guid>
     <title>[org.replikativ/superficie &quot;0.2.43&quot;]</title>
@@ -1707,97 +1798,6 @@
     <link>https://clojars.org/org.replikativ/spindel-distributed/versions/0.1.66</link>
     <description>Spindel RPC, signal sync and durable stream replication over Kabel</description>
     <pubDate>Sat, 12 Dec 2026 21:30:01 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/spindel-streams/versions/0.1.7</guid>
-    <title>[org.replikativ/spindel-streams &quot;0.1.7&quot;]</title>
-    <link>https://clojars.org/org.replikativ/spindel-streams/versions/0.1.7</link>
-    <description>Persistent logs, snapshots and restartable projections for Spindel</description>
-    <pubDate>Sat, 12 Dec 2026 21:10:22 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/spindel/versions/0.2.213</guid>
-    <title>[org.replikativ/spindel &quot;0.2.213&quot;]</title>
-    <link>https://clojars.org/org.replikativ/spindel/versions/0.2.213</link>
-    <description>Reactive computation you can fork. Incremental reactive computation for Clojure/ClojureScript with cached spins, mutable signals, copy-on-write forking, and a typed delta algebra.</description>
-    <pubDate>Sat, 12 Dec 2026 21:02:01 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/spindel-streams/versions/0.1.4</guid>
-    <title>[org.replikativ/spindel-streams &quot;0.1.4&quot;]</title>
-    <link>https://clojars.org/org.replikativ/spindel-streams/versions/0.1.4</link>
-    <description>Persistent logs, snapshots and restartable projections for Spindel</description>
-    <pubDate>Sat, 12 Dec 2026 20:56:37 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/spindel/versions/0.2.212</guid>
-    <title>[org.replikativ/spindel &quot;0.2.212&quot;]</title>
-    <link>https://clojars.org/org.replikativ/spindel/versions/0.2.212</link>
-    <description>Reactive computation you can fork. Incremental reactive computation for Clojure/ClojureScript with cached spins, mutable signals, copy-on-write forking, and a typed delta algebra.</description>
-    <pubDate>Sat, 12 Dec 2026 20:36:31 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/dev.arkaitz/auth-base/versions/0.21.2</guid>
-    <title>[dev.arkaitz/auth-base &quot;0.21.2&quot;]</title>
-    <link>https://clojars.org/dev.arkaitz/auth-base/versions/0.21.2</link>
-    <description>Magic-link authentication as a web-base plugin: issue a challenge, redeem it once, hand back a subject, with a standard, brandable sign-in. The ceremony itself runs under any Ring host.</description>
-    <pubDate>Sat, 12 Dec 2026 19:57:33 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/dev.arkaitz/web-base/versions/0.32.0</guid>
-    <title>[dev.arkaitz/web-base &quot;0.32.0&quot;]</title>
-    <link>https://clojars.org/dev.arkaitz/web-base/versions/0.32.0</link>
-    <description>A super-micro-framework for server-rendered Clojure web applications: routing, sessions, errors, a page shell, htmx.</description>
-    <pubDate>Sat, 12 Dec 2026 19:54:40 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.blockether/vis-lang-clojure/versions/2.1.3</guid>
-    <title>[com.blockether/vis-lang-clojure &quot;2.1.3&quot;]</title>
-    <link>https://clojars.org/com.blockether/vis-lang-clojure/versions/2.1.3</link>
-    <description>Clojure tools for Vis: format, lint, tests, managed nREPL and reader validation.</description>
-    <pubDate>Sat, 12 Dec 2026 19:32:37 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.conao3/grafir-pg/versions/0.3.0</guid>
-    <title>[io.github.conao3/grafir-pg &quot;0.3.0&quot;]</title>
-    <link>https://clojars.org/io.github.conao3/grafir-pg/versions/0.3.0</link>
-    <description>PostgreSQL read-query batch SQL adapter for Grafir.</description>
-    <pubDate>Sat, 12 Dec 2026 18:11:27 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.conao3/grafir/versions/0.3.0</guid>
-    <title>[io.github.conao3/grafir &quot;0.3.0&quot;]</title>
-    <link>https://clojars.org/io.github.conao3/grafir/versions/0.3.0</link>
-    <description>Inspectable Plan-IR GraphQL engine for JVM Clojure with a Lean 4 verified kernel.</description>
-    <pubDate>Sat, 12 Dec 2026 18:11:22 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.hlship/cli-tools/versions/1.3.0</guid>
-    <title>[io.github.hlship/cli-tools &quot;1.3.0&quot;]</title>
-    <link>https://clojars.org/io.github.hlship/cli-tools/versions/1.3.0</link>
-    <description></description>
-    <pubDate>Sat, 12 Dec 2026 17:20:29 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.clojars.roklenarcic/memento-redis/versions/3.1.45</guid>
-    <title>[org.clojars.roklenarcic/memento-redis &quot;3.1.45&quot;]</title>
-    <link>https://clojars.org/org.clojars.roklenarcic/memento-redis/versions/3.1.45</link>
-    <description>A memento cache using Redis</description>
-    <pubDate>Sat, 12 Dec 2026 15:49:59 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.outskirtslabs.busker/macos-x86-64/versions/0.0.8</guid>
-    <title>[com.outskirtslabs.busker/macos-x86-64 &quot;0.0.8&quot;]</title>
-    <link>https://clojars.org/com.outskirtslabs.busker/macos-x86-64/versions/0.0.8</link>
-    <description>Native dependency for com.outskirtslabs/busker</description>
-    <pubDate>Sat, 12 Dec 2026 15:00:36 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.outskirtslabs.busker/macos-aarch64/versions/0.0.8</guid>
-    <title>[com.outskirtslabs.busker/macos-aarch64 &quot;0.0.8&quot;]</title>
-    <link>https://clojars.org/com.outskirtslabs.busker/macos-aarch64/versions/0.0.8</link>
-    <description>Native dependency for com.outskirtslabs/busker</description>
-    <pubDate>Sat, 12 Dec 2026 15:00:21 +0000</pubDate>
   </item>
   </channel>
 </rss>
