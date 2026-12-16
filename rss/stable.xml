@@ -4,7 +4,56 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Wed, 16 Dec 2026 18:02:25 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 19:01:10 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/org.datalevin/datalevin-embedded/versions/1.2.13</guid>
+    <title>[org.datalevin/datalevin-embedded &quot;1.2.13&quot;]</title>
+    <link>https://clojars.org/org.datalevin/datalevin-embedded/versions/1.2.13</link>
+    <description>Embedded-only Datalevin runtime with bundled native libraries and remote client support</description>
+    <pubDate>Wed, 16 Dec 2026 18:49:39 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/datalevin/versions/1.2.13</guid>
+    <title>[datalevin &quot;1.2.13&quot;]</title>
+    <link>https://clojars.org/datalevin/versions/1.2.13</link>
+    <description>A simple, fast and versatile Datalog database</description>
+    <pubDate>Wed, 16 Dec 2026 18:49:19 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/top.kzre/kzre.solve/versions/0.1.0</guid>
+    <title>[top.kzre/kzre.solve &quot;0.1.0&quot;]</title>
+    <link>https://clojars.org/top.kzre/kzre.solve/versions/0.1.0</link>
+    <description>kzre-clj-build-template</description>
+    <pubDate>Wed, 16 Dec 2026 18:41:35 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.clojars.frozenlock/dresser-impl-bbolt/versions/0.4.1</guid>
+    <title>[org.clojars.frozenlock/dresser-impl-bbolt &quot;0.4.1&quot;]</title>
+    <link>https://clojars.org/org.clojars.frozenlock/dresser-impl-bbolt/versions/0.4.1</link>
+    <description>bbolt implementation for Dresser (via the pod-frozenlock-bbolt pod)</description>
+    <pubDate>Wed, 16 Dec 2026 18:05:24 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.clojars.frozenlock/dresser-impl-mongodb/versions/0.4.1</guid>
+    <title>[org.clojars.frozenlock/dresser-impl-mongodb &quot;0.4.1&quot;]</title>
+    <link>https://clojars.org/org.clojars.frozenlock/dresser-impl-mongodb/versions/0.4.1</link>
+    <description>MongoDB implementation for Dresser</description>
+    <pubDate>Wed, 16 Dec 2026 18:05:09 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.clojars.frozenlock/dresser-impl-codax/versions/0.4.1</guid>
+    <title>[org.clojars.frozenlock/dresser-impl-codax &quot;0.4.1&quot;]</title>
+    <link>https://clojars.org/org.clojars.frozenlock/dresser-impl-codax/versions/0.4.1</link>
+    <description>Codax implementation for Dresser</description>
+    <pubDate>Wed, 16 Dec 2026 18:04:35 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.clojars.frozenlock/dresser/versions/0.4.1</guid>
+    <title>[org.clojars.frozenlock/dresser &quot;0.4.1&quot;]</title>
+    <link>https://clojars.org/org.clojars.frozenlock/dresser/versions/0.4.1</link>
+    <description>Storage abstraction layer</description>
+    <pubDate>Wed, 16 Dec 2026 18:04:15 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/io.github.hive-agi/bb-mcp/versions/1.4.7</guid>
     <title>[io.github.hive-agi/bb-mcp &quot;1.4.7&quot;]</title>
@@ -1749,55 +1798,6 @@
     <link>https://clojars.org/org.replikativ/ansatz/versions/0.2.748</link>
     <description>Verified Clojure via Lean 4 Mathlib — write Clojure, prove it correct</description>
     <pubDate>Sun, 13 Dec 2026 20:02:05 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/foerster/versions/0.2.146</guid>
-    <title>[org.replikativ/foerster &quot;0.2.146&quot;]</title>
-    <link>https://clojars.org/org.replikativ/foerster/versions/0.2.146</link>
-    <description>Probabilistic inference in forkable worlds: SMC, particle MCMC, MCMC over traces, HMC blocks, variational inference and counterfactuals on spindel savepoints.</description>
-    <pubDate>Sun, 13 Dec 2026 19:38:52 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/tech.thomascothran/pavlov-ai/versions/4.0.52</guid>
-    <title>[tech.thomascothran/pavlov-ai &quot;4.0.52&quot;]</title>
-    <link>https://clojars.org/tech.thomascothran/pavlov-ai/versions/4.0.52</link>
-    <description>Pavlov AI</description>
-    <pubDate>Sun, 13 Dec 2026 19:38:01 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/ansatz-clj-core/versions/0.2.746</guid>
-    <title>[org.replikativ/ansatz-clj-core &quot;0.2.746&quot;]</title>
-    <link>https://clojars.org/org.replikativ/ansatz-clj-core/versions/0.2.746</link>
-    <description>CljCore: a kernel model of Clojure&#39;s core language for Ansatz (EPL-1.0 module)</description>
-    <pubDate>Sun, 13 Dec 2026 19:21:16 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/ansatz-lean-jvm/versions/0.2.746</guid>
-    <title>[org.replikativ/ansatz-lean-jvm &quot;0.2.746&quot;]</title>
-    <link>https://clojars.org/org.replikativ/ansatz-lean-jvm/versions/0.2.746</link>
-    <description>Optional Ansatz Lean JVM interpreter runtime</description>
-    <pubDate>Sun, 13 Dec 2026 19:20:31 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/tech.thomascothran/apophis/versions/0.1.12</guid>
-    <title>[tech.thomascothran/apophis &quot;0.1.12&quot;]</title>
-    <link>https://clojars.org/tech.thomascothran/apophis/versions/0.1.12</link>
-    <description>Mutation testing tools for Clojure.</description>
-    <pubDate>Sun, 13 Dec 2026 19:06:03 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/ansatz-lean-jvm/versions/0.2.744</guid>
-    <title>[org.replikativ/ansatz-lean-jvm &quot;0.2.744&quot;]</title>
-    <link>https://clojars.org/org.replikativ/ansatz-lean-jvm/versions/0.2.744</link>
-    <description>Optional Ansatz Lean JVM interpreter runtime</description>
-    <pubDate>Sun, 13 Dec 2026 18:52:53 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/ansatz-clj-core/versions/0.2.744</guid>
-    <title>[org.replikativ/ansatz-clj-core &quot;0.2.744&quot;]</title>
-    <link>https://clojars.org/org.replikativ/ansatz-clj-core/versions/0.2.744</link>
-    <description>CljCore: a kernel model of Clojure&#39;s core language for Ansatz (EPL-1.0 module)</description>
-    <pubDate>Sun, 13 Dec 2026 18:52:50 +0000</pubDate>
   </item>
   </channel>
 </rss>
