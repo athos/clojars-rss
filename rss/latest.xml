@@ -4,7 +4,56 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Wed, 16 Dec 2026 23:01:29 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 00:04:30 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/org.replikativ/foerster/versions/0.2.161</guid>
+    <title>[org.replikativ/foerster &quot;0.2.161&quot;]</title>
+    <link>https://clojars.org/org.replikativ/foerster/versions/0.2.161</link>
+    <description>Probabilistic inference in forkable worlds: SMC, particle MCMC, MCMC over traces, HMC blocks, variational inference and counterfactuals on spindel savepoints.</description>
+    <pubDate>Thu, 17 Dec 2026 00:03:11 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/net.clojars.savya/anthropic-clj/versions/1.6.0</guid>
+    <title>[net.clojars.savya/anthropic-clj &quot;1.6.0&quot;]</title>
+    <link>https://clojars.org/net.clojars.savya/anthropic-clj/versions/1.6.0</link>
+    <description>Idiomatic Clojure wrapper over the official Anthropic Java SDK</description>
+    <pubDate>Wed, 16 Dec 2026 23:53:03 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/konserve/versions/0.9.423</guid>
+    <title>[org.replikativ/konserve &quot;0.9.423&quot;]</title>
+    <link>https://clojars.org/org.replikativ/konserve/versions/0.9.423</link>
+    <description>Durable cross-platform key-value store protocol with core.async.</description>
+    <pubDate>Wed, 16 Dec 2026 23:41:09 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/net.clojars.savya/openai-clj/versions/1.6.0</guid>
+    <title>[net.clojars.savya/openai-clj &quot;1.6.0&quot;]</title>
+    <link>https://clojars.org/net.clojars.savya/openai-clj/versions/1.6.0</link>
+    <description>Idiomatic Clojure wrapper over the official OpenAI Java SDK.</description>
+    <pubDate>Wed, 16 Dec 2026 23:32:40 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/spindel/versions/0.2.229</guid>
+    <title>[org.replikativ/spindel &quot;0.2.229&quot;]</title>
+    <link>https://clojars.org/org.replikativ/spindel/versions/0.2.229</link>
+    <description>Reactive computation you can fork. Incremental reactive computation for Clojure/ClojureScript with cached spins, mutable signals, copy-on-write forking, and a typed delta algebra.</description>
+    <pubDate>Wed, 16 Dec 2026 23:26:29 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/io.github.conao3/leanfran/versions/0.19.0</guid>
+    <title>[io.github.conao3/leanfran &quot;0.19.0&quot;]</title>
+    <link>https://clojars.org/io.github.conao3/leanfran/versions/0.19.0</link>
+    <description>Write and prove functions in Lean 4, run them on the JVM from Clojure.</description>
+    <pubDate>Wed, 16 Dec 2026 23:06:53 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/persistent-sorted-set/versions/0.5.155</guid>
+    <title>[org.replikativ/persistent-sorted-set &quot;0.5.155&quot;]</title>
+    <link>https://clojars.org/org.replikativ/persistent-sorted-set/versions/0.5.155</link>
+    <description>A B-tree based persistent sorted set for Clojure and ClojureScript. Supports transients, custom comparators, fast iteration, efficient slices and reverse slices.</description>
+    <pubDate>Wed, 16 Dec 2026 23:06:45 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/org.replikativ/partial-cps/versions/0.1.82</guid>
     <title>[org.replikativ/partial-cps &quot;0.1.82&quot;]</title>
@@ -1749,55 +1798,6 @@
     <link>https://clojars.org/org.replikativ/konserve-lmdb/versions/0.1.22</link>
     <description></description>
     <pubDate>Mon, 14 Dec 2026 04:53:42 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/konserve-redis/versions/0.1.32</guid>
-    <title>[org.replikativ/konserve-redis &quot;0.1.32&quot;]</title>
-    <link>https://clojars.org/org.replikativ/konserve-redis/versions/0.1.32</link>
-    <description>Konserve Redis Backend</description>
-    <pubDate>Mon, 14 Dec 2026 04:53:06 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/konserve-dynamodb/versions/0.1.38</guid>
-    <title>[org.replikativ/konserve-dynamodb &quot;0.1.38&quot;]</title>
-    <link>https://clojars.org/org.replikativ/konserve-dynamodb/versions/0.1.38</link>
-    <description>Konserve DynamoDB Backend</description>
-    <pubDate>Mon, 14 Dec 2026 04:53:06 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/konserve-gcs/versions/0.1.25</guid>
-    <title>[org.replikativ/konserve-gcs &quot;0.1.25&quot;]</title>
-    <link>https://clojars.org/org.replikativ/konserve-gcs/versions/0.1.25</link>
-    <description>Konserve GCS Backend</description>
-    <pubDate>Mon, 14 Dec 2026 04:52:57 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/konserve-rocksdb/versions/0.2.29</guid>
-    <title>[org.replikativ/konserve-rocksdb &quot;0.2.29&quot;]</title>
-    <link>https://clojars.org/org.replikativ/konserve-rocksdb/versions/0.2.29</link>
-    <description>Konserve RocksDB Backend</description>
-    <pubDate>Mon, 14 Dec 2026 04:52:06 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/konserve-azure-blob/versions/0.1.7</guid>
-    <title>[org.replikativ/konserve-azure-blob &quot;0.1.7&quot;]</title>
-    <link>https://clojars.org/org.replikativ/konserve-azure-blob/versions/0.1.7</link>
-    <description>Azure Blob Storage backend for konserve</description>
-    <pubDate>Mon, 14 Dec 2026 04:52:06 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/konserve/versions/0.9.417</guid>
-    <title>[org.replikativ/konserve &quot;0.9.417&quot;]</title>
-    <link>https://clojars.org/org.replikativ/konserve/versions/0.9.417</link>
-    <description>Durable cross-platform key-value store protocol with core.async.</description>
-    <pubDate>Mon, 14 Dec 2026 04:27:33 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/foerster/versions/0.2.147</guid>
-    <title>[org.replikativ/foerster &quot;0.2.147&quot;]</title>
-    <link>https://clojars.org/org.replikativ/foerster/versions/0.2.147</link>
-    <description>Probabilistic inference in forkable worlds: SMC, particle MCMC, MCMC over traces, HMC blocks, variational inference and counterfactuals on spindel savepoints.</description>
-    <pubDate>Mon, 14 Dec 2026 04:24:48 +0000</pubDate>
   </item>
   </channel>
 </rss>
