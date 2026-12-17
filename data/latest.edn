@@ -1,7 +1,3 @@
-{:created 1797289821059, :description "Clojure migrations API", :group_name "com.kepler16", :jar_name "mallard", :version "3.4.1"}
-{:created 1797289828088, :description "Clojure migrations API", :group_name "com.kepler16", :jar_name "mallard-postgres-store", :version "3.4.1"}
-{:created 1797289828304, :description "Clojure migrations API", :group_name "com.kepler16", :jar_name "mallard-sqlite-store", :version "3.4.1"}
-{:created 1797289828895, :description "Clojure migrations API", :group_name "com.kepler16", :jar_name "mallard-mongo-store", :version "3.4.1"}
 {:created 1797291225879, :description "Probabilistic inference in forkable worlds: SMC, particle MCMC, MCMC over traces, HMC blocks, variational inference and counterfactuals on spindel savepoints.", :group_name "org.replikativ", :jar_name "foerster", :version "0.2.160"}
 {:created 1797291561225, :description "A Memento cache using Datalevin KV", :group_name "org.clojars.roklenarcic", :jar_name "memento-filecache", :version "0.1.4"}
 {:created 1797292288895, :description "Reactive terminal UIs for Spindel — render-spin, controller-map, tree component, JLine sink, suspend/resume for child processes", :group_name "org.replikativ", :jar_name "spindel-tui", :version "0.2.16"}
@@ -254,3 +250,7 @@
 {:created 1797520405117, :description "Django style templates for Clojure", :group_name "selmer", :jar_name "selmer", :version "1.13.6"}
 {:created 1797521317982, :description "A Clojure wrapper to HikariCP JDBC connection pool", :group_name "hikari-cp", :jar_name "hikari-cp", :version "4.1.1"}
 {:created 1797521584704, :description "Clojure library for shelling out / spawning subprocesses", :group_name "babashka", :jar_name "process", :version "0.6.27"}
+{:created 1797523430659, :description "A concise routing library for Ring", :group_name "compojure", :jar_name "compojure", :version "1.8.0"}
+{:created 1797525102599, :description "Pre-built knowledge artifact (embeddings index + curated baseline) for\n    Manetu PolicyEngine LLM tooling.  The JAR bundles the static files under\n    knowledge/ so they can be fetched as a Maven dependency and embedded in\n    agent deployments without requiring a Python runtime at runtime.", :group_name "io.github.manetu", :jar_name "mpe-knowledge", :version "1.5.0"}
+{:created 1797526429437, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.2.400"}
+{:created 1797526445459, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.2.400"}
