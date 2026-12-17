@@ -1,7 +1,3 @@
-{:created 1797253453539, :description nil, :group_name "co.multiply", :jar_name "rattrapante", :version "0.2.0"}
-{:created 1797255436693, :description "global malli registry & utilities for gcp bindings", :group_name "com.github.pkpkpk", :jar_name "gcp.global", :version "2026.12.14.133636"}
-{:created 1797255446325, :description "edn bindings for the google-cloud-storage sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.storage", :version "2.80.0.2"}
-{:created 1797255665030, :description "edn bindings for the google-cloud-storage-control sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.storage-control", :version "2.81.0.1"}
 {:created 1797255684146, :description "edn bindings for the google-cloud-logging sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.logging", :version "3.46.0.1"}
 {:created 1797255701797, :description "edn bindings for the google-cloud-pubsub sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.pubsub", :version "1.162.0.2"}
 {:created 1797255719329, :description "edn bindings for the google-cloud-bigquery sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.bigquery", :version "2.78.0.1"}
@@ -254,3 +250,7 @@
 {:created 1797480402383, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2039"}
 {:created 1797480451647, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2039"}
 {:created 1797480698203, :description "Idiomatic Clojure wrapper over the official OpenAI Java SDK.", :group_name "net.clojars.savya", :jar_name "openai-clj", :version "1.7.0"}
+{:created 1797483955926, :description "Pydantic-inspired data validation, coercion, and extra-key stripping for Clojure built on Malli.", :group_name "io.github.conao3", :jar_name "clantic", :version "0.3.0"}
+{:created 1797484137416, :description "Inspectable Plan-IR GraphQL engine for JVM Clojure with a Lean 4 verified kernel.", :group_name "io.github.conao3", :jar_name "grafir", :version "0.3.1"}
+{:created 1797484143918, :description "PostgreSQL read-query batch SQL adapter for Grafir.", :group_name "io.github.conao3", :jar_name "grafir-pg", :version "0.3.1"}
+{:created 1797486040041, :description "Inspectable DynamoDB adapter and AWS Lambda runtime helper for Grafir with a Lean 4 verified access kernel.", :group_name "io.github.conao3", :jar_name "grafir-ddb", :version "0.1.1"}
