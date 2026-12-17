@@ -4,7 +4,49 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Thu, 17 Dec 2026 02:02:07 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 03:02:10 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/org.replikativ/konserve/versions/0.9.425</guid>
+    <title>[org.replikativ/konserve &quot;0.9.425&quot;]</title>
+    <link>https://clojars.org/org.replikativ/konserve/versions/0.9.425</link>
+    <description>Durable cross-platform key-value store protocol with core.async.</description>
+    <pubDate>Thu, 17 Dec 2026 03:01:55 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/konserve-sync/versions/0.1.44</guid>
+    <title>[org.replikativ/konserve-sync &quot;0.1.44&quot;]</title>
+    <link>https://clojars.org/org.replikativ/konserve-sync/versions/0.1.44</link>
+    <description>A synchronization layer for konserve key-value stores</description>
+    <pubDate>Thu, 17 Dec 2026 02:53:36 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/kabel/versions/0.3.149</guid>
+    <title>[org.replikativ/kabel &quot;0.3.149&quot;]</title>
+    <link>https://clojars.org/org.replikativ/kabel/versions/0.3.149</link>
+    <description>A library for simple wire-like connectivity semantics.</description>
+    <pubDate>Thu, 17 Dec 2026 02:44:16 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2038</guid>
+    <title>[org.replikativ/datahike-http-server &quot;0.8.2038&quot;]</title>
+    <link>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2038</link>
+    <description>A durable datalog implementation adaptable for distribution.</description>
+    <pubDate>Thu, 17 Dec 2026 02:18:40 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/datahike/versions/0.8.2038</guid>
+    <title>[org.replikativ/datahike &quot;0.8.2038&quot;]</title>
+    <link>https://clojars.org/org.replikativ/datahike/versions/0.8.2038</link>
+    <description>A durable datalog implementation adaptable for distribution.</description>
+    <pubDate>Thu, 17 Dec 2026 02:17:46 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/io.github.hive-agi/propolis/versions/0.1.5</guid>
+    <title>[io.github.hive-agi/propolis &quot;0.1.5&quot;]</title>
+    <link>https://clojars.org/io.github.hive-agi/propolis/versions/0.1.5</link>
+    <description></description>
+    <pubDate>Thu, 17 Dec 2026 02:05:17 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/org.clojars.huahaiy/datalevin-federation-tmd/versions/1.2.13</guid>
     <title>[org.clojars.huahaiy/datalevin-federation-tmd &quot;1.2.13&quot;]</title>
@@ -1756,48 +1798,6 @@
     <link>https://clojars.org/io.github.squint-cljs/squint/versions/0.16.218</link>
     <description>Light-weight ClojureScript dialect</description>
     <pubDate>Mon, 14 Dec 2026 10:17:06 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/konserve/versions/0.9.418</guid>
-    <title>[org.replikativ/konserve &quot;0.9.418&quot;]</title>
-    <link>https://clojars.org/org.replikativ/konserve/versions/0.9.418</link>
-    <description>Durable cross-platform key-value store protocol with core.async.</description>
-    <pubDate>Mon, 14 Dec 2026 10:09:35 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-agent-server-jetty/versions/1.0.477</guid>
-    <title>[im.ttalk/clj-agent-server-jetty &quot;1.0.477&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-agent-server-jetty/versions/1.0.477</link>
-    <description>clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server</description>
-    <pubDate>Mon, 14 Dec 2026 09:19:09 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-agent-server/versions/1.0.477</guid>
-    <title>[im.ttalk/clj-agent-server &quot;1.0.477&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-agent-server/versions/1.0.477</link>
-    <description>clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)</description>
-    <pubDate>Mon, 14 Dec 2026 09:18:58 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-agent-server-core/versions/1.0.477</guid>
-    <title>[im.ttalk/clj-agent-server-core &quot;1.0.477&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-agent-server-core/versions/1.0.477</link>
-    <description>clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push</description>
-    <pubDate>Mon, 14 Dec 2026 09:18:48 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-agent-tools/versions/1.0.477</guid>
-    <title>[im.ttalk/clj-agent-tools &quot;1.0.477&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-agent-tools/versions/1.0.477</link>
-    <description>clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)</description>
-    <pubDate>Mon, 14 Dec 2026 09:18:37 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-agent-a2a/versions/1.0.477</guid>
-    <title>[im.ttalk/clj-agent-a2a &quot;1.0.477&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-agent-a2a/versions/1.0.477</link>
-    <description>clj-agent A2A - Agent2Agent protocol 1.0 (tasks / store &amp; executor adapters / framework-neutral endpoint / client)</description>
-    <pubDate>Mon, 14 Dec 2026 09:18:26 +0000</pubDate>
   </item>
   </channel>
 </rss>
