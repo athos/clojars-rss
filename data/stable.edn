@@ -1,9 +1,3 @@
-{:created 1797268805903, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-mcp", :version "1.20.4"}
-{:created 1797275264707, :description nil, :group_name "io.github.hive-agi", :jar_name "autonomous", :version "0.3.7"}
-{:created 1797275851646, :description nil, :group_name "com.cnuernber", :jar_name "charred", :version "1.050"}
-{:created 1797277235829, :description nil, :group_name "com.bhauman", :jar_name "rebel-readline", :version "0.1.12"}
-{:created 1797277252855, :description nil, :group_name "com.bhauman", :jar_name "rebel-readline-cljs", :version "0.1.12"}
-{:created 1797277261966, :description nil, :group_name "com.bhauman", :jar_name "rebel-readline-nrepl", :version "0.1.12"}
 {:created 1797277534321, :description "Idiomatic Clojure wrapper over the official OpenAI Java SDK.", :group_name "net.clojars.savya", :jar_name "openai-clj", :version "1.3.0"}
 {:created 1797278652449, :description "Pure Clojure YAML 1.2 reference parser", :group_name "org.yamlstar", :jar_name "yaml-parser", :version "0.2.7"}
 {:created 1797282689261, :description "A colour engine that derives an accessible palette, light and dark, from one brand colour, a CSS kit whose every rule a host can override, and Hiccup components for web-base hosts.", :group_name "dev.arkaitz", :jar_name "uikit-base", :version "0.11.0"}
@@ -254,3 +248,9 @@
 {:created 1797516048402, :description "clj-agent LLM - LLM Provider Abstraction Module", :group_name "im.ttalk", :jar_name "clj-agent-provider", :version "1.2.1"}
 {:created 1797516061981, :description "clj-agent MCP - Model Context Protocol client + server (Streamable HTTP / stdio)", :group_name "im.ttalk", :jar_name "clj-agent-mcp", :version "1.2.1"}
 {:created 1797516075970, :description "clj-agent AGUI - Agent runtime backend (run registry / event stream / AG-UI codec)", :group_name "im.ttalk", :jar_name "clj-agent-agui", :version "1.2.1"}
+{:created 1797516400003, :description "clj-agent A2A - Agent2Agent protocol 1.0 (tasks / store & executor adapters / framework-neutral endpoint / client)", :group_name "im.ttalk", :jar_name "clj-agent-a2a", :version "1.2.1"}
+{:created 1797516434085, :description "clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)", :group_name "im.ttalk", :jar_name "clj-agent-tools", :version "1.2.1"}
+{:created 1797516447158, :description "clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push", :group_name "im.ttalk", :jar_name "clj-agent-server-core", :version "1.2.1"}
+{:created 1797516461779, :description "clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)", :group_name "im.ttalk", :jar_name "clj-agent-server", :version "1.2.1"}
+{:created 1797516783820, :description "clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server", :group_name "im.ttalk", :jar_name "clj-agent-server-jetty", :version "1.2.1"}
+{:created 1797519595623, :description "PostgreSQL Client for Java and Clojure", :group_name "thheller", :jar_name "shadow-pgsql", :version "0.15.0"}
