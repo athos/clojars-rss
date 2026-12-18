@@ -1,6 +1,3 @@
-{:created 1797352943060, :description "A small, local, browser-based editor for Clojure.", :group_name "com.github.avanelsas", :jar_name "bareedit", :version "0.10.0"}
-{:created 1797353882538, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-build", :version "0.3.7"}
-{:created 1797358173812, :description "Database library wrapping datomic/datascript/datalevin with a common API, and exposing malli schemas and a pathom graph.", :group_name "com.github.rafd", :jar_name "dat", :version "0.0.1-20261215-0"}
 {:created 1797361231106, :description "Light-weight ClojureScript dialect", :group_name "io.github.squint-cljs", :jar_name "squint", :version "0.16.219"}
 {:created 1797362662501, :description nil, :group_name "io.github.hive-agi", :jar_name "bb-mcp", :version "1.4.5"}
 {:created 1797363934793, :description "A super-micro-framework for server-rendered Clojure web applications: routing, sessions, errors, a page shell, htmx.", :group_name "dev.arkaitz", :jar_name "web-base", :version "0.32.2"}
@@ -254,3 +251,6 @@
 {:created 1797616546717, :description "composable plotting in Clojure", :group_name "org.scicloj", :jar_name "plotje", :version "0.20.0"}
 {:created 1797617388857, :description "ragtime adaptor for datalevin", :group_name "com.github.crinklywrappr", :jar_name "syncopate", :version "1.0.14"}
 {:created 1797619740932, :description "Reactive computation you can fork. Incremental reactive computation for Clojure/ClojureScript with cached spins, mutable signals, copy-on-write forking, and a typed delta algebra.", :group_name "org.replikativ", :jar_name "spindel", :version "0.2.232"}
+{:created 1797621985056, :description "Watch files and directories from babashka and JVM Clojure through babashka.ffi", :group_name "org.babashka", :jar_name "filewatcher", :version "0.1.0"}
+{:created 1797623415655, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.2.417"}
+{:created 1797623430873, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.2.417"}
