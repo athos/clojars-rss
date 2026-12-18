@@ -1,5 +1,3 @@
-{:created 1797306641529, :description "PostgreSQL helpers for Clojure: environment- and .pgpass-aware connection specs, HikariCP pooling, and next.jdbc type coercion for JSON/JSONB, arrays, inet and enums. PostGIS support lives in the psql-clj-gis companion.", :group_name "net.clojars.savya", :jar_name "psql-clj", :version "2.4.10"}
-{:created 1797306653167, :description "AWS RDS/Aurora IAM authentication for psql-clj: build a db-spec whose password is a short-lived RDS IAM auth token.", :group_name "net.clojars.savya", :jar_name "psql-clj-aws", :version "3.0.9"}
 {:created 1797307642733, :description "im.ttalk clj-http - general-purpose zero-dependency HTTP client on java.net.http (request / async / line streaming / SSE / proxy)", :group_name "im.ttalk", :jar_name "clj-http", :version "1.1.1"}
 {:created 1797307654056, :description "im.ttalk clj-http-apache - optional Apache HttpClient 5 async transport", :group_name "im.ttalk", :jar_name "clj-http-apache", :version "1.1.1"}
 {:created 1797307665531, :description "im.ttalk clj-http-netty - optional Netty HTTP/1.1 transport", :group_name "im.ttalk", :jar_name "clj-http-netty", :version "1.1.1"}
@@ -254,3 +252,5 @@
 {:created 1797570609242, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.2.401"}
 {:created 1797570624780, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.2.401"}
 {:created 1797570761771, :description nil, :group_name "org.replikativ", :jar_name "logging", :version "0.1.5"}
+{:created 1797576146031, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.2.402"}
+{:created 1797576161192, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.2.402"}
