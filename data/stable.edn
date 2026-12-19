@@ -1,13 +1,3 @@
-{:created 1797391690419, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-test", :version "0.6.3"}
-{:created 1797398947750, :description "Idiomatic Clojure wrapper over the official OpenAI Java SDK.", :group_name "net.clojars.savya", :jar_name "openai-clj", :version "1.5.0"}
-{:created 1797401139231, :description "im.ttalk clj-http - general-purpose zero-dependency HTTP client on java.net.http (request / async / line streaming / SSE / proxy)", :group_name "im.ttalk", :jar_name "clj-http", :version "1.1.3"}
-{:created 1797401150406, :description "im.ttalk clj-http-apache - optional Apache HttpClient 5 async transport", :group_name "im.ttalk", :jar_name "clj-http-apache", :version "1.1.3"}
-{:created 1797401161502, :description "im.ttalk clj-http-netty - optional Netty HTTP/1.1 transport", :group_name "im.ttalk", :jar_name "clj-http-netty", :version "1.1.3"}
-{:created 1797401173114, :description "clj-agent Core - ChatClient / ChatModel 原语与协议（对齐 Spring AI 命名）", :group_name "im.ttalk", :jar_name "clj-agent-core", :version "1.1.3"}
-{:created 1797401183685, :description "clj-agent Client - Agent runtime (client / ReAct loop / memory / subagent)", :group_name "im.ttalk", :jar_name "clj-agent-client", :version "1.1.3"}
-{:created 1797401194498, :description "clj-agent LLM - LLM Provider Abstraction Module", :group_name "im.ttalk", :jar_name "clj-agent-provider", :version "1.1.3"}
-{:created 1797401205278, :description "clj-agent MCP - Model Context Protocol client + server (Streamable HTTP / stdio)", :group_name "im.ttalk", :jar_name "clj-agent-mcp", :version "1.1.3"}
-{:created 1797401215481, :description "clj-agent AGUI - Agent runtime backend (run registry / event stream / AG-UI codec)", :group_name "im.ttalk", :jar_name "clj-agent-agui", :version "1.1.3"}
 {:created 1797401225993, :description "clj-agent A2A - Agent2Agent protocol 1.0 (tasks / store & executor adapters / framework-neutral endpoint / client)", :group_name "im.ttalk", :jar_name "clj-agent-a2a", :version "1.1.3"}
 {:created 1797401235908, :description "clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)", :group_name "im.ttalk", :jar_name "clj-agent-tools", :version "1.1.3"}
 {:created 1797401245405, :description "clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push", :group_name "im.ttalk", :jar_name "clj-agent-server-core", :version "1.1.3"}
@@ -254,3 +244,13 @@
 {:created 1797681708570, :description "Lucide icons as Clojure defs, for Tyrell", :group_name "dev.gersak", :jar_name "tyrell-icons-lucide", :version "1.0.0-rc.25"}
 {:created 1797681715324, :description "Heroicons (outline, solid, mini, micro) as Clojure defs, for Tyrell", :group_name "dev.gersak", :jar_name "tyrell-icons-heroicons", :version "1.0.0-rc.25"}
 {:created 1797681722781, :description "Material icons (filled, outlined, round, sharp, two-tone) as Clojure defs, for Tyrell", :group_name "dev.gersak", :jar_name "tyrell-icons-material", :version "1.0.0-rc.25"}
+{:created 1797681730023, :description "Font Awesome 6 (solid, regular, brands) as Clojure defs, for Tyrell", :group_name "dev.gersak", :jar_name "tyrell-icons-fontawesome", :version "1.0.0-rc.25"}
+{:created 1797681743662, :description "Modern web components library built with ClojureScript", :group_name "dev.gersak", :jar_name "tyrell", :version "1.0.0-rc.25"}
+{:created 1797681948169, :description "Postgres client in pure Java (no JDBC)", :group_name "com.github.igrishaev", :jar_name "pg2-core", :version "0.1.54"}
+{:created 1797681963786, :description "HoneySQL wrapper for PG2", :group_name "com.github.igrishaev", :jar_name "pg2-honey", :version "0.1.54"}
+{:created 1797681977441, :description "Component wrapper for PG2", :group_name "com.github.igrishaev", :jar_name "pg2-component", :version "0.1.54"}
+{:created 1797681993521, :description "Migration utilities for PG2", :group_name "com.github.igrishaev", :jar_name "pg2-migration", :version "0.1.54"}
+{:created 1797682008835, :description "HugSQL wrapper for PG2", :group_name "com.github.igrishaev", :jar_name "pg2-hugsql", :version "0.1.54"}
+{:created 1797683544241, :description "Synthigy — model-driven IAM and data platform, one dependency.", :group_name "com.synthigy", :jar_name "sqlite-bundle", :version "0.7.2"}
+{:created 1797683556066, :description "Synthigy — model-driven IAM and data platform, one dependency.", :group_name "com.synthigy", :jar_name "postgres-bundle", :version "0.7.2"}
+{:created 1797683567875, :description "Synthigy — model-driven IAM and data platform, one dependency.", :group_name "com.synthigy", :jar_name "postgres-clickhouse-bundle", :version "0.7.2"}
