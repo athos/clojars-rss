@@ -1,5 +1,3 @@
-{:created 1797387758099, :description "im.ttalk clj-http-apache - optional Apache HttpClient 5 async transport", :group_name "im.ttalk", :jar_name "clj-http-apache", :version "1.1.2"}
-{:created 1797387767735, :description "im.ttalk clj-http-netty - optional Netty HTTP/1.1 transport", :group_name "im.ttalk", :jar_name "clj-http-netty", :version "1.1.2"}
 {:created 1797387778375, :description "clj-agent Core - ChatClient / ChatModel 原语与协议（对齐 Spring AI 命名）", :group_name "im.ttalk", :jar_name "clj-agent-core", :version "1.1.2"}
 {:created 1797387788255, :description "clj-agent Client - Agent runtime (client / ReAct loop / memory / subagent)", :group_name "im.ttalk", :jar_name "clj-agent-client", :version "1.1.2"}
 {:created 1797387799938, :description "clj-agent LLM - LLM Provider Abstraction Module", :group_name "im.ttalk", :jar_name "clj-agent-provider", :version "1.1.2"}
@@ -254,3 +252,5 @@
 {:created 1797636409914, :description "A super-micro-framework for server-rendered Clojure web applications: routing, sessions, errors, a page shell, htmx.", :group_name "dev.arkaitz", :jar_name "web-base", :version "0.32.3"}
 {:created 1797637906759, :description "Magic-link authentication as a web-base plugin: issue a challenge, redeem it once, hand back a subject, with a standard, brandable sign-in. The ceremony itself runs under any Ring host.", :group_name "dev.arkaitz", :jar_name "auth-base", :version "0.21.4"}
 {:created 1797638108856, :description "A colour engine that derives an accessible palette, light and dark, from one brand colour, a CSS kit whose every rule a host can override, and Hiccup components for web-base hosts.", :group_name "dev.arkaitz", :jar_name "uikit-base", :version "0.11.2"}
+{:created 1797646925050, :description "Idiomatic Clojure wrapper over the official Anthropic Java SDK", :group_name "net.clojars.savya", :jar_name "anthropic-clj", :version "1.7.0"}
+{:created 1797647179514, :description "Idiomatic Clojure wrapper over the official OpenAI Java SDK.", :group_name "net.clojars.savya", :jar_name "openai-clj", :version "1.9.0"}
