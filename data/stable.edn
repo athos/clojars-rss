@@ -1,9 +1,3 @@
-{:created 1797387799938, :description "clj-agent LLM - LLM Provider Abstraction Module", :group_name "im.ttalk", :jar_name "clj-agent-provider", :version "1.1.2"}
-{:created 1797387811027, :description "clj-agent MCP - Model Context Protocol client + server (Streamable HTTP / stdio)", :group_name "im.ttalk", :jar_name "clj-agent-mcp", :version "1.1.2"}
-{:created 1797387820935, :description "clj-agent AGUI - Agent runtime backend (run registry / event stream / AG-UI codec)", :group_name "im.ttalk", :jar_name "clj-agent-agui", :version "1.1.2"}
-{:created 1797387830506, :description "clj-agent A2A - Agent2Agent protocol 1.0 (tasks / store & executor adapters / framework-neutral endpoint / client)", :group_name "im.ttalk", :jar_name "clj-agent-a2a", :version "1.1.2"}
-{:created 1797387845019, :description "clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)", :group_name "im.ttalk", :jar_name "clj-agent-tools", :version "1.1.2"}
-{:created 1797387854534, :description "clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push", :group_name "im.ttalk", :jar_name "clj-agent-server-core", :version "1.1.2"}
 {:created 1797387864234, :description "clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)", :group_name "im.ttalk", :jar_name "clj-agent-server", :version "1.1.2"}
 {:created 1797387872386, :description "clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server", :group_name "im.ttalk", :jar_name "clj-agent-server-jetty", :version "1.1.2"}
 {:created 1797390857568, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-deepseek", :version "0.2.4"}
@@ -254,3 +248,9 @@
 {:created 1797660743752, :description "Replikativ compatibility distribution of SCI with forkable interpreter worlds", :group_name "org.replikativ", :jar_name "sci", :version "0.15.60-replikativ.4"}
 {:created 1797661450475, :description "Probabilistic inference in forkable worlds: SMC, particle MCMC, MCMC over traces, HMC blocks, variational inference and counterfactuals on spindel savepoints.", :group_name "org.replikativ", :jar_name "foerster", :version "0.2.169"}
 {:created 1797663556492, :description "Zero-dependency Clojure library for validating Live2D Cubism PSD layer manifests: canonical 7-part group checks, _L/_R symmetry pairing, essential rig coverage scoring, and layer hygiene diagnostics.", :group_name "net.clojars.framekit", :jar_name "live2d-psd-lint", :version "0.1.0"}
+{:created 1797667187632, :description nil, :group_name "com.alpha-prosoft", :jar_name "edd-core-web", :version "2.280.0"}
+{:created 1797667197208, :description nil, :group_name "com.alpha-prosoft", :jar_name "edd-core-web-playwright", :version "2.280.0"}
+{:created 1797667209391, :description nil, :group_name "com.alpha-prosoft", :jar_name "edd-web-frame", :version "2.280.0"}
+{:created 1797667222634, :description "MUI based Reagent/re-frame web primitives.", :group_name "com.alpha-prosoft", :jar_name "edd-web-primitives", :version "2.280.0"}
+{:created 1797667233909, :description "Playwright actions for edd-web-primitives, addressed by el-id.", :group_name "com.alpha-prosoft", :jar_name "edd-web-primitives-ui-sdk", :version "2.280.0"}
+{:created 1797667245203, :description nil, :group_name "com.alpha-prosoft", :jar_name "edd-web-widgets", :version "2.280.0"}
