@@ -1,4 +1,3 @@
-{:created 1797494191559, :description "clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)", :group_name "im.ttalk", :jar_name "clj-agent-tools", :version "1.2.0"}
 {:created 1797494201638, :description "clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push", :group_name "im.ttalk", :jar_name "clj-agent-server-core", :version "1.2.0"}
 {:created 1797494211726, :description "clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)", :group_name "im.ttalk", :jar_name "clj-agent-server", :version "1.2.0"}
 {:created 1797494222339, :description "clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server", :group_name "im.ttalk", :jar_name "clj-agent-server-jetty", :version "1.2.0"}
@@ -254,3 +253,4 @@
 {:created 1797859364871, :description "Common document search related code shared between lupadoku and onkalo applications", :group_name "lupapiste", :jar_name "document-search-commons", :version "3.1.1"}
 {:created 1797860976557, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-providers", :version "0.2.7"}
 {:created 1797861068145, :description nil, :group_name "io.github.hive-agi", :jar_name "propolis", :version "0.1.6"}
+{:created 1797863263923, :description "Clojure library for fast JSON encoding and decoding.", :group_name "metosin", :jar_name "jsonista", :version "1.1.0"}
