@@ -1,9 +1,3 @@
-{:created 1797472074720, :description "Declared-schema local relation adapter for Datalevin federation", :group_name "org.clojars.huahaiy", :jar_name "datalevin-federation-local", :version "1.2.13"}
-{:created 1797472085940, :description "Bounded immutable EDN Lines exports for Datalevin federation", :group_name "org.clojars.huahaiy", :jar_name "datalevin-federation-file", :version "1.2.13"}
-{:created 1797472096824, :description "Driver-neutral table access for Datalevin federation adapters", :group_name "org.clojars.huahaiy", :jar_name "datalevin-federation-sql", :version "1.2.13"}
-{:created 1797472099526, :description "Form state, validation and field arrays for Reagent.", :group_name "io.github.bangmodcloud", :jar_name "reagent-form", :version "0.9.1"}
-{:created 1797472105479, :description "Declarative HTTP/SSE API client for ClojureScript, with re-frame integration.", :group_name "io.github.bangmodcloud", :jar_name "reagent-http-api", :version "0.9.1"}
-{:created 1797472108769, :description "Bounded GitHub work-item lookups for Datalevin federation", :group_name "org.clojars.huahaiy", :jar_name "datalevin-federation-github", :version "1.2.13"}
 {:created 1797472111072, :description "bidi + pushy routing for Reagent/re-frame single-page apps.", :group_name "io.github.bangmodcloud", :jar_name "reagent-router", :version "0.9.1"}
 {:created 1797472121166, :description "Snapshot PostgreSQL table access for Datalevin federation", :group_name "org.clojars.huahaiy", :jar_name "datalevin-federation-postgres", :version "1.2.13"}
 {:created 1797472131535, :description "Verified UTF-8 CSV snapshots for Datalevin federation", :group_name "org.clojars.huahaiy", :jar_name "datalevin-federation-csv", :version "1.2.13"}
@@ -254,3 +248,9 @@
 {:created 1797808788658, :description "Opinionated library with client namespaces", :group_name "io.core0", :jar_name "prism", :version "2.2.1-SNAPSHOT"}
 {:created 1797808834417, :description "Clojure kubernetes client API stub", :group_name "com.oscaro", :jar_name "clj-k8s", :version "1.30.14.0"}
 {:created 1797812634201, :description "Pure Clojure crop boxes for 9:16, 4:5, 1:1 and 16:9 frames that keep a focal point, plus the caption-safe area of a vertical frame.", :group_name "org.clojars.truetourly", :jar_name "reel-frame", :version "0.1.0"}
+{:created 1797828117355, :description "ZonedDateTime utilities: a zone always comes from an argument, never from the host", :group_name "com.dcj", :jar_name "util-time", :version "2.4.0"}
+{:created 1797828128365, :description "YAML conversion and I/O utilities", :group_name "com.dcj", :jar_name "util-yaml", :version "1.1.0"}
+{:created 1797828140022, :description "Generate PostgreSQL CREATE TABLE DDL from Clojure data", :group_name "com.dcj", :jar_name "util-ddl", :version "1.1.0"}
+{:created 1797828151369, :description "HTTP utilities: URL paths, status codes, downloads and archive extraction", :group_name "com.dcj", :jar_name "util-http", :version "1.1.0"}
+{:created 1797828174381, :description "Read configuration from the environment and from EDN files", :group_name "com.dcj", :jar_name "util-config", :version "1.1.0"}
+{:created 1797828186641, :description "JSON conversion and I/O utilities, with encoders for java.time and inet.data types", :group_name "com.dcj", :jar_name "util-json", :version "1.1.0"}

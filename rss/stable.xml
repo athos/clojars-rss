@@ -4,7 +4,49 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Mon, 21 Dec 2026 04:02:17 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 05:02:06 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/com.dcj/util-json/versions/1.1.0</guid>
+    <title>[com.dcj/util-json &quot;1.1.0&quot;]</title>
+    <link>https://clojars.org/com.dcj/util-json/versions/1.1.0</link>
+    <description>JSON conversion and I/O utilities, with encoders for java.time and inet.data types</description>
+    <pubDate>Mon, 21 Dec 2026 04:43:06 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.dcj/util-config/versions/1.1.0</guid>
+    <title>[com.dcj/util-config &quot;1.1.0&quot;]</title>
+    <link>https://clojars.org/com.dcj/util-config/versions/1.1.0</link>
+    <description>Read configuration from the environment and from EDN files</description>
+    <pubDate>Mon, 21 Dec 2026 04:42:54 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.dcj/util-http/versions/1.1.0</guid>
+    <title>[com.dcj/util-http &quot;1.1.0&quot;]</title>
+    <link>https://clojars.org/com.dcj/util-http/versions/1.1.0</link>
+    <description>HTTP utilities: URL paths, status codes, downloads and archive extraction</description>
+    <pubDate>Mon, 21 Dec 2026 04:42:31 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.dcj/util-ddl/versions/1.1.0</guid>
+    <title>[com.dcj/util-ddl &quot;1.1.0&quot;]</title>
+    <link>https://clojars.org/com.dcj/util-ddl/versions/1.1.0</link>
+    <description>Generate PostgreSQL CREATE TABLE DDL from Clojure data</description>
+    <pubDate>Mon, 21 Dec 2026 04:42:20 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.dcj/util-yaml/versions/1.1.0</guid>
+    <title>[com.dcj/util-yaml &quot;1.1.0&quot;]</title>
+    <link>https://clojars.org/com.dcj/util-yaml/versions/1.1.0</link>
+    <description>YAML conversion and I/O utilities</description>
+    <pubDate>Mon, 21 Dec 2026 04:42:08 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.dcj/util-time/versions/2.4.0</guid>
+    <title>[com.dcj/util-time &quot;2.4.0&quot;]</title>
+    <link>https://clojars.org/com.dcj/util-time/versions/2.4.0</link>
+    <description>ZonedDateTime utilities: a zone always comes from an argument, never from the host</description>
+    <pubDate>Mon, 21 Dec 2026 04:41:57 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/org.clojars.truetourly/reel-frame/versions/0.1.0</guid>
     <title>[org.clojars.truetourly/reel-frame &quot;0.1.0&quot;]</title>
@@ -1763,48 +1805,6 @@
     <link>https://clojars.org/org.replikativ/spindel/versions/0.2.230</link>
     <description>Reactive computation you can fork. Incremental reactive computation for Clojure/ClojureScript with cached spins, mutable signals, copy-on-write forking, and a typed delta algebra.</description>
     <pubDate>Thu, 17 Dec 2026 00:38:25 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/konserve/versions/0.9.424</guid>
-    <title>[org.replikativ/konserve &quot;0.9.424&quot;]</title>
-    <link>https://clojars.org/org.replikativ/konserve/versions/0.9.424</link>
-    <description>Durable cross-platform key-value store protocol with core.async.</description>
-    <pubDate>Thu, 17 Dec 2026 00:32:21 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/net.clojars.savya/hato/versions/1.2.1</guid>
-    <title>[net.clojars.savya/hato &quot;1.2.1&quot;]</title>
-    <link>https://clojars.org/net.clojars.savya/hato/versions/1.2.1</link>
-    <description>An HTTP client for Clojure, wrapping JDK 11&#39;s HttpClient.</description>
-    <pubDate>Thu, 17 Dec 2026 00:22:29 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2034</guid>
-    <title>[org.replikativ/datahike-http-server &quot;0.8.2034&quot;]</title>
-    <link>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2034</link>
-    <description>A durable datalog implementation adaptable for distribution.</description>
-    <pubDate>Thu, 17 Dec 2026 00:17:29 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/datahike/versions/0.8.2034</guid>
-    <title>[org.replikativ/datahike &quot;0.8.2034&quot;]</title>
-    <link>https://clojars.org/org.replikativ/datahike/versions/0.8.2034</link>
-    <description>A durable datalog implementation adaptable for distribution.</description>
-    <pubDate>Thu, 17 Dec 2026 00:16:39 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.bangmodcloud/reagent-router/versions/0.9.0</guid>
-    <title>[io.github.bangmodcloud/reagent-router &quot;0.9.0&quot;]</title>
-    <link>https://clojars.org/io.github.bangmodcloud/reagent-router/versions/0.9.0</link>
-    <description>bidi + pushy routing for Reagent/re-frame single-page apps.</description>
-    <pubDate>Thu, 17 Dec 2026 00:08:20 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.bangmodcloud/reagent-http-api/versions/0.9.0</guid>
-    <title>[io.github.bangmodcloud/reagent-http-api &quot;0.9.0&quot;]</title>
-    <link>https://clojars.org/io.github.bangmodcloud/reagent-http-api/versions/0.9.0</link>
-    <description>Declarative HTTP/SSE API client for ClojureScript, with re-frame integration.</description>
-    <pubDate>Thu, 17 Dec 2026 00:08:15 +0000</pubDate>
   </item>
   </channel>
 </rss>
