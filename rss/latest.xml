@@ -4,7 +4,42 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Mon, 21 Dec 2026 17:01:47 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 18:02:08 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/net.clojars.savya/psql-clj-aws/versions/3.0.10</guid>
+    <title>[net.clojars.savya/psql-clj-aws &quot;3.0.10&quot;]</title>
+    <link>https://clojars.org/net.clojars.savya/psql-clj-aws/versions/3.0.10</link>
+    <description>AWS RDS/Aurora IAM authentication for psql-clj: build a db-spec whose password is a short-lived RDS IAM auth token.</description>
+    <pubDate>Mon, 21 Dec 2026 17:52:51 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/net.clojars.savya/psql-clj/versions/2.4.11</guid>
+    <title>[net.clojars.savya/psql-clj &quot;2.4.11&quot;]</title>
+    <link>https://clojars.org/net.clojars.savya/psql-clj/versions/2.4.11</link>
+    <description>PostgreSQL helpers for Clojure: environment- and .pgpass-aware connection specs, HikariCP pooling, and next.jdbc type coercion for JSON/JSONB, arrays, inet and enums. PostGIS support lives in the psql-clj-gis companion.</description>
+    <pubDate>Mon, 21 Dec 2026 17:52:39 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/thheller/shadow-cljs/versions/3.7.1</guid>
+    <title>[thheller/shadow-cljs &quot;3.7.1&quot;]</title>
+    <link>https://clojars.org/thheller/shadow-cljs/versions/3.7.1</link>
+    <description>CLJS development tools</description>
+    <pubDate>Mon, 21 Dec 2026 17:51:26 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/net.clojars.savya/anthropic-clj/versions/1.7.1</guid>
+    <title>[net.clojars.savya/anthropic-clj &quot;1.7.1&quot;]</title>
+    <link>https://clojars.org/net.clojars.savya/anthropic-clj/versions/1.7.1</link>
+    <description>Idiomatic Clojure wrapper over the official Anthropic Java SDK</description>
+    <pubDate>Mon, 21 Dec 2026 17:50:20 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/net.clojars.savya/openai-clj/versions/1.9.1</guid>
+    <title>[net.clojars.savya/openai-clj &quot;1.9.1&quot;]</title>
+    <link>https://clojars.org/net.clojars.savya/openai-clj/versions/1.9.1</link>
+    <description>Idiomatic Clojure wrapper over the official OpenAI Java SDK.</description>
+    <pubDate>Mon, 21 Dec 2026 17:50:07 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/com.github.avanelsas/bareedit/versions/0.15.0</guid>
     <title>[com.github.avanelsas/bareedit &quot;0.15.0&quot;]</title>
@@ -1767,41 +1802,6 @@
     <link>https://clojars.org/io.github.jeremymeng/cloazure-test/versions/0.1.0-alpha.1</link>
     <description>Azure SDK for Clojure: test-proxy fixtures and recorded-test helpers.</description>
     <pubDate>Thu, 17 Dec 2026 17:45:47 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.jeremymeng/cloazure-client/versions/0.1.0-alpha.1</guid>
-    <title>[io.github.jeremymeng/cloazure-client &quot;0.1.0-alpha.1&quot;]</title>
-    <link>https://clojars.org/io.github.jeremymeng/cloazure-client/versions/0.1.0-alpha.1</link>
-    <description>Azure SDK for Clojure: generic data-driven ServiceClient.</description>
-    <pubDate>Thu, 17 Dec 2026 17:45:42 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.jeremymeng/cloazure-malli/versions/0.1.0-alpha.1</guid>
-    <title>[io.github.jeremymeng/cloazure-malli &quot;0.1.0-alpha.1&quot;]</title>
-    <link>https://clojars.org/io.github.jeremymeng/cloazure-malli/versions/0.1.0-alpha.1</link>
-    <description>Azure SDK for Clojure: Malli schemas and validation derived from service descriptors.</description>
-    <pubDate>Thu, 17 Dec 2026 17:45:37 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.jeremymeng/cloazure-async/versions/0.1.0-alpha.1</guid>
-    <title>[io.github.jeremymeng/cloazure-async &quot;0.1.0-alpha.1&quot;]</title>
-    <link>https://clojars.org/io.github.jeremymeng/cloazure-async/versions/0.1.0-alpha.1</link>
-    <description>Azure SDK for Clojure: core.async adapter.</description>
-    <pubDate>Thu, 17 Dec 2026 17:45:32 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.jeremymeng/cloazure-otel/versions/0.1.0-alpha.1</guid>
-    <title>[io.github.jeremymeng/cloazure-otel &quot;0.1.0-alpha.1&quot;]</title>
-    <link>https://clojars.org/io.github.jeremymeng/cloazure-otel/versions/0.1.0-alpha.1</link>
-    <description>Azure SDK for Clojure: OpenTelemetry tracing policy.</description>
-    <pubDate>Thu, 17 Dec 2026 17:45:26 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.jeremymeng/cloazure-descriptor/versions/0.1.0-alpha.1</guid>
-    <title>[io.github.jeremymeng/cloazure-descriptor &quot;0.1.0-alpha.1&quot;]</title>
-    <link>https://clojars.org/io.github.jeremymeng/cloazure-descriptor/versions/0.1.0-alpha.1</link>
-    <description>Azure SDK for Clojure: service descriptor loading, resolution and model codec.</description>
-    <pubDate>Thu, 17 Dec 2026 17:45:21 +0000</pubDate>
   </item>
   </channel>
 </rss>

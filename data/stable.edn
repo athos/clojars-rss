@@ -1,8 +1,3 @@
-{:created 1797516034566, :description "clj-agent Client - Agent runtime (client / ReAct loop / memory / subagent)", :group_name "im.ttalk", :jar_name "clj-agent-client", :version "1.2.1"}
-{:created 1797516048402, :description "clj-agent LLM - LLM Provider Abstraction Module", :group_name "im.ttalk", :jar_name "clj-agent-provider", :version "1.2.1"}
-{:created 1797516061981, :description "clj-agent MCP - Model Context Protocol client + server (Streamable HTTP / stdio)", :group_name "im.ttalk", :jar_name "clj-agent-mcp", :version "1.2.1"}
-{:created 1797516075970, :description "clj-agent AGUI - Agent runtime backend (run registry / event stream / AG-UI codec)", :group_name "im.ttalk", :jar_name "clj-agent-agui", :version "1.2.1"}
-{:created 1797516400003, :description "clj-agent A2A - Agent2Agent protocol 1.0 (tasks / store & executor adapters / framework-neutral endpoint / client)", :group_name "im.ttalk", :jar_name "clj-agent-a2a", :version "1.2.1"}
 {:created 1797516434085, :description "clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)", :group_name "im.ttalk", :jar_name "clj-agent-tools", :version "1.2.1"}
 {:created 1797516447158, :description "clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push", :group_name "im.ttalk", :jar_name "clj-agent-server-core", :version "1.2.1"}
 {:created 1797516461779, :description "clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)", :group_name "im.ttalk", :jar_name "clj-agent-server", :version "1.2.1"}
@@ -254,3 +249,8 @@
 {:created 1797870107325, :description "Pavlov Web", :group_name "tech.thomascothran", :jar_name "pavlov-web", :version "5.3.326"}
 {:created 1797870115697, :description "Pavlov Explorer", :group_name "tech.thomascothran", :jar_name "pavlov-explorer", :version "5.3.326"}
 {:created 1797870385270, :description "A small, local, browser-based editor for Clojure.", :group_name "com.github.avanelsas", :jar_name "bareedit", :version "0.15.0"}
+{:created 1797875407768, :description "Idiomatic Clojure wrapper over the official OpenAI Java SDK.", :group_name "net.clojars.savya", :jar_name "openai-clj", :version "1.9.1"}
+{:created 1797875420663, :description "Idiomatic Clojure wrapper over the official Anthropic Java SDK", :group_name "net.clojars.savya", :jar_name "anthropic-clj", :version "1.7.1"}
+{:created 1797875486611, :description "CLJS development tools", :group_name "thheller", :jar_name "shadow-cljs", :version "3.7.1"}
+{:created 1797875559463, :description "PostgreSQL helpers for Clojure: environment- and .pgpass-aware connection specs, HikariCP pooling, and next.jdbc type coercion for JSON/JSONB, arrays, inet and enums. PostGIS support lives in the psql-clj-gis companion.", :group_name "net.clojars.savya", :jar_name "psql-clj", :version "2.4.11"}
+{:created 1797875571833, :description "AWS RDS/Aurora IAM authentication for psql-clj: build a db-spec whose password is a short-lived RDS IAM auth token.", :group_name "net.clojars.savya", :jar_name "psql-clj-aws", :version "3.0.10"}
