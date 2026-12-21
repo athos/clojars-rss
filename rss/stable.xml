@@ -4,7 +4,42 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Mon, 21 Dec 2026 10:02:13 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 11:01:57 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/org.clojars.poyeshsoftware/reconcile-keys/versions/0.2.0</guid>
+    <title>[org.clojars.poyeshsoftware/reconcile-keys &quot;0.2.0&quot;]</title>
+    <link>https://clojars.org/org.clojars.poyeshsoftware/reconcile-keys/versions/0.2.0</link>
+    <description>Reconcile sequences of maps using composite keys without losing duplicate records</description>
+    <pubDate>Mon, 21 Dec 2026 10:17:21 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.outskirtslabs.busker/macos-x86-64/versions/0.0.9</guid>
+    <title>[com.outskirtslabs.busker/macos-x86-64 &quot;0.0.9&quot;]</title>
+    <link>https://clojars.org/com.outskirtslabs.busker/macos-x86-64/versions/0.0.9</link>
+    <description>Native dependency for com.outskirtslabs/busker</description>
+    <pubDate>Mon, 21 Dec 2026 10:13:04 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.outskirtslabs.busker/macos-aarch64/versions/0.0.9</guid>
+    <title>[com.outskirtslabs.busker/macos-aarch64 &quot;0.0.9&quot;]</title>
+    <link>https://clojars.org/com.outskirtslabs.busker/macos-aarch64/versions/0.0.9</link>
+    <description>Native dependency for com.outskirtslabs/busker</description>
+    <pubDate>Mon, 21 Dec 2026 10:12:50 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.outskirtslabs.busker/linux-x86-64/versions/0.0.9</guid>
+    <title>[com.outskirtslabs.busker/linux-x86-64 &quot;0.0.9&quot;]</title>
+    <link>https://clojars.org/com.outskirtslabs.busker/linux-x86-64/versions/0.0.9</link>
+    <description>Native dependency for com.outskirtslabs/busker</description>
+    <pubDate>Mon, 21 Dec 2026 10:12:35 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.outskirtslabs.busker/linux-aarch64/versions/0.0.9</guid>
+    <title>[com.outskirtslabs.busker/linux-aarch64 &quot;0.0.9&quot;]</title>
+    <link>https://clojars.org/com.outskirtslabs.busker/linux-aarch64/versions/0.0.9</link>
+    <description>Native dependency for com.outskirtslabs/busker</description>
+    <pubDate>Mon, 21 Dec 2026 10:12:19 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/org.clojars.poyeshsoftware/reconcile-keys/versions/0.1.0</guid>
     <title>[org.clojars.poyeshsoftware/reconcile-keys &quot;0.1.0&quot;]</title>
@@ -1770,41 +1805,6 @@
     <link>https://clojars.org/im.ttalk/clj-agent-client/versions/1.2.0</link>
     <description>clj-agent Client - Agent runtime (client / ReAct loop / memory / subagent)</description>
     <pubDate>Thu, 17 Dec 2026 07:55:38 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-agent-core/versions/1.2.0</guid>
-    <title>[im.ttalk/clj-agent-core &quot;1.2.0&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-agent-core/versions/1.2.0</link>
-    <description>clj-agent Core - ChatClient / ChatModel 原语与协议（对齐 Spring AI 命名）</description>
-    <pubDate>Thu, 17 Dec 2026 07:55:27 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-http-netty/versions/1.2.0</guid>
-    <title>[im.ttalk/clj-http-netty &quot;1.2.0&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-http-netty/versions/1.2.0</link>
-    <description>im.ttalk clj-http-netty - optional Netty HTTP/1.1 transport</description>
-    <pubDate>Thu, 17 Dec 2026 07:55:17 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-http-apache/versions/1.2.0</guid>
-    <title>[im.ttalk/clj-http-apache &quot;1.2.0&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-http-apache/versions/1.2.0</link>
-    <description>im.ttalk clj-http-apache - optional Apache HttpClient 5 async transport</description>
-    <pubDate>Thu, 17 Dec 2026 07:55:07 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-http/versions/1.2.0</guid>
-    <title>[im.ttalk/clj-http &quot;1.2.0&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-http/versions/1.2.0</link>
-    <description>im.ttalk clj-http - general-purpose zero-dependency HTTP client on java.net.http (request / async / line streaming / SSE / proxy)</description>
-    <pubDate>Thu, 17 Dec 2026 07:54:57 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.conao3/leanfran/versions/0.20.0</guid>
-    <title>[io.github.conao3/leanfran &quot;0.20.0&quot;]</title>
-    <link>https://clojars.org/io.github.conao3/leanfran/versions/0.20.0</link>
-    <description>Write and prove functions in Lean 4, run them on the JVM from Clojure.</description>
-    <pubDate>Thu, 17 Dec 2026 06:40:30 +0000</pubDate>
   </item>
   </channel>
 </rss>
