@@ -4,7 +4,56 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Mon, 21 Dec 2026 15:01:56 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 16:02:01 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/metosin/jsonista/versions/1.1.1</guid>
+    <title>[metosin/jsonista &quot;1.1.1&quot;]</title>
+    <link>https://clojars.org/metosin/jsonista/versions/1.1.1</link>
+    <description>Clojure library for fast JSON encoding and decoding.</description>
+    <pubDate>Mon, 21 Dec 2026 15:44:59 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/reagent/versions/2.1.0-rc1</guid>
+    <title>[reagent &quot;2.1.0-rc1&quot;]</title>
+    <link>https://clojars.org/reagent/versions/2.1.0-rc1</link>
+    <description>A simple ClojureScript interface to React</description>
+    <pubDate>Mon, 21 Dec 2026 15:35:59 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.github.dgknght/app-lib/versions/0.5.1</guid>
+    <title>[com.github.dgknght/app-lib &quot;0.5.1&quot;]</title>
+    <link>https://clojars.org/com.github.dgknght/app-lib/versions/0.5.1</link>
+    <description>Library of commonly used functions for web app development</description>
+    <pubDate>Mon, 21 Dec 2026 15:32:56 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.synthigy/sdk/versions/0.7.1</guid>
+    <title>[com.synthigy/sdk &quot;0.7.1&quot;]</title>
+    <link>https://clojars.org/com.synthigy/sdk/versions/0.7.1</link>
+    <description>Thin Clojure/ClojureScript client for the Synthigy /data endpoint.</description>
+    <pubDate>Mon, 21 Dec 2026 15:13:07 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.synthigy/postgres-clickhouse-bundle/versions/0.7.3</guid>
+    <title>[com.synthigy/postgres-clickhouse-bundle &quot;0.7.3&quot;]</title>
+    <link>https://clojars.org/com.synthigy/postgres-clickhouse-bundle/versions/0.7.3</link>
+    <description>Synthigy — model-driven IAM and data platform, one dependency.</description>
+    <pubDate>Mon, 21 Dec 2026 15:08:19 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.synthigy/postgres-bundle/versions/0.7.3</guid>
+    <title>[com.synthigy/postgres-bundle &quot;0.7.3&quot;]</title>
+    <link>https://clojars.org/com.synthigy/postgres-bundle/versions/0.7.3</link>
+    <description>Synthigy — model-driven IAM and data platform, one dependency.</description>
+    <pubDate>Mon, 21 Dec 2026 15:08:07 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.synthigy/sqlite-bundle/versions/0.7.3</guid>
+    <title>[com.synthigy/sqlite-bundle &quot;0.7.3&quot;]</title>
+    <link>https://clojars.org/com.synthigy/sqlite-bundle/versions/0.7.3</link>
+    <description>Synthigy — model-driven IAM and data platform, one dependency.</description>
+    <pubDate>Mon, 21 Dec 2026 15:07:55 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/metosin/jsonista/versions/1.1.0</guid>
     <title>[metosin/jsonista &quot;1.1.0&quot;]</title>
@@ -1756,55 +1805,6 @@
     knowledge/ so they can be fetched as a Maven dependency and embedded in
     agent deployments without requiring a Python runtime at runtime.</description>
     <pubDate>Thu, 17 Dec 2026 16:31:42 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/compojure/versions/1.8.0</guid>
-    <title>[compojure &quot;1.8.0&quot;]</title>
-    <link>https://clojars.org/compojure/versions/1.8.0</link>
-    <description>A concise routing library for Ring</description>
-    <pubDate>Thu, 17 Dec 2026 16:03:50 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/babashka/process/versions/0.6.27</guid>
-    <title>[babashka/process &quot;0.6.27&quot;]</title>
-    <link>https://clojars.org/babashka/process/versions/0.6.27</link>
-    <description>Clojure library for shelling out / spawning subprocesses</description>
-    <pubDate>Thu, 17 Dec 2026 15:33:04 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/hikari-cp/versions/4.1.1</guid>
-    <title>[hikari-cp &quot;4.1.1&quot;]</title>
-    <link>https://clojars.org/hikari-cp/versions/4.1.1</link>
-    <description>A Clojure wrapper to HikariCP JDBC connection pool</description>
-    <pubDate>Thu, 17 Dec 2026 15:28:37 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/selmer/versions/1.13.6</guid>
-    <title>[selmer &quot;1.13.6&quot;]</title>
-    <link>https://clojars.org/selmer/versions/1.13.6</link>
-    <description>Django style templates for Clojure</description>
-    <pubDate>Thu, 17 Dec 2026 15:13:25 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/thheller/shadow-pgsql/versions/0.15.0</guid>
-    <title>[thheller/shadow-pgsql &quot;0.15.0&quot;]</title>
-    <link>https://clojars.org/thheller/shadow-pgsql/versions/0.15.0</link>
-    <description>PostgreSQL Client for Java and Clojure</description>
-    <pubDate>Thu, 17 Dec 2026 14:59:55 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-agent-server-jetty/versions/1.2.1</guid>
-    <title>[im.ttalk/clj-agent-server-jetty &quot;1.2.1&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-agent-server-jetty/versions/1.2.1</link>
-    <description>clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server</description>
-    <pubDate>Thu, 17 Dec 2026 14:13:03 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-agent-server/versions/1.2.1</guid>
-    <title>[im.ttalk/clj-agent-server &quot;1.2.1&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-agent-server/versions/1.2.1</link>
-    <description>clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)</description>
-    <pubDate>Thu, 17 Dec 2026 14:07:41 +0000</pubDate>
   </item>
   </channel>
 </rss>
