@@ -1,17 +1,3 @@
-{:created 1797480451647, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2039"}
-{:created 1797480698203, :description "Idiomatic Clojure wrapper over the official OpenAI Java SDK.", :group_name "net.clojars.savya", :jar_name "openai-clj", :version "1.7.0"}
-{:created 1797483955926, :description "Pydantic-inspired data validation, coercion, and extra-key stripping for Clojure built on Malli.", :group_name "io.github.conao3", :jar_name "clantic", :version "0.3.0"}
-{:created 1797484137416, :description "Inspectable Plan-IR GraphQL engine for JVM Clojure with a Lean 4 verified kernel.", :group_name "io.github.conao3", :jar_name "grafir", :version "0.3.1"}
-{:created 1797484143918, :description "PostgreSQL read-query batch SQL adapter for Grafir.", :group_name "io.github.conao3", :jar_name "grafir-pg", :version "0.3.1"}
-{:created 1797486040041, :description "Inspectable DynamoDB adapter and AWS Lambda runtime helper for Grafir with a Lean 4 verified access kernel.", :group_name "io.github.conao3", :jar_name "grafir-ddb", :version "0.1.1"}
-{:created 1797489630112, :description "Write and prove functions in Lean 4, run them on the JVM from Clojure.", :group_name "io.github.conao3", :jar_name "leanfran", :version "0.20.0"}
-{:created 1797494097013, :description "im.ttalk clj-http - general-purpose zero-dependency HTTP client on java.net.http (request / async / line streaming / SSE / proxy)", :group_name "im.ttalk", :jar_name "clj-http", :version "1.2.0"}
-{:created 1797494107298, :description "im.ttalk clj-http-apache - optional Apache HttpClient 5 async transport", :group_name "im.ttalk", :jar_name "clj-http-apache", :version "1.2.0"}
-{:created 1797494117537, :description "im.ttalk clj-http-netty - optional Netty HTTP/1.1 transport", :group_name "im.ttalk", :jar_name "clj-http-netty", :version "1.2.0"}
-{:created 1797494127936, :description "clj-agent Core - ChatClient / ChatModel 原语与协议（对齐 Spring AI 命名）", :group_name "im.ttalk", :jar_name "clj-agent-core", :version "1.2.0"}
-{:created 1797494138258, :description "clj-agent Client - Agent runtime (client / ReAct loop / memory / subagent)", :group_name "im.ttalk", :jar_name "clj-agent-client", :version "1.2.0"}
-{:created 1797494148999, :description "clj-agent LLM - LLM Provider Abstraction Module", :group_name "im.ttalk", :jar_name "clj-agent-provider", :version "1.2.0"}
-{:created 1797494159607, :description "clj-agent MCP - Model Context Protocol client + server (Streamable HTTP / stdio)", :group_name "im.ttalk", :jar_name "clj-agent-mcp", :version "1.2.0"}
 {:created 1797494170329, :description "clj-agent AGUI - Agent runtime backend (run registry / event stream / AG-UI codec)", :group_name "im.ttalk", :jar_name "clj-agent-agui", :version "1.2.0"}
 {:created 1797494181211, :description "clj-agent A2A - Agent2Agent protocol 1.0 (tasks / store & executor adapters / framework-neutral endpoint / client)", :group_name "im.ttalk", :jar_name "clj-agent-a2a", :version "1.2.0"}
 {:created 1797494191559, :description "clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)", :group_name "im.ttalk", :jar_name "clj-agent-tools", :version "1.2.0"}
@@ -254,3 +240,17 @@
 {:created 1797837438208, :description "系统调度器", :group_name "net.clojars.zhaoyul", :jar_name "scheduler", :version "1.3.1-SNAPSHOT"}
 {:created 1797838415193, :description "Utility functions that are used in multiple Toyokumo products", :group_name "toyokumo", :jar_name "toyokumo-commons", :version "0.5.305"}
 {:created 1797839302665, :description nil, :group_name "toyokumo", :jar_name "gluttony", :version "0.7.177"}
+{:created 1797841302702, :description "im.ttalk clj-http - general-purpose zero-dependency HTTP client on java.net.http (request / async / line streaming / SSE / proxy)", :group_name "im.ttalk", :jar_name "clj-http", :version "1.3.1"}
+{:created 1797841313291, :description "im.ttalk clj-http-apache - optional Apache HttpClient 5 async transport", :group_name "im.ttalk", :jar_name "clj-http-apache", :version "1.3.1"}
+{:created 1797841323833, :description "im.ttalk clj-http-netty - optional Netty HTTP/1.1 transport", :group_name "im.ttalk", :jar_name "clj-http-netty", :version "1.3.1"}
+{:created 1797841334970, :description "clj-agent Core - ChatClient / ChatModel 原语与协议（对齐 Spring AI 命名）", :group_name "im.ttalk", :jar_name "clj-agent-core", :version "1.3.1"}
+{:created 1797841345572, :description "clj-agent Client - Agent runtime (client / ReAct loop / memory / subagent)", :group_name "im.ttalk", :jar_name "clj-agent-client", :version "1.3.1"}
+{:created 1797841356318, :description "clj-agent LLM - LLM Provider Abstraction Module", :group_name "im.ttalk", :jar_name "clj-agent-provider", :version "1.3.1"}
+{:created 1797841366564, :description "clj-agent MCP - Model Context Protocol client + server (Streamable HTTP / stdio)", :group_name "im.ttalk", :jar_name "clj-agent-mcp", :version "1.3.1"}
+{:created 1797841377043, :description "clj-agent AGUI - Agent runtime backend (run registry / event stream / AG-UI codec)", :group_name "im.ttalk", :jar_name "clj-agent-agui", :version "1.3.1"}
+{:created 1797841387451, :description "clj-agent A2A - Agent2Agent protocol 1.0 (tasks / store & executor adapters / framework-neutral endpoint / client)", :group_name "im.ttalk", :jar_name "clj-agent-a2a", :version "1.3.1"}
+{:created 1797841398203, :description "clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)", :group_name "im.ttalk", :jar_name "clj-agent-tools", :version "1.3.1"}
+{:created 1797841408951, :description "clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push", :group_name "im.ttalk", :jar_name "clj-agent-server-core", :version "1.3.1"}
+{:created 1797841419815, :description "clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)", :group_name "im.ttalk", :jar_name "clj-agent-server", :version "1.3.1"}
+{:created 1797841430010, :description "clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server", :group_name "im.ttalk", :jar_name "clj-agent-server-jetty", :version "1.3.1"}
+{:created 1797843143142, :description "Utilities and macros for building Clojure AWS Lambda handlers.", :group_name "org.clojars.lowecg", :jar_name "clj-aws-lambda", :version "1.3.8"}

@@ -1,17 +1,3 @@
-{:created 1797472096824, :description "Driver-neutral table access for Datalevin federation adapters", :group_name "org.clojars.huahaiy", :jar_name "datalevin-federation-sql", :version "1.2.13"}
-{:created 1797472099526, :description "Form state, validation and field arrays for Reagent.", :group_name "io.github.bangmodcloud", :jar_name "reagent-form", :version "0.9.1"}
-{:created 1797472105479, :description "Declarative HTTP/SSE API client for ClojureScript, with re-frame integration.", :group_name "io.github.bangmodcloud", :jar_name "reagent-http-api", :version "0.9.1"}
-{:created 1797472108769, :description "Bounded GitHub work-item lookups for Datalevin federation", :group_name "org.clojars.huahaiy", :jar_name "datalevin-federation-github", :version "1.2.13"}
-{:created 1797472111072, :description "bidi + pushy routing for Reagent/re-frame single-page apps.", :group_name "io.github.bangmodcloud", :jar_name "reagent-router", :version "0.9.1"}
-{:created 1797472121166, :description "Snapshot PostgreSQL table access for Datalevin federation", :group_name "org.clojars.huahaiy", :jar_name "datalevin-federation-postgres", :version "1.2.13"}
-{:created 1797472131535, :description "Verified UTF-8 CSV snapshots for Datalevin federation", :group_name "org.clojars.huahaiy", :jar_name "datalevin-federation-csv", :version "1.2.13"}
-{:created 1797472142367, :description "Verified JSON Lines snapshots for Datalevin federation", :group_name "org.clojars.huahaiy", :jar_name "datalevin-federation-jsonl", :version "1.2.13"}
-{:created 1797472152664, :description "Read-only DuckDB table access for Datalevin federation", :group_name "org.clojars.huahaiy", :jar_name "datalevin-federation-duckdb", :version "1.2.13"}
-{:created 1797472163784, :description "Read-only SQLite table access for Datalevin federation", :group_name "org.clojars.huahaiy", :jar_name "datalevin-federation-sqlite", :version "1.2.13"}
-{:created 1797472178188, :description "Columnar tech.ml.dataset snapshots for Datalevin federation", :group_name "org.clojars.huahaiy", :jar_name "datalevin-federation-tmd", :version "1.2.13"}
-{:created 1797473117887, :description nil, :group_name "io.github.hive-agi", :jar_name "propolis", :version "0.1.5"}
-{:created 1797473866740, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2038"}
-{:created 1797473920900, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2038"}
 {:created 1797475456046, :description "A library for simple wire-like connectivity semantics.", :group_name "org.replikativ", :jar_name "kabel", :version "0.3.149"}
 {:created 1797476016895, :description "A synchronization layer for konserve key-value stores", :group_name "org.replikativ", :jar_name "konserve-sync", :version "0.1.44"}
 {:created 1797476515760, :description "Durable cross-platform key-value store protocol with core.async.", :group_name "org.replikativ", :jar_name "konserve", :version "0.9.425"}
@@ -254,3 +240,17 @@
 {:created 1797836152408, :description "Utility functions that are used in multiple Toyokumo products", :group_name "toyokumo", :jar_name "toyokumo-commons", :version "0.5.300"}
 {:created 1797838415193, :description "Utility functions that are used in multiple Toyokumo products", :group_name "toyokumo", :jar_name "toyokumo-commons", :version "0.5.305"}
 {:created 1797839302665, :description nil, :group_name "toyokumo", :jar_name "gluttony", :version "0.7.177"}
+{:created 1797841302702, :description "im.ttalk clj-http - general-purpose zero-dependency HTTP client on java.net.http (request / async / line streaming / SSE / proxy)", :group_name "im.ttalk", :jar_name "clj-http", :version "1.3.1"}
+{:created 1797841313291, :description "im.ttalk clj-http-apache - optional Apache HttpClient 5 async transport", :group_name "im.ttalk", :jar_name "clj-http-apache", :version "1.3.1"}
+{:created 1797841323833, :description "im.ttalk clj-http-netty - optional Netty HTTP/1.1 transport", :group_name "im.ttalk", :jar_name "clj-http-netty", :version "1.3.1"}
+{:created 1797841334970, :description "clj-agent Core - ChatClient / ChatModel 原语与协议（对齐 Spring AI 命名）", :group_name "im.ttalk", :jar_name "clj-agent-core", :version "1.3.1"}
+{:created 1797841345572, :description "clj-agent Client - Agent runtime (client / ReAct loop / memory / subagent)", :group_name "im.ttalk", :jar_name "clj-agent-client", :version "1.3.1"}
+{:created 1797841356318, :description "clj-agent LLM - LLM Provider Abstraction Module", :group_name "im.ttalk", :jar_name "clj-agent-provider", :version "1.3.1"}
+{:created 1797841366564, :description "clj-agent MCP - Model Context Protocol client + server (Streamable HTTP / stdio)", :group_name "im.ttalk", :jar_name "clj-agent-mcp", :version "1.3.1"}
+{:created 1797841377043, :description "clj-agent AGUI - Agent runtime backend (run registry / event stream / AG-UI codec)", :group_name "im.ttalk", :jar_name "clj-agent-agui", :version "1.3.1"}
+{:created 1797841387451, :description "clj-agent A2A - Agent2Agent protocol 1.0 (tasks / store & executor adapters / framework-neutral endpoint / client)", :group_name "im.ttalk", :jar_name "clj-agent-a2a", :version "1.3.1"}
+{:created 1797841398203, :description "clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)", :group_name "im.ttalk", :jar_name "clj-agent-tools", :version "1.3.1"}
+{:created 1797841408951, :description "clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push", :group_name "im.ttalk", :jar_name "clj-agent-server-core", :version "1.3.1"}
+{:created 1797841419815, :description "clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)", :group_name "im.ttalk", :jar_name "clj-agent-server", :version "1.3.1"}
+{:created 1797841430010, :description "clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server", :group_name "im.ttalk", :jar_name "clj-agent-server-jetty", :version "1.3.1"}
+{:created 1797843143142, :description "Utilities and macros for building Clojure AWS Lambda handlers.", :group_name "org.clojars.lowecg", :jar_name "clj-aws-lambda", :version "1.3.8"}
