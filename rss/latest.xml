@@ -4,7 +4,133 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Tue, 22 Dec 2026 07:02:09 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 08:02:06 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/org.replikativ/dvergr-benchmarks/versions/0.2.425</guid>
+    <title>[org.replikativ/dvergr-benchmarks &quot;0.2.425&quot;]</title>
+    <link>https://clojars.org/org.replikativ/dvergr-benchmarks/versions/0.2.425</link>
+    <description>Benchmark providers for dvergr&#39;s evaluation path: tau2 and BFCL, transcribed and checked against upstream.</description>
+    <pubDate>Tue, 22 Dec 2026 07:50:20 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/dvergr/versions/0.2.425</guid>
+    <title>[org.replikativ/dvergr &quot;0.2.425&quot;]</title>
+    <link>https://clojars.org/org.replikativ/dvergr/versions/0.2.425</link>
+    <description>A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.</description>
+    <pubDate>Tue, 22 Dec 2026 07:50:04 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.dcj/us-census/versions/0.2.0</guid>
+    <title>[com.dcj/us-census &quot;0.2.0&quot;]</title>
+    <link>https://clojars.org/com.dcj/us-census/versions/0.2.0</link>
+    <description>Obtain US Census Bureau data from Clojure: the Data API, its geography model, and the identifiers that join a row to a polygon</description>
+    <pubDate>Tue, 22 Dec 2026 07:40:03 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2042</guid>
+    <title>[org.replikativ/datahike-http-server &quot;0.8.2042&quot;]</title>
+    <link>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2042</link>
+    <description>A durable datalog implementation adaptable for distribution.</description>
+    <pubDate>Tue, 22 Dec 2026 07:38:32 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/datahike/versions/0.8.2042</guid>
+    <title>[org.replikativ/datahike &quot;0.8.2042&quot;]</title>
+    <link>https://clojars.org/org.replikativ/datahike/versions/0.8.2042</link>
+    <description>A durable datalog implementation adaptable for distribution.</description>
+    <pubDate>Tue, 22 Dec 2026 07:37:35 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-server-jetty/versions/1.4.0</guid>
+    <title>[im.ttalk/clj-agent-server-jetty &quot;1.4.0&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-server-jetty/versions/1.4.0</link>
+    <description>clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server</description>
+    <pubDate>Tue, 22 Dec 2026 07:17:30 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-server/versions/1.4.0</guid>
+    <title>[im.ttalk/clj-agent-server &quot;1.4.0&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-server/versions/1.4.0</link>
+    <description>clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)</description>
+    <pubDate>Tue, 22 Dec 2026 07:17:19 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-server-core/versions/1.4.0</guid>
+    <title>[im.ttalk/clj-agent-server-core &quot;1.4.0&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-server-core/versions/1.4.0</link>
+    <description>clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push</description>
+    <pubDate>Tue, 22 Dec 2026 07:17:08 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-tools/versions/1.4.0</guid>
+    <title>[im.ttalk/clj-agent-tools &quot;1.4.0&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-tools/versions/1.4.0</link>
+    <description>clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)</description>
+    <pubDate>Tue, 22 Dec 2026 07:16:58 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-a2a/versions/1.4.0</guid>
+    <title>[im.ttalk/clj-agent-a2a &quot;1.4.0&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-a2a/versions/1.4.0</link>
+    <description>clj-agent A2A - Agent2Agent protocol 1.0 (tasks / store &amp; executor adapters / framework-neutral endpoint / client)</description>
+    <pubDate>Tue, 22 Dec 2026 07:16:47 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-agui/versions/1.4.0</guid>
+    <title>[im.ttalk/clj-agent-agui &quot;1.4.0&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-agui/versions/1.4.0</link>
+    <description>clj-agent AGUI - Agent runtime backend (run registry / event stream / AG-UI codec)</description>
+    <pubDate>Tue, 22 Dec 2026 07:16:37 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-mcp/versions/1.4.0</guid>
+    <title>[im.ttalk/clj-agent-mcp &quot;1.4.0&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-mcp/versions/1.4.0</link>
+    <description>clj-agent MCP - Model Context Protocol client + server (Streamable HTTP / stdio)</description>
+    <pubDate>Tue, 22 Dec 2026 07:16:26 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-provider/versions/1.4.0</guid>
+    <title>[im.ttalk/clj-agent-provider &quot;1.4.0&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-provider/versions/1.4.0</link>
+    <description>clj-agent LLM - LLM Provider Abstraction Module</description>
+    <pubDate>Tue, 22 Dec 2026 07:16:16 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-client/versions/1.4.0</guid>
+    <title>[im.ttalk/clj-agent-client &quot;1.4.0&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-client/versions/1.4.0</link>
+    <description>clj-agent Client - Agent runtime (client / ReAct loop / memory / subagent)</description>
+    <pubDate>Tue, 22 Dec 2026 07:16:05 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-agent-core/versions/1.4.0</guid>
+    <title>[im.ttalk/clj-agent-core &quot;1.4.0&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-agent-core/versions/1.4.0</link>
+    <description>clj-agent Core - ChatClient / ChatModel 原语与协议（对齐 Spring AI 命名）</description>
+    <pubDate>Tue, 22 Dec 2026 07:15:54 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-http-netty/versions/1.4.0</guid>
+    <title>[im.ttalk/clj-http-netty &quot;1.4.0&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-http-netty/versions/1.4.0</link>
+    <description>im.ttalk clj-http-netty - optional Netty HTTP/1.1 transport</description>
+    <pubDate>Tue, 22 Dec 2026 07:15:44 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-http-apache/versions/1.4.0</guid>
+    <title>[im.ttalk/clj-http-apache &quot;1.4.0&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-http-apache/versions/1.4.0</link>
+    <description>im.ttalk clj-http-apache - optional Apache HttpClient 5 async transport</description>
+    <pubDate>Tue, 22 Dec 2026 07:15:33 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/im.ttalk/clj-http/versions/1.4.0</guid>
+    <title>[im.ttalk/clj-http &quot;1.4.0&quot;]</title>
+    <link>https://clojars.org/im.ttalk/clj-http/versions/1.4.0</link>
+    <description>im.ttalk clj-http - general-purpose zero-dependency HTTP client on java.net.http (request / async / line streaming / SSE / proxy)</description>
+    <pubDate>Tue, 22 Dec 2026 07:15:22 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2041</guid>
     <title>[org.replikativ/datahike-http-server &quot;0.8.2041&quot;]</title>
@@ -1673,132 +1799,6 @@
     <link>https://clojars.org/org.replikativ/spindel/versions/0.2.232</link>
     <description>Reactive computation you can fork. Incremental reactive computation for Clojure/ClojureScript with cached spins, mutable signals, copy-on-write forking, and a typed delta algebra.</description>
     <pubDate>Fri, 18 Dec 2026 18:49:00 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.github.crinklywrappr/syncopate/versions/1.0.14</guid>
-    <title>[com.github.crinklywrappr/syncopate &quot;1.0.14&quot;]</title>
-    <link>https://clojars.org/com.github.crinklywrappr/syncopate/versions/1.0.14</link>
-    <description>ragtime adaptor for datalevin</description>
-    <pubDate>Fri, 18 Dec 2026 18:09:48 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.scicloj/plotje/versions/0.20.0</guid>
-    <title>[org.scicloj/plotje &quot;0.20.0&quot;]</title>
-    <link>https://clojars.org/org.scicloj/plotje/versions/0.20.0</link>
-    <description>composable plotting in Clojure</description>
-    <pubDate>Fri, 18 Dec 2026 17:55:46 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/co.multiply/rattrapante/versions/0.3.0</guid>
-    <title>[co.multiply/rattrapante &quot;0.3.0&quot;]</title>
-    <link>https://clojars.org/co.multiply/rattrapante/versions/0.3.0</link>
-    <description></description>
-    <pubDate>Fri, 18 Dec 2026 17:49:22 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.dgknght/cards/versions/0.1.0</guid>
-    <title>[com.dgknght/cards &quot;0.1.0&quot;]</title>
-    <link>https://clojars.org/com.dgknght/cards/versions/0.1.0</link>
-    <description>Playing cards, poker hand ranking and blackjack hand evaluation for Clojure and ClojureScript</description>
-    <pubDate>Fri, 18 Dec 2026 17:25:45 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/markdown-clj/versions/1.12.17</guid>
-    <title>[markdown-clj &quot;1.12.17&quot;]</title>
-    <link>https://clojars.org/markdown-clj/versions/1.12.17</link>
-    <description>Markdown parser</description>
-    <pubDate>Fri, 18 Dec 2026 16:07:08 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.github.avanelsas/bareedit/versions/0.14.0</guid>
-    <title>[com.github.avanelsas/bareedit &quot;0.14.0&quot;]</title>
-    <link>https://clojars.org/com.github.avanelsas/bareedit/versions/0.14.0</link>
-    <description>A small, local, browser-based editor for Clojure.</description>
-    <pubDate>Fri, 18 Dec 2026 14:11:15 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.babashka/sqlite/versions/0.1.0</guid>
-    <title>[org.babashka/sqlite &quot;0.1.0&quot;]</title>
-    <link>https://clojars.org/org.babashka/sqlite/versions/0.1.0</link>
-    <description>Use SQLite from babashka and JVM Clojure through babashka.ffi</description>
-    <pubDate>Fri, 18 Dec 2026 13:06:14 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/nz.niwi/datoteka/versions/4.2.0-97</guid>
-    <title>[nz.niwi/datoteka &quot;4.2.0-97&quot;]</title>
-    <link>https://clojars.org/nz.niwi/datoteka/versions/4.2.0-97</link>
-    <description></description>
-    <pubDate>Fri, 18 Dec 2026 12:36:10 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.shipclojure/dbos-clj/versions/0.8.0</guid>
-    <title>[com.shipclojure/dbos-clj &quot;0.8.0&quot;]</title>
-    <link>https://clojars.org/com.shipclojure/dbos-clj/versions/0.8.0</link>
-    <description>A Clojure wrapper for DBOS Transact durable execution.</description>
-    <pubDate>Fri, 18 Dec 2026 12:14:30 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/dvergr-benchmarks/versions/0.2.415</guid>
-    <title>[org.replikativ/dvergr-benchmarks &quot;0.2.415&quot;]</title>
-    <link>https://clojars.org/org.replikativ/dvergr-benchmarks/versions/0.2.415</link>
-    <description>Benchmark providers for dvergr&#39;s evaluation path: tau2 and BFCL, transcribed and checked against upstream.</description>
-    <pubDate>Fri, 18 Dec 2026 11:39:57 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/dvergr/versions/0.2.415</guid>
-    <title>[org.replikativ/dvergr &quot;0.2.415&quot;]</title>
-    <link>https://clojars.org/org.replikativ/dvergr/versions/0.2.415</link>
-    <description>A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.</description>
-    <pubDate>Fri, 18 Dec 2026 11:39:40 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/cljfx/versions/2.0.372</guid>
-    <title>[cljfx &quot;2.0.372&quot;]</title>
-    <link>https://clojars.org/cljfx/versions/2.0.372</link>
-    <description></description>
-    <pubDate>Fri, 18 Dec 2026 10:50:25 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/yggdrasil/versions/0.4.65</guid>
-    <title>[org.replikativ/yggdrasil &quot;0.4.65&quot;]</title>
-    <link>https://clojars.org/org.replikativ/yggdrasil/versions/0.4.65</link>
-    <description>Unified copy-on-write memory model protocols for heterogeneous storage systems</description>
-    <pubDate>Fri, 18 Dec 2026 10:32:23 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/no.anteo/broch/versions/2026.12.18</guid>
-    <title>[no.anteo/broch &quot;2026.12.18&quot;]</title>
-    <link>https://clojars.org/no.anteo/broch/versions/2026.12.18</link>
-    <description></description>
-    <pubDate>Fri, 18 Dec 2026 10:30:06 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/dvergr-benchmarks/versions/0.2.412</guid>
-    <title>[org.replikativ/dvergr-benchmarks &quot;0.2.412&quot;]</title>
-    <link>https://clojars.org/org.replikativ/dvergr-benchmarks/versions/0.2.412</link>
-    <description>Benchmark providers for dvergr&#39;s evaluation path: tau2 and BFCL, transcribed and checked against upstream.</description>
-    <pubDate>Fri, 18 Dec 2026 10:07:38 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/dvergr/versions/0.2.412</guid>
-    <title>[org.replikativ/dvergr &quot;0.2.412&quot;]</title>
-    <link>https://clojars.org/org.replikativ/dvergr/versions/0.2.412</link>
-    <description>A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.</description>
-    <pubDate>Fri, 18 Dec 2026 10:07:22 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/dvergr-benchmarks/versions/0.2.411</guid>
-    <title>[org.replikativ/dvergr-benchmarks &quot;0.2.411&quot;]</title>
-    <link>https://clojars.org/org.replikativ/dvergr-benchmarks/versions/0.2.411</link>
-    <description>Benchmark providers for dvergr&#39;s evaluation path: tau2 and BFCL, transcribed and checked against upstream.</description>
-    <pubDate>Fri, 18 Dec 2026 10:01:01 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/dvergr/versions/0.2.411</guid>
-    <title>[org.replikativ/dvergr &quot;0.2.411&quot;]</title>
-    <link>https://clojars.org/org.replikativ/dvergr/versions/0.2.411</link>
-    <description>A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.</description>
-    <pubDate>Fri, 18 Dec 2026 10:00:45 +0000</pubDate>
   </item>
   </channel>
 </rss>
