@@ -4,7 +4,56 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Tue, 22 Dec 2026 03:02:03 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 04:02:04 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/io.github.conao3/leanfran/versions/0.25.0</guid>
+    <title>[io.github.conao3/leanfran &quot;0.25.0&quot;]</title>
+    <link>https://clojars.org/io.github.conao3/leanfran/versions/0.25.0</link>
+    <description>Write and prove functions in Lean 4, run them on the JVM from Clojure.</description>
+    <pubDate>Tue, 22 Dec 2026 03:22:55 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/geschichte/versions/0.1.59</guid>
+    <title>[org.replikativ/geschichte &quot;0.1.59&quot;]</title>
+    <link>https://clojars.org/org.replikativ/geschichte/versions/0.1.59</link>
+    <description>Queryable, Datahike-backed version control with Git compatibility.</description>
+    <pubDate>Tue, 22 Dec 2026 03:08:30 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.typedclojure/typed.malli/versions/1.4.2</guid>
+    <title>[org.typedclojure/typed.malli &quot;1.4.2&quot;]</title>
+    <link>https://clojars.org/org.typedclojure/typed.malli/versions/1.4.2</link>
+    <description></description>
+    <pubDate>Tue, 22 Dec 2026 03:02:38 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.typedclojure/typed.lib.core.async/versions/1.4.2</guid>
+    <title>[org.typedclojure/typed.lib.core.async &quot;1.4.2&quot;]</title>
+    <link>https://clojars.org/org.typedclojure/typed.lib.core.async/versions/1.4.2</link>
+    <description></description>
+    <pubDate>Tue, 22 Dec 2026 03:02:30 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.typedclojure/typed.clj.checker/versions/1.4.2</guid>
+    <title>[org.typedclojure/typed.clj.checker &quot;1.4.2&quot;]</title>
+    <link>https://clojars.org/org.typedclojure/typed.clj.checker/versions/1.4.2</link>
+    <description></description>
+    <pubDate>Tue, 22 Dec 2026 03:02:23 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.typedclojure/typed.clj.runtime/versions/1.4.2</guid>
+    <title>[org.typedclojure/typed.clj.runtime &quot;1.4.2&quot;]</title>
+    <link>https://clojars.org/org.typedclojure/typed.clj.runtime/versions/1.4.2</link>
+    <description></description>
+    <pubDate>Tue, 22 Dec 2026 03:02:15 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.typedclojure/typed.lib.clojure/versions/1.4.2</guid>
+    <title>[org.typedclojure/typed.lib.clojure &quot;1.4.2&quot;]</title>
+    <link>https://clojars.org/org.typedclojure/typed.lib.clojure/versions/1.4.2</link>
+    <description></description>
+    <pubDate>Tue, 22 Dec 2026 03:02:07 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/org.typedclojure/typed.lib.spec.alpha/versions/1.4.2</guid>
     <title>[org.typedclojure/typed.lib.spec.alpha &quot;1.4.2&quot;]</title>
@@ -1750,58 +1799,6 @@
     <link>https://clojars.org/com.exidia/bushka/versions/2026.12.17</link>
     <description></description>
     <pubDate>Thu, 17 Dec 2026 21:24:32 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.github.pmonks/clj-spdx/versions/1.0.364</guid>
-    <title>[com.github.pmonks/clj-spdx &quot;1.0.364&quot;]</title>
-    <link>https://clojars.org/com.github.pmonks/clj-spdx/versions/1.0.364</link>
-    <description>Clojure wrapper around spdx/Spdx-Java-Library.</description>
-    <pubDate>Thu, 17 Dec 2026 21:15:35 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.manetu/mpe-knowledge/versions/1.5.1</guid>
-    <title>[io.github.manetu/mpe-knowledge &quot;1.5.1&quot;]</title>
-    <link>https://clojars.org/io.github.manetu/mpe-knowledge/versions/1.5.1</link>
-    <description>Pre-built knowledge artifact (embeddings index + curated baseline) for
-    Manetu PolicyEngine LLM tooling.  The JAR bundles the static files under
-    knowledge/ so they can be fetched as a Maven dependency and embedded in
-    agent deployments without requiring a Python runtime at runtime.</description>
-    <pubDate>Thu, 17 Dec 2026 21:11:40 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.hiram-madelaine/clornichon/versions/0.2.2</guid>
-    <title>[io.github.hiram-madelaine/clornichon &quot;0.2.2&quot;]</title>
-    <link>https://clojars.org/io.github.hiram-madelaine/clornichon/versions/0.2.2</link>
-    <description>BDD for Clojure: Gherkin specifications executed by Clojure, with Cucumber&#39;s parser and expressions, clojure.test and Kaocha.</description>
-    <pubDate>Thu, 17 Dec 2026 21:00:47 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.joshrotenberg/clj-tmux/versions/0.1.0</guid>
-    <title>[io.github.joshrotenberg/clj-tmux &quot;0.1.0&quot;]</title>
-    <link>https://clojars.org/io.github.joshrotenberg/clj-tmux/versions/0.1.0</link>
-    <description>Drive tmux from Babashka and JVM Clojure</description>
-    <pubDate>Thu, 17 Dec 2026 18:40:37 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.clojars.simplyboost/simplyboost/versions/0.1.0</guid>
-    <title>[org.clojars.simplyboost/simplyboost &quot;0.1.0&quot;]</title>
-    <link>https://clojars.org/org.clojars.simplyboost/simplyboost/versions/0.1.0</link>
-    <description>Clojure HTTP client for the SimplyBoost API and webhook signature verification. SimplyBoost is an enterprise AI customer service and lead generation agent with 0-100 lead scoring, in-chat Google Calendar booking, and technical Q&amp;A from manuals, parts, prices, stock, error codes and warranty bulletins. Made in Europe &amp; Hosted in Europe by Crux Digits B.V. (Netherlands). Meta Verified Tech Provider, rated 4.8/5 on G2. Channels: Website AI chat agents, WhatsApp, Instagram DMs, Shopify, Email and Phone/Voice (pilot). Built for dealer networks, tyre &amp; parts distributors, technical wholesalers, machine builders, heat pump/HVAC brands and e-commerce webshops.</description>
-    <pubDate>Thu, 17 Dec 2026 17:50:04 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.jeremymeng/cloazure-test/versions/0.1.0-alpha.1</guid>
-    <title>[io.github.jeremymeng/cloazure-test &quot;0.1.0-alpha.1&quot;]</title>
-    <link>https://clojars.org/io.github.jeremymeng/cloazure-test/versions/0.1.0-alpha.1</link>
-    <description>Azure SDK for Clojure: test-proxy fixtures and recorded-test helpers.</description>
-    <pubDate>Thu, 17 Dec 2026 17:45:47 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.jeremymeng/cloazure-client/versions/0.1.0-alpha.1</guid>
-    <title>[io.github.jeremymeng/cloazure-client &quot;0.1.0-alpha.1&quot;]</title>
-    <link>https://clojars.org/io.github.jeremymeng/cloazure-client/versions/0.1.0-alpha.1</link>
-    <description>Azure SDK for Clojure: generic data-driven ServiceClient.</description>
-    <pubDate>Thu, 17 Dec 2026 17:45:42 +0000</pubDate>
   </item>
   </channel>
 </rss>
