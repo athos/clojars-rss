@@ -1,27 +1,3 @@
-{:created 1797588458504, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.2.412"}
-{:created 1797589806375, :description nil, :group_name "no.anteo", :jar_name "broch", :version "2026.12.18"}
-{:created 1797589943092, :description "Unified copy-on-write memory model protocols for heterogeneous storage systems", :group_name "org.replikativ", :jar_name "yggdrasil", :version "0.4.65"}
-{:created 1797591025911, :description nil, :group_name "cljfx", :jar_name "cljfx", :version "2.0.372"}
-{:created 1797593980724, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.2.415"}
-{:created 1797593997211, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.2.415"}
-{:created 1797596070899, :description "A Clojure wrapper for DBOS Transact durable execution.", :group_name "com.shipclojure", :jar_name "dbos-clj", :version "0.8.0"}
-{:created 1797597370741, :description nil, :group_name "nz.niwi", :jar_name "datoteka", :version "4.2.0-97"}
-{:created 1797599174029, :description "Use SQLite from babashka and JVM Clojure through babashka.ffi", :group_name "org.babashka", :jar_name "sqlite", :version "0.1.0"}
-{:created 1797603075014, :description "A small, local, browser-based editor for Clojure.", :group_name "com.github.avanelsas", :jar_name "bareedit", :version "0.14.0"}
-{:created 1797610028877, :description "Markdown parser", :group_name "markdown-clj", :jar_name "markdown-clj", :version "1.12.17"}
-{:created 1797614745890, :description "Playing cards, poker hand ranking and blackjack hand evaluation for Clojure and ClojureScript", :group_name "com.dgknght", :jar_name "cards", :version "0.1.0"}
-{:created 1797616162995, :description nil, :group_name "co.multiply", :jar_name "rattrapante", :version "0.3.0"}
-{:created 1797616546717, :description "composable plotting in Clojure", :group_name "org.scicloj", :jar_name "plotje", :version "0.20.0"}
-{:created 1797617388857, :description "ragtime adaptor for datalevin", :group_name "com.github.crinklywrappr", :jar_name "syncopate", :version "1.0.14"}
-{:created 1797619740932, :description "Reactive computation you can fork. Incremental reactive computation for Clojure/ClojureScript with cached spins, mutable signals, copy-on-write forking, and a typed delta algebra.", :group_name "org.replikativ", :jar_name "spindel", :version "0.2.232"}
-{:created 1797621985056, :description "Watch files and directories from babashka and JVM Clojure through babashka.ffi", :group_name "org.babashka", :jar_name "filewatcher", :version "0.1.0"}
-{:created 1797623415655, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.2.417"}
-{:created 1797623430873, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.2.417"}
-{:created 1797625733813, :description "Write and prove functions in Lean 4, run them on the JVM from Clojure.", :group_name "io.github.conao3", :jar_name "leanfran", :version "0.21.0"}
-{:created 1797625762559, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.2.419"}
-{:created 1797625777776, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.2.419"}
-{:created 1797630714633, :description "Clojure tools for Vis: format, lint, tests, managed nREPL and reader validation.", :group_name "com.blockether", :jar_name "vis-lang-clojure", :version "5.0.1"}
-{:created 1797631903939, :description "Write and prove functions in Lean 4, run them on the JVM from Clojure.", :group_name "io.github.conao3", :jar_name "leanfran", :version "0.22.0"}
 {:created 1797632052336, :description "Clojure tools for Vis: format, lint, tests, managed nREPL and reader validation.", :group_name "com.blockether", :jar_name "vis-lang-clojure", :version "5.0.2"}
 {:created 1797633281977, :description "Watch files and directories from babashka and JVM Clojure through babashka.ffi", :group_name "org.babashka", :jar_name "filewatcher", :version "0.1.1"}
 {:created 1797634531483, :description "Probabilistic inference in forkable worlds: SMC, particle MCMC, MCMC over traces, HMC blocks, variational inference and counterfactuals on spindel savepoints.", :group_name "org.replikativ", :jar_name "foerster", :version "0.2.163"}
@@ -254,3 +230,27 @@
 {:created 1797928749090, :description "Queryable, Datahike-backed version control with Git compatibility.", :group_name "org.replikativ", :jar_name "geschichte", :version "0.1.62"}
 {:created 1797931364390, :description "Expose local services to the internet in one line of code: instant public HTTPS URLs with automatic TLS, through NAT and firewalls, no signup. Webhook-friendly ngrok-style reverse tunnel, with SDKs in 20 languages and a single-binary Go server.", :group_name "dev.ggcode", :jar_name "etunnel-clj", :version "1.7.58"}
 {:created 1797932994849, :description "Obtain US Census Bureau data from Clojure: the Data API, its geography model, and the identifiers that join a row to a polygon", :group_name "com.dcj", :jar_name "us-census", :version "0.5.0"}
+{:created 1797934064748, :description "Configuration loading and typed accessors for the Wagoe framework: Aero-based profile resolution and the accessors libraries read settings through", :group_name "com.wagoe", :jar_name "wagoe-config", :version "1.4.0"}
+{:created 1797934083825, :description "Foundation library for Wagoe framework: validation, utilities, interceptors", :group_name "com.wagoe", :jar_name "wagoe-core", :version "1.4.0"}
+{:created 1797934103300, :description "Observability library for Wagoe framework: logging, metrics, error reporting", :group_name "com.wagoe", :jar_name "wagoe-observability", :version "1.4.0"}
+{:created 1797934161176, :description "Internationalisation (i18n) for Wagoe framework: marker-based translation, locale selection, Hiccup postwalk rendering, and catalogue management", :group_name "com.wagoe", :jar_name "wagoe-i18n", :version "1.4.0"}
+{:created 1797934182189, :description "Storage library for Wagoe framework: local filesystem and S3 adapters", :group_name "com.wagoe", :jar_name "wagoe-storage", :version "1.4.0"}
+{:created 1797934201595, :description "Code generation library for Wagoe framework: module scaffolding", :group_name "com.wagoe", :jar_name "wagoe-scaffolder", :version "1.4.0"}
+{:created 1797934220635, :description "Cache library for Wagoe framework: in-memory and Redis cache adapters", :group_name "com.wagoe", :jar_name "wagoe-cache", :version "1.4.0"}
+{:created 1797934241767, :description "Platform library for Wagoe framework: database, HTTP, configuration, modules", :group_name "com.wagoe", :jar_name "wagoe-platform", :version "1.4.0"}
+{:created 1797934281017, :description "Jobs library for Wagoe framework: background job queuing with in-memory and Redis adapters", :group_name "com.wagoe", :jar_name "wagoe-jobs", :version "1.4.0"}
+{:created 1797934339398, :description "Realtime library for Wagoe framework: WebSocket-based real-time communication with JWT authentication", :group_name "com.wagoe", :jar_name "wagoe-realtime", :version "1.4.0"}
+{:created 1797934360445, :description "Multi-tenancy library for Wagoe framework: schema isolation, tenant resolution, provisioning", :group_name "com.wagoe", :jar_name "wagoe-tenant", :version "1.4.0"}
+{:created 1797934379294, :description "Full-text search library for Wagoe framework", :group_name "com.wagoe", :jar_name "wagoe-search", :version "1.4.0"}
+{:created 1797934400013, :description "External service adapters library for Wagoe framework", :group_name "com.wagoe", :jar_name "wagoe-external", :version "1.4.0"}
+{:created 1797934420654, :description "Email sending library for Wagoe framework: SMTP support, composition, validation", :group_name "com.wagoe", :jar_name "wagoe-email", :version "1.4.0"}
+{:created 1797934440124, :description "PSP abstraction for Wagoe framework: multi-provider payment processing (Mollie, Stripe, Mock), checkout flow, webhook verification", :group_name "com.wagoe", :jar_name "wagoe-payments", :version "1.4.0"}
+{:created 1797934479949, :description "PDF and Excel report generation for Wagoe framework: Hiccup templates, declarative sections, async via jobs module", :group_name "com.wagoe", :jar_name "wagoe-reports", :version "1.4.0"}
+{:created 1797934519044, :description "Shared UI style library for Wagoe framework: CSS/JS bundles and assets", :group_name "com.wagoe", :jar_name "wagoe-ui-style", :version "1.4.0"}
+{:created 1797934538805, :description "Shared UI library for Wagoe framework: layout, components, Hiccup rendering helpers", :group_name "com.wagoe", :jar_name "wagoe-shared-ui", :version "1.4.0"}
+{:created 1797934560654, :description "User management library for Wagoe framework: authentication, sessions, MFA", :group_name "com.wagoe", :jar_name "wagoe-user", :version "1.4.0"}
+{:created 1797934580195, :description "Workflow orchestration library for Wagoe framework", :group_name "com.wagoe", :jar_name "wagoe-workflow", :version "1.4.0"}
+{:created 1797934621691, :description "Admin interface library for Wagoe framework: auto-CRUD, schema introspection", :group_name "com.wagoe", :jar_name "wagoe-admin", :version "1.4.0"}
+{:created 1797934680541, :description "Developer tooling for the Wagoe framework: scaffolding, AI assistance, i18n management, deployment and development utilities", :group_name "com.wagoe", :jar_name "wagoe-tools", :version "1.4.0"}
+{:created 1797935876569, :description "Queryable, Datahike-backed version control with Git compatibility.", :group_name "org.replikativ", :jar_name "geschichte", :version "0.1.63"}
+{:created 1797937151801, :description "Data analysis and manipulation library with parallel computing for larger-than-memory datasets", :group_name "com.github.clojure-finance", :jar_name "clojask", :version "2.1.4"}
