@@ -4,7 +4,77 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Tue, 22 Dec 2026 14:02:03 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 15:02:02 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/org.babashka/artifact/versions/0.1.1</guid>
+    <title>[org.babashka/artifact &quot;0.1.1&quot;]</title>
+    <link>https://clojars.org/org.babashka/artifact/versions/0.1.1</link>
+    <description>Download platform-specific binaries from Clojure libraries</description>
+    <pubDate>Tue, 22 Dec 2026 14:52:22 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.dgknght/cards/versions/0.1.1</guid>
+    <title>[com.dgknght/cards &quot;0.1.1&quot;]</title>
+    <link>https://clojars.org/com.dgknght/cards/versions/0.1.1</link>
+    <description>Playing cards, poker hand ranking and blackjack hand evaluation for Clojure and ClojureScript</description>
+    <pubDate>Tue, 22 Dec 2026 14:40:35 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.github.clojure-finance/edgarjure/versions/0.5.6</guid>
+    <title>[com.github.clojure-finance/edgarjure &quot;0.5.6&quot;]</title>
+    <link>https://clojars.org/com.github.clojure-finance/edgarjure/versions/0.5.6</link>
+    <description>A Clojure library for SEC EDGAR — filings, financials, and XBRL data, ready for research.</description>
+    <pubDate>Tue, 22 Dec 2026 14:34:22 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.github.clojure-finance/clojask/versions/2.1.7</guid>
+    <title>[com.github.clojure-finance/clojask &quot;2.1.7&quot;]</title>
+    <link>https://clojars.org/com.github.clojure-finance/clojask/versions/2.1.7</link>
+    <description>Data analysis and manipulation library with parallel computing for larger-than-memory datasets</description>
+    <pubDate>Tue, 22 Dec 2026 14:13:28 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.github.clojure-finance/clojask-io/versions/1.0.10</guid>
+    <title>[com.github.clojure-finance/clojask-io &quot;1.0.10&quot;]</title>
+    <link>https://clojars.org/com.github.clojure-finance/clojask-io/versions/1.0.10</link>
+    <description>A Clojure library designed to extend the file support for Clojask. This library can also be used alone to read in and output dataset files.</description>
+    <pubDate>Tue, 22 Dec 2026 14:11:26 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.wagoe/wagoe-mcp/versions/1.4.1</guid>
+    <title>[com.wagoe/wagoe-mcp &quot;1.4.1&quot;]</title>
+    <link>https://clojars.org/com.wagoe/wagoe-mcp/versions/1.4.1</link>
+    <description>Model Context Protocol server for the Wagoe framework (stdio transport)</description>
+    <pubDate>Tue, 22 Dec 2026 13:51:19 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.wagoe/wagoe-devtools/versions/1.4.1</guid>
+    <title>[com.wagoe/wagoe-devtools &quot;1.4.1&quot;]</title>
+    <link>https://clojars.org/com.wagoe/wagoe-devtools/versions/1.4.1</link>
+    <description>Development tools and dashboard for the Wagoe framework: dev dashboard, REPL utilities, system inspection</description>
+    <pubDate>Tue, 22 Dec 2026 13:50:58 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.wagoe/wagoe-tools/versions/1.4.1</guid>
+    <title>[com.wagoe/wagoe-tools &quot;1.4.1&quot;]</title>
+    <link>https://clojars.org/com.wagoe/wagoe-tools/versions/1.4.1</link>
+    <description>Developer tooling for the Wagoe framework: scaffolding, AI assistance, i18n management, deployment and development utilities</description>
+    <pubDate>Tue, 22 Dec 2026 13:50:37 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.wagoe/wagoe-cli/versions/1.4.1</guid>
+    <title>[com.wagoe/wagoe-cli &quot;1.4.1&quot;]</title>
+    <link>https://clojars.org/com.wagoe/wagoe-cli/versions/1.4.1</link>
+    <description>wagoe CLI — project generator and module installer</description>
+    <pubDate>Tue, 22 Dec 2026 13:50:17 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.wagoe/wagoe-test/versions/1.4.1</guid>
+    <title>[com.wagoe/wagoe-test &quot;1.4.1&quot;]</title>
+    <link>https://clojars.org/com.wagoe/wagoe-test/versions/1.4.1</link>
+    <description>Test kit for Wagoe applications: boot the app&#39;s system with in-process adapters, a Ring client with session and CSRF, deterministic jobs, events and realtime</description>
+    <pubDate>Tue, 22 Dec 2026 13:49:57 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/com.wagoe/wagoe-admin/versions/1.4.1</guid>
     <title>[com.wagoe/wagoe-admin &quot;1.4.1&quot;]</title>
@@ -1729,76 +1799,6 @@
     <link>https://clojars.org/dev.gersak/tyrell-icons-material/versions/1.0.0-rc.28</link>
     <description>Material icons (filled, outlined, round, sharp, two-tone) as Clojure defs, for Tyrell</description>
     <pubDate>Sat, 19 Dec 2026 20:43:25 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/dev.gersak/tyrell-icons-heroicons/versions/1.0.0-rc.28</guid>
-    <title>[dev.gersak/tyrell-icons-heroicons &quot;1.0.0-rc.28&quot;]</title>
-    <link>https://clojars.org/dev.gersak/tyrell-icons-heroicons/versions/1.0.0-rc.28</link>
-    <description>Heroicons (outline, solid, mini, micro) as Clojure defs, for Tyrell</description>
-    <pubDate>Sat, 19 Dec 2026 20:43:18 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/dev.gersak/tyrell-icons-lucide/versions/1.0.0-rc.28</guid>
-    <title>[dev.gersak/tyrell-icons-lucide &quot;1.0.0-rc.28&quot;]</title>
-    <link>https://clojars.org/dev.gersak/tyrell-icons-lucide/versions/1.0.0-rc.28</link>
-    <description>Lucide icons as Clojure defs, for Tyrell</description>
-    <pubDate>Sat, 19 Dec 2026 20:43:11 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.masesgroup/netclj_net462/versions/0.1.0.0</guid>
-    <title>[com.masesgroup/netclj_net462 &quot;0.1.0.0&quot;]</title>
-    <link>https://clojars.org/com.masesgroup/netclj_net462/versions/0.1.0.0</link>
-    <description>Clojure runtime support and generics bridge for .NET Framework 4.6.2 via JCOReflector</description>
-    <pubDate>Sat, 19 Dec 2026 17:29:29 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.masesgroup/netclj_net10.0/versions/0.1.0.0</guid>
-    <title>[com.masesgroup/netclj_net10.0 &quot;0.1.0.0&quot;]</title>
-    <link>https://clojars.org/com.masesgroup/netclj_net10.0/versions/0.1.0.0</link>
-    <description>Clojure runtime support and generics bridge for .NET 10 via JCOReflector</description>
-    <pubDate>Sat, 19 Dec 2026 17:29:27 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.masesgroup/netclj_net11.0/versions/0.1.0.0</guid>
-    <title>[com.masesgroup/netclj_net11.0 &quot;0.1.0.0&quot;]</title>
-    <link>https://clojars.org/com.masesgroup/netclj_net11.0/versions/0.1.0.0</link>
-    <description>Clojure runtime support and generics bridge for .NET 11 via JCOReflector</description>
-    <pubDate>Sat, 19 Dec 2026 17:29:23 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/dev.gersak/tyrell/versions/1.0.0-rc.27</guid>
-    <title>[dev.gersak/tyrell &quot;1.0.0-rc.27&quot;]</title>
-    <link>https://clojars.org/dev.gersak/tyrell/versions/1.0.0-rc.27</link>
-    <description>Modern web components library built with ClojureScript</description>
-    <pubDate>Sat, 19 Dec 2026 14:50:18 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/dev.gersak/tyrell-icons/versions/1.0.0-rc.27</guid>
-    <title>[dev.gersak/tyrell-icons &quot;1.0.0-rc.27&quot;]</title>
-    <link>https://clojars.org/dev.gersak/tyrell-icons/versions/1.0.0-rc.27</link>
-    <description>Every Tyrell icon set, plus tyrell.icons.build/extract to ship only the icons you use</description>
-    <pubDate>Sat, 19 Dec 2026 14:50:11 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/dev.gersak/tyrell-icons-fontawesome/versions/1.0.0-rc.27</guid>
-    <title>[dev.gersak/tyrell-icons-fontawesome &quot;1.0.0-rc.27&quot;]</title>
-    <link>https://clojars.org/dev.gersak/tyrell-icons-fontawesome/versions/1.0.0-rc.27</link>
-    <description>Font Awesome 6 (solid, regular, brands) as Clojure defs, for Tyrell</description>
-    <pubDate>Sat, 19 Dec 2026 14:50:04 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/dev.gersak/tyrell-icons-material/versions/1.0.0-rc.27</guid>
-    <title>[dev.gersak/tyrell-icons-material &quot;1.0.0-rc.27&quot;]</title>
-    <link>https://clojars.org/dev.gersak/tyrell-icons-material/versions/1.0.0-rc.27</link>
-    <description>Material icons (filled, outlined, round, sharp, two-tone) as Clojure defs, for Tyrell</description>
-    <pubDate>Sat, 19 Dec 2026 14:49:57 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/dev.gersak/tyrell-icons-heroicons/versions/1.0.0-rc.27</guid>
-    <title>[dev.gersak/tyrell-icons-heroicons &quot;1.0.0-rc.27&quot;]</title>
-    <link>https://clojars.org/dev.gersak/tyrell-icons-heroicons/versions/1.0.0-rc.27</link>
-    <description>Heroicons (outline, solid, mini, micro) as Clojure defs, for Tyrell</description>
-    <pubDate>Sat, 19 Dec 2026 14:49:50 +0000</pubDate>
   </item>
   </channel>
 </rss>
