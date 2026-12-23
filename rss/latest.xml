@@ -4,7 +4,49 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Wed, 23 Dec 2026 13:01:59 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 14:02:01 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/org.clojars.jj/pangolin-harness/versions/0.1.0-SNAPSHOT</guid>
+    <title>[org.clojars.jj/pangolin-harness &quot;0.1.0-SNAPSHOT&quot;]</title>
+    <link>https://clojars.org/org.clojars.jj/pangolin-harness/versions/0.1.0-SNAPSHOT</link>
+    <description>Benchmark harness: warms a fn up until the JIT has settled, then reports ns per call, GC time and bytes allocated per call as one EDN line. Portable: runs on Clojure and on project-pangolin.</description>
+    <pubDate>Wed, 23 Dec 2026 13:57:19 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.clojars.jj/project-pangolin-test/versions/0.1.0-SNAPSHOT</guid>
+    <title>[org.clojars.jj/project-pangolin-test &quot;0.1.0-SNAPSHOT&quot;]</title>
+    <link>https://clojars.org/org.clojars.jj/project-pangolin-test/versions/0.1.0-SNAPSHOT</link>
+    <description>Test suite for project-pangolin</description>
+    <pubDate>Wed, 23 Dec 2026 13:57:11 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.clojars.jj/project-pangolin/versions/0.1.0-SNAPSHOT</guid>
+    <title>[org.clojars.jj/project-pangolin &quot;0.1.0-SNAPSHOT&quot;]</title>
+    <link>https://clojars.org/org.clojars.jj/project-pangolin/versions/0.1.0-SNAPSHOT</link>
+    <description>project-pangolin: a from-scratch implementation of Clojure (clojure.lang, clojure.core and the bundled libs)</description>
+    <pubDate>Wed, 23 Dec 2026 13:57:03 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/metabase/saml20-clj/versions/4.3.1</guid>
+    <title>[metabase/saml20-clj &quot;4.3.1&quot;]</title>
+    <link>https://clojars.org/metabase/saml20-clj/versions/4.3.1</link>
+    <description>A library for delightful database interaction.</description>
+    <pubDate>Wed, 23 Dec 2026 13:51:13 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/markdown-clj/versions/1.12.18</guid>
+    <title>[markdown-clj &quot;1.12.18&quot;]</title>
+    <link>https://clojars.org/markdown-clj/versions/1.12.18</link>
+    <description>Markdown parser</description>
+    <pubDate>Wed, 23 Dec 2026 13:50:16 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/dev.arkaitz/uikit-base/versions/0.12.0</guid>
+    <title>[dev.arkaitz/uikit-base &quot;0.12.0&quot;]</title>
+    <link>https://clojars.org/dev.arkaitz/uikit-base/versions/0.12.0</link>
+    <description>A colour engine that derives an accessible palette, light and dark, from one brand colour, a CSS kit whose every rule a host can override, and Hiccup components for web-base hosts.</description>
+    <pubDate>Wed, 23 Dec 2026 13:32:26 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/cider/cider-nrepl/versions/0.66.0-alpha4</guid>
     <title>[cider/cider-nrepl &quot;0.66.0-alpha4&quot;]</title>
@@ -1755,48 +1797,6 @@
     <link>https://clojars.org/net.clojars.frknzd/re-frame.vertica/versions/0.6.1</link>
     <description>An in-app vertical slice through re-frame data flow</description>
     <pubDate>Mon, 21 Dec 2026 05:11:42 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.dcj/util-config/versions/1.1.1</guid>
-    <title>[com.dcj/util-config &quot;1.1.1&quot;]</title>
-    <link>https://clojars.org/com.dcj/util-config/versions/1.1.1</link>
-    <description>Read configuration from the environment and from EDN files</description>
-    <pubDate>Mon, 21 Dec 2026 05:06:50 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.dcj/util-json/versions/1.1.0</guid>
-    <title>[com.dcj/util-json &quot;1.1.0&quot;]</title>
-    <link>https://clojars.org/com.dcj/util-json/versions/1.1.0</link>
-    <description>JSON conversion and I/O utilities, with encoders for java.time and inet.data types</description>
-    <pubDate>Mon, 21 Dec 2026 04:43:06 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.dcj/util-config/versions/1.1.0</guid>
-    <title>[com.dcj/util-config &quot;1.1.0&quot;]</title>
-    <link>https://clojars.org/com.dcj/util-config/versions/1.1.0</link>
-    <description>Read configuration from the environment and from EDN files</description>
-    <pubDate>Mon, 21 Dec 2026 04:42:54 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.dcj/util-http/versions/1.1.0</guid>
-    <title>[com.dcj/util-http &quot;1.1.0&quot;]</title>
-    <link>https://clojars.org/com.dcj/util-http/versions/1.1.0</link>
-    <description>HTTP utilities: URL paths, status codes, downloads and archive extraction</description>
-    <pubDate>Mon, 21 Dec 2026 04:42:31 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.dcj/util-ddl/versions/1.1.0</guid>
-    <title>[com.dcj/util-ddl &quot;1.1.0&quot;]</title>
-    <link>https://clojars.org/com.dcj/util-ddl/versions/1.1.0</link>
-    <description>Generate PostgreSQL CREATE TABLE DDL from Clojure data</description>
-    <pubDate>Mon, 21 Dec 2026 04:42:20 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.dcj/util-yaml/versions/1.1.0</guid>
-    <title>[com.dcj/util-yaml &quot;1.1.0&quot;]</title>
-    <link>https://clojars.org/com.dcj/util-yaml/versions/1.1.0</link>
-    <description>YAML conversion and I/O utilities</description>
-    <pubDate>Mon, 21 Dec 2026 04:42:08 +0000</pubDate>
   </item>
   </channel>
 </rss>

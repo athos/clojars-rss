@@ -1,9 +1,3 @@
-{:created 1797828128365, :description "YAML conversion and I/O utilities", :group_name "com.dcj", :jar_name "util-yaml", :version "1.1.0"}
-{:created 1797828140022, :description "Generate PostgreSQL CREATE TABLE DDL from Clojure data", :group_name "com.dcj", :jar_name "util-ddl", :version "1.1.0"}
-{:created 1797828151369, :description "HTTP utilities: URL paths, status codes, downloads and archive extraction", :group_name "com.dcj", :jar_name "util-http", :version "1.1.0"}
-{:created 1797828174381, :description "Read configuration from the environment and from EDN files", :group_name "com.dcj", :jar_name "util-config", :version "1.1.0"}
-{:created 1797828186641, :description "JSON conversion and I/O utilities, with encoders for java.time and inet.data types", :group_name "com.dcj", :jar_name "util-json", :version "1.1.0"}
-{:created 1797829610312, :description "Read configuration from the environment and from EDN files", :group_name "com.dcj", :jar_name "util-config", :version "1.1.1"}
 {:created 1797829902742, :description "An in-app vertical slice through re-frame data flow", :group_name "net.clojars.frknzd", :jar_name "re-frame.vertica", :version "0.6.1"}
 {:created 1797834965407, :description "Validate shot-log CSV files and estimate Muse Video 2.0 credits for planned takes.", :group_name "net.clojars.musevideoai", :jar_name "muse-video-shot-notes", :version "0.1.0"}
 {:created 1797835941079, :description "Write and prove functions in Lean 4, run them on the JVM from Clojure.", :group_name "io.github.conao3", :jar_name "leanfran", :version "0.23.0"}
@@ -254,3 +248,9 @@
 {:created 1798025285912, :description "NHS ODS weekly prescribing-related data - General Medical Practitioners, General Medical Practices, Branch Surgeries, Pharmacy HQs and Dispensaries.", :group_name "com.eldrix", :jar_name "ods-weekly", :version "1.0.61"}
 {:created 1798025432302, :description "Clojure dev process launcher", :group_name "com.lambdaisland", :jar_name "launchpad", :version "0.57.254"}
 {:created 1798027892286, :description "A collection of nREPL middleware designed to enhance Clojure editors.", :group_name "cider", :jar_name "cider-nrepl", :version "0.66.0-alpha4"}
+{:created 1798032746152, :description "A colour engine that derives an accessible palette, light and dark, from one brand colour, a CSS kit whose every rule a host can override, and Hiccup components for web-base hosts.", :group_name "dev.arkaitz", :jar_name "uikit-base", :version "0.12.0"}
+{:created 1798033816313, :description "Markdown parser", :group_name "markdown-clj", :jar_name "markdown-clj", :version "1.12.18"}
+{:created 1798033873184, :description "A library for delightful database interaction.", :group_name "metabase", :jar_name "saml20-clj", :version "4.3.1"}
+{:created 1798034223241, :description "project-pangolin: a from-scratch implementation of Clojure (clojure.lang, clojure.core and the bundled libs)", :group_name "org.clojars.jj", :jar_name "project-pangolin", :version "0.1.0-SNAPSHOT"}
+{:created 1798034231708, :description "Test suite for project-pangolin", :group_name "org.clojars.jj", :jar_name "project-pangolin-test", :version "0.1.0-SNAPSHOT"}
+{:created 1798034239490, :description "Benchmark harness: warms a fn up until the JIT has settled, then reports ns per call, GC time and bytes allocated per call as one EDN line. Portable: runs on Clojure and on project-pangolin.", :group_name "org.clojars.jj", :jar_name "pangolin-harness", :version "0.1.0-SNAPSHOT"}
