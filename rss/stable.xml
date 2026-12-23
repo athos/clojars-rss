@@ -4,7 +4,59 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Wed, 23 Dec 2026 17:01:29 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 18:02:06 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/io.github.manetu/mpe-knowledge/versions/1.5.3</guid>
+    <title>[io.github.manetu/mpe-knowledge &quot;1.5.3&quot;]</title>
+    <link>https://clojars.org/io.github.manetu/mpe-knowledge/versions/1.5.3</link>
+    <description>Pre-built knowledge artifact (embeddings index + curated baseline) for
+    Manetu PolicyEngine LLM tooling.  The JAR bundles the static files under
+    knowledge/ so they can be fetched as a Maven dependency and embedded in
+    agent deployments without requiring a Python runtime at runtime.</description>
+    <pubDate>Wed, 23 Dec 2026 17:43:49 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/metosin/muuntaja-yaml/versions/0.7.0</guid>
+    <title>[metosin/muuntaja-yaml &quot;0.7.0&quot;]</title>
+    <link>https://clojars.org/metosin/muuntaja-yaml/versions/0.7.0</link>
+    <description>YAML format for Muuntaja</description>
+    <pubDate>Wed, 23 Dec 2026 17:26:32 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/metosin/muuntaja-msgpack/versions/0.7.0</guid>
+    <title>[metosin/muuntaja-msgpack &quot;0.7.0&quot;]</title>
+    <link>https://clojars.org/metosin/muuntaja-msgpack/versions/0.7.0</link>
+    <description>Messagepack format for Muuntaja</description>
+    <pubDate>Wed, 23 Dec 2026 17:26:25 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/fi.metosin/muuntaja-charred/versions/0.7.0</guid>
+    <title>[fi.metosin/muuntaja-charred &quot;0.7.0&quot;]</title>
+    <link>https://clojars.org/fi.metosin/muuntaja-charred/versions/0.7.0</link>
+    <description>Charred/JSON format for Muuntaja</description>
+    <pubDate>Wed, 23 Dec 2026 17:26:18 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/metosin/muuntaja-cheshire/versions/0.7.0</guid>
+    <title>[metosin/muuntaja-cheshire &quot;0.7.0&quot;]</title>
+    <link>https://clojars.org/metosin/muuntaja-cheshire/versions/0.7.0</link>
+    <description>Cheshire/JSON format for Muuntaja</description>
+    <pubDate>Wed, 23 Dec 2026 17:26:12 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/metosin/muuntaja-form/versions/0.7.0</guid>
+    <title>[metosin/muuntaja-form &quot;0.7.0&quot;]</title>
+    <link>https://clojars.org/metosin/muuntaja-form/versions/0.7.0</link>
+    <description>application/x-www-form-urlencoded format for Muuntaja</description>
+    <pubDate>Wed, 23 Dec 2026 17:26:05 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/metosin/muuntaja/versions/0.7.0</guid>
+    <title>[metosin/muuntaja &quot;0.7.0&quot;]</title>
+    <link>https://clojars.org/metosin/muuntaja/versions/0.7.0</link>
+    <description>Clojure library for format encoding, decoding and content-negotiation</description>
+    <pubDate>Wed, 23 Dec 2026 17:25:58 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/io.github.hive-agi/hive-events/versions/0.6.6</guid>
     <title>[io.github.hive-agi/hive-events &quot;0.6.6&quot;]</title>
@@ -1748,55 +1800,6 @@
     <link>https://clojars.org/org.clojars.truetourly/reel-frame/versions/0.1.0</link>
     <description>Pure Clojure crop boxes for 9:16, 4:5, 1:1 and 16:9 frames that keep a focal point, plus the caption-safe area of a vertical frame.</description>
     <pubDate>Mon, 21 Dec 2026 00:23:54 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.oscaro/clj-k8s/versions/1.30.14.0</guid>
-    <title>[com.oscaro/clj-k8s &quot;1.30.14.0&quot;]</title>
-    <link>https://clojars.org/com.oscaro/clj-k8s/versions/1.30.14.0</link>
-    <description>Clojure kubernetes client API stub</description>
-    <pubDate>Sun, 20 Dec 2026 23:20:34 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/dev.arkaitz/web-base/versions/0.34.0</guid>
-    <title>[dev.arkaitz/web-base &quot;0.34.0&quot;]</title>
-    <link>https://clojars.org/dev.arkaitz/web-base/versions/0.34.0</link>
-    <description>A super-micro-framework for server-rendered Clojure web applications: routing, sessions, errors, a page shell, htmx.</description>
-    <pubDate>Sun, 20 Dec 2026 23:07:58 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/dev.arkaitz/auth-base/versions/0.21.6</guid>
-    <title>[dev.arkaitz/auth-base &quot;0.21.6&quot;]</title>
-    <link>https://clojars.org/dev.arkaitz/auth-base/versions/0.21.6</link>
-    <description>Magic-link authentication as a web-base plugin: issue a challenge, redeem it once, hand back a subject, with a standard, brandable sign-in. The ceremony itself runs under any Ring host.</description>
-    <pubDate>Sun, 20 Dec 2026 21:07:14 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/dev.arkaitz/web-base/versions/0.33.0</guid>
-    <title>[dev.arkaitz/web-base &quot;0.33.0&quot;]</title>
-    <link>https://clojars.org/dev.arkaitz/web-base/versions/0.33.0</link>
-    <description>A super-micro-framework for server-rendered Clojure web applications: routing, sessions, errors, a page shell, htmx.</description>
-    <pubDate>Sun, 20 Dec 2026 21:01:55 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/tech.thomascothran/pavlov-explorer/versions/5.1.323</guid>
-    <title>[tech.thomascothran/pavlov-explorer &quot;5.1.323&quot;]</title>
-    <link>https://clojars.org/tech.thomascothran/pavlov-explorer/versions/5.1.323</link>
-    <description>Pavlov Explorer</description>
-    <pubDate>Sun, 20 Dec 2026 20:03:39 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/tech.thomascothran/pavlov-web/versions/5.1.323</guid>
-    <title>[tech.thomascothran/pavlov-web &quot;5.1.323&quot;]</title>
-    <link>https://clojars.org/tech.thomascothran/pavlov-web/versions/5.1.323</link>
-    <description>Pavlov Web</description>
-    <pubDate>Sun, 20 Dec 2026 20:03:31 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/tech.thomascothran/pavlov-skills/versions/5.1.323</guid>
-    <title>[tech.thomascothran/pavlov-skills &quot;5.1.323&quot;]</title>
-    <link>https://clojars.org/tech.thomascothran/pavlov-skills/versions/5.1.323</link>
-    <description>Pavlov Skills</description>
-    <pubDate>Sun, 20 Dec 2026 20:03:22 +0000</pubDate>
   </item>
   </channel>
 </rss>
