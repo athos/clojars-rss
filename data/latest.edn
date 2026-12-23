@@ -1,7 +1,3 @@
-{:created 1797797011012, :description "Pavlov Web", :group_name "tech.thomascothran", :jar_name "pavlov-web", :version "5.1.323"}
-{:created 1797797019594, :description "Pavlov Explorer", :group_name "tech.thomascothran", :jar_name "pavlov-explorer", :version "5.1.323"}
-{:created 1797800515611, :description "A super-micro-framework for server-rendered Clojure web applications: routing, sessions, errors, a page shell, htmx.", :group_name "dev.arkaitz", :jar_name "web-base", :version "0.33.0"}
-{:created 1797800834286, :description "Magic-link authentication as a web-base plugin: issue a challenge, redeem it once, hand back a subject, with a standard, brandable sign-in. The ceremony itself runs under any Ring host.", :group_name "dev.arkaitz", :jar_name "auth-base", :version "0.21.6"}
 {:created 1797807451840, :description "Clojure kubernetes client API stub", :group_name "com.oscaro", :jar_name "clj-k8s", :version "1.29.15.0-SNAPSHOT"}
 {:created 1797808078362, :description "A super-micro-framework for server-rendered Clojure web applications: routing, sessions, errors, a page shell, htmx.", :group_name "dev.arkaitz", :jar_name "web-base", :version "0.34.0"}
 {:created 1797808788658, :description "Opinionated library with client namespaces", :group_name "io.core0", :jar_name "prism", :version "2.2.1-SNAPSHOT"}
@@ -254,3 +250,7 @@
 {:created 1798017013222, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2046"}
 {:created 1798018492918, :description "Queryable, Datahike-backed version control with Git compatibility.", :group_name "org.replikativ", :jar_name "geschichte", :version "0.1.76"}
 {:created 1798018571962, :description "deps.clj: a Clojure port of the clojure bash script", :group_name "borkdude", :jar_name "deps.clj", :version "1.12.8.1692-SNAPSHOT"}
+{:created 1798021341481, :description "Parse bash, gate it with an allow/deny permit, run it through a pluggable host (JVM, Node, browser).", :group_name "org.replikativ", :jar_name "muschel", :version "0.2.21"}
+{:created 1798023433572, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.2.426"}
+{:created 1798023450727, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.2.426"}
+{:created 1798023576172, :description "Queryable, Datahike-backed version control with Git compatibility.", :group_name "org.replikativ", :jar_name "geschichte", :version "0.1.77"}
