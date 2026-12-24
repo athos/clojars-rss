@@ -1,10 +1,3 @@
-{:created 1797870115697, :description "Pavlov Explorer", :group_name "tech.thomascothran", :jar_name "pavlov-explorer", :version "5.3.326"}
-{:created 1797870385270, :description "A small, local, browser-based editor for Clojure.", :group_name "com.github.avanelsas", :jar_name "bareedit", :version "0.15.0"}
-{:created 1797875407768, :description "Idiomatic Clojure wrapper over the official OpenAI Java SDK.", :group_name "net.clojars.savya", :jar_name "openai-clj", :version "1.9.1"}
-{:created 1797875420663, :description "Idiomatic Clojure wrapper over the official Anthropic Java SDK", :group_name "net.clojars.savya", :jar_name "anthropic-clj", :version "1.7.1"}
-{:created 1797875486611, :description "CLJS development tools", :group_name "thheller", :jar_name "shadow-cljs", :version "3.7.1"}
-{:created 1797875559463, :description "PostgreSQL helpers for Clojure: environment- and .pgpass-aware connection specs, HikariCP pooling, and next.jdbc type coercion for JSON/JSONB, arrays, inet and enums. PostGIS support lives in the psql-clj-gis companion.", :group_name "net.clojars.savya", :jar_name "psql-clj", :version "2.4.11"}
-{:created 1797875571833, :description "AWS RDS/Aurora IAM authentication for psql-clj: build a db-spec whose password is a short-lived RDS IAM auth token.", :group_name "net.clojars.savya", :jar_name "psql-clj-aws", :version "3.0.10"}
 {:created 1797876976029, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-mcp", :version "1.21.1"}
 {:created 1797878364996, :description "A functional Clojure(script) BEncode serialization library", :group_name "com.jamesleonis", :jar_name "bencode-cljc", :version "0.2.4-SNAPSHOT"}
 {:created 1797879482222, :description "Dynamic MCP servers, agent skills, native functions, HTTP endpoints and A2A agents as one uniform Tool interface, with a built-in tool-calling client loop.", :group_name "net.clojars.muthuishere", :jar_name "toolnexus", :version "0.33.0"}
@@ -254,3 +247,10 @@
 {:created 1798097910648, :description "Playwright actions for edd-web-primitives, addressed by el-id.", :group_name "com.alpha-prosoft", :jar_name "edd-web-primitives-ui-sdk", :version "2.281.0"}
 {:created 1798097921112, :description nil, :group_name "com.alpha-prosoft", :jar_name "edd-web-widgets", :version "2.281.0"}
 {:created 1798097994928, :description "Copy-on-write branching for Apache Lucene with Git-like semantics", :group_name "org.replikativ", :jar_name "scriptum", :version "0.1.34"}
+{:created 1798100471121, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2051"}
+{:created 1798100529066, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2051"}
+{:created 1798101019779, :description "Queryable, Datahike-backed version control with Git compatibility.", :group_name "org.replikativ", :jar_name "geschichte", :version "0.1.84"}
+{:created 1798101195552, :description "Utility functions that are used in multiple Toyokumo products", :group_name "toyokumo", :jar_name "toyokumo-commons", :version "0.6.339"}
+{:created 1798102346774, :description "Persistent vector database with version control for the JVM", :group_name "org.replikativ", :jar_name "proximum", :version "0.1.49"}
+{:created 1798102405423, :description "LangChain4j EmbeddingStore adapter for proximum", :group_name "org.replikativ", :jar_name "proximum-langchain4j", :version "0.1.49"}
+{:created 1798102409896, :description "Spring AI VectorStore adapter for proximum", :group_name "org.replikativ", :jar_name "proximum-spring-ai", :version "0.1.49"}
