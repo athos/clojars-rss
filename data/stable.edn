@@ -1,8 +1,3 @@
-{:created 1797841366564, :description "clj-agent MCP - Model Context Protocol client + server (Streamable HTTP / stdio)", :group_name "im.ttalk", :jar_name "clj-agent-mcp", :version "1.3.1"}
-{:created 1797841377043, :description "clj-agent AGUI - Agent runtime backend (run registry / event stream / AG-UI codec)", :group_name "im.ttalk", :jar_name "clj-agent-agui", :version "1.3.1"}
-{:created 1797841387451, :description "clj-agent A2A - Agent2Agent protocol 1.0 (tasks / store & executor adapters / framework-neutral endpoint / client)", :group_name "im.ttalk", :jar_name "clj-agent-a2a", :version "1.3.1"}
-{:created 1797841398203, :description "clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)", :group_name "im.ttalk", :jar_name "clj-agent-tools", :version "1.3.1"}
-{:created 1797841408951, :description "clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push", :group_name "im.ttalk", :jar_name "clj-agent-server-core", :version "1.3.1"}
 {:created 1797841419815, :description "clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)", :group_name "im.ttalk", :jar_name "clj-agent-server", :version "1.3.1"}
 {:created 1797841430010, :description "clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server", :group_name "im.ttalk", :jar_name "clj-agent-server-jetty", :version "1.3.1"}
 {:created 1797843143142, :description "Utilities and macros for building Clojure AWS Lambda handlers.", :group_name "org.clojars.lowecg", :jar_name "clj-aws-lambda", :version "1.3.8"}
@@ -254,3 +249,8 @@
 {:created 1798080412438, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.2.431"}
 {:created 1798080428208, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.2.431"}
 {:created 1798081099310, :description "Queryable, Datahike-backed version control with Git compatibility.", :group_name "org.replikativ", :jar_name "geschichte", :version "0.1.82"}
+{:created 1798082166482, :description "Queryable, Datahike-backed version control with Git compatibility.", :group_name "org.replikativ", :jar_name "geschichte", :version "0.1.83"}
+{:created 1798082513798, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2049"}
+{:created 1798082570316, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2049"}
+{:created 1798084438870, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.2.432"}
+{:created 1798084454414, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.2.432"}

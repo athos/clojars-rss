@@ -4,7 +4,42 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Thu, 24 Dec 2026 03:02:15 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 04:02:08 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/org.replikativ/dvergr-benchmarks/versions/0.2.432</guid>
+    <title>[org.replikativ/dvergr-benchmarks &quot;0.2.432&quot;]</title>
+    <link>https://clojars.org/org.replikativ/dvergr-benchmarks/versions/0.2.432</link>
+    <description>Benchmark providers for dvergr&#39;s evaluation path: tau2 and BFCL, transcribed and checked against upstream.</description>
+    <pubDate>Thu, 24 Dec 2026 03:54:14 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/dvergr/versions/0.2.432</guid>
+    <title>[org.replikativ/dvergr &quot;0.2.432&quot;]</title>
+    <link>https://clojars.org/org.replikativ/dvergr/versions/0.2.432</link>
+    <description>A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.</description>
+    <pubDate>Thu, 24 Dec 2026 03:53:58 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2049</guid>
+    <title>[org.replikativ/datahike-http-server &quot;0.8.2049&quot;]</title>
+    <link>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2049</link>
+    <description>A durable datalog implementation adaptable for distribution.</description>
+    <pubDate>Thu, 24 Dec 2026 03:22:50 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/datahike/versions/0.8.2049</guid>
+    <title>[org.replikativ/datahike &quot;0.8.2049&quot;]</title>
+    <link>https://clojars.org/org.replikativ/datahike/versions/0.8.2049</link>
+    <description>A durable datalog implementation adaptable for distribution.</description>
+    <pubDate>Thu, 24 Dec 2026 03:21:53 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/geschichte/versions/0.1.83</guid>
+    <title>[org.replikativ/geschichte &quot;0.1.83&quot;]</title>
+    <link>https://clojars.org/org.replikativ/geschichte/versions/0.1.83</link>
+    <description>Queryable, Datahike-backed version control with Git compatibility.</description>
+    <pubDate>Thu, 24 Dec 2026 03:16:06 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/org.replikativ/geschichte/versions/0.1.82</guid>
     <title>[org.replikativ/geschichte &quot;0.1.82&quot;]</title>
@@ -1765,41 +1800,6 @@
     <link>https://clojars.org/im.ttalk/clj-agent-server/versions/1.3.1</link>
     <description>clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)</description>
     <pubDate>Mon, 21 Dec 2026 08:23:39 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-agent-server-core/versions/1.3.1</guid>
-    <title>[im.ttalk/clj-agent-server-core &quot;1.3.1&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-agent-server-core/versions/1.3.1</link>
-    <description>clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push</description>
-    <pubDate>Mon, 21 Dec 2026 08:23:28 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-agent-tools/versions/1.3.1</guid>
-    <title>[im.ttalk/clj-agent-tools &quot;1.3.1&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-agent-tools/versions/1.3.1</link>
-    <description>clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)</description>
-    <pubDate>Mon, 21 Dec 2026 08:23:18 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-agent-a2a/versions/1.3.1</guid>
-    <title>[im.ttalk/clj-agent-a2a &quot;1.3.1&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-agent-a2a/versions/1.3.1</link>
-    <description>clj-agent A2A - Agent2Agent protocol 1.0 (tasks / store &amp; executor adapters / framework-neutral endpoint / client)</description>
-    <pubDate>Mon, 21 Dec 2026 08:23:07 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-agent-agui/versions/1.3.1</guid>
-    <title>[im.ttalk/clj-agent-agui &quot;1.3.1&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-agent-agui/versions/1.3.1</link>
-    <description>clj-agent AGUI - Agent runtime backend (run registry / event stream / AG-UI codec)</description>
-    <pubDate>Mon, 21 Dec 2026 08:22:57 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-agent-mcp/versions/1.3.1</guid>
-    <title>[im.ttalk/clj-agent-mcp &quot;1.3.1&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-agent-mcp/versions/1.3.1</link>
-    <description>clj-agent MCP - Model Context Protocol client + server (Streamable HTTP / stdio)</description>
-    <pubDate>Mon, 21 Dec 2026 08:22:46 +0000</pubDate>
   </item>
   </channel>
 </rss>
