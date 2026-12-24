@@ -1,9 +1,3 @@
-{:created 1797844678278, :description "Azure SDK for Clojure: java.net.http transport.", :group_name "io.github.jeremymeng", :jar_name "cloazure-http-jdk", :version "0.1.0-alpha.2"}
-{:created 1797844683575, :description "Azure SDK for Clojure: pure Clojure Microsoft Entra ID credentials.", :group_name "io.github.jeremymeng", :jar_name "cloazure-identity", :version "0.1.0-alpha.2"}
-{:created 1797844688898, :description "Azure SDK for Clojure: bridge to Java azure-identity credentials.", :group_name "io.github.jeremymeng", :jar_name "cloazure-identity-java", :version "0.1.0-alpha.2"}
-{:created 1797844694194, :description "Azure SDK for Clojure: service descriptor loading, resolution and model codec.", :group_name "io.github.jeremymeng", :jar_name "cloazure-descriptor", :version "0.1.0-alpha.2"}
-{:created 1797844699442, :description "Azure SDK for Clojure: OpenTelemetry tracing policy.", :group_name "io.github.jeremymeng", :jar_name "cloazure-otel", :version "0.1.0-alpha.2"}
-{:created 1797844704736, :description "Azure SDK for Clojure: core.async adapter.", :group_name "io.github.jeremymeng", :jar_name "cloazure-async", :version "0.1.0-alpha.2"}
 {:created 1797844709971, :description "Azure SDK for Clojure: Malli schemas and validation derived from service descriptors.", :group_name "io.github.jeremymeng", :jar_name "cloazure-malli", :version "0.1.0-alpha.2"}
 {:created 1797844715227, :description "Azure SDK for Clojure: generic data-driven ServiceClient.", :group_name "io.github.jeremymeng", :jar_name "cloazure-client", :version "0.1.0-alpha.2"}
 {:created 1797844720461, :description "Azure SDK for Clojure: test-proxy fixtures and recorded-test helpers.", :group_name "io.github.jeremymeng", :jar_name "cloazure-test", :version "0.1.0-alpha.2"}
@@ -254,3 +248,9 @@
 {:created 1798069533346, :description "Linearizability checker", :group_name "knossos", :jar_name "knossos", :version "0.3.18-SNAPSHOT"}
 {:created 1798073751441, :description "Queryable, Datahike-backed version control with Git compatibility.", :group_name "org.replikativ", :jar_name "geschichte", :version "0.1.79"}
 {:created 1798073983607, :description "ragtime adaptor for datalevin", :group_name "com.github.crinklywrappr", :jar_name "syncopate", :version "1.0.15"}
+{:created 1798074411609, :description "Kafka's favorite sister", :group_name "com.joshuadavey", :jar_name "ottla", :version "0.8.0"}
+{:created 1798075957779, :description "Queryable, Datahike-backed version control with Git compatibility.", :group_name "org.replikativ", :jar_name "geschichte", :version "0.1.80"}
+{:created 1798076478279, :description "SIMD-accelerated columnar analytics for the JVM", :group_name "org.replikativ", :jar_name "stratum", :version "0.3.90"}
+{:created 1798077335171, :description "libsodium for Clojure on the JVM, babashka and nbb via babashka.ffi, hardened at the C boundary. NaCl-aligned, not NaCl.", :group_name "com.github.franks42", :jar_name "nacljc", :version "0.7.0"}
+{:created 1798077456813, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2047"}
+{:created 1798077503209, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2047"}
