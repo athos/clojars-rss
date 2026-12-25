@@ -4,7 +4,49 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Fri, 25 Dec 2026 11:01:29 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 12:02:12 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/com.github.pkpkpk/gcp.iam-policy/versions/1.103.0.0</guid>
+    <title>[com.github.pkpkpk/gcp.iam-policy &quot;1.103.0.0&quot;]</title>
+    <link>https://clojars.org/com.github.pkpkpk/gcp.iam-policy/versions/1.103.0.0</link>
+    <description>edn bindings for the google-iam-policy sdk</description>
+    <pubDate>Fri, 25 Dec 2026 11:54:00 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.github.pkpkpk/gcp.iam-credentials/versions/2.106.0.0</guid>
+    <title>[com.github.pkpkpk/gcp.iam-credentials &quot;2.106.0.0&quot;]</title>
+    <link>https://clojars.org/com.github.pkpkpk/gcp.iam-credentials/versions/2.106.0.0</link>
+    <description>edn bindings for the google-cloud-iamcredentials sdk</description>
+    <pubDate>Fri, 25 Dec 2026 11:53:49 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.github.pkpkpk/gcp.iam-admin/versions/3.101.0.0</guid>
+    <title>[com.github.pkpkpk/gcp.iam-admin &quot;3.101.0.0&quot;]</title>
+    <link>https://clojars.org/com.github.pkpkpk/gcp.iam-admin/versions/3.101.0.0</link>
+    <description>edn bindings for the google-iam-admin sdk</description>
+    <pubDate>Fri, 25 Dec 2026 11:53:42 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.github.pkpkpk/gcp.global/versions/2026.12.25.113101</guid>
+    <title>[com.github.pkpkpk/gcp.global &quot;2026.12.25.113101&quot;]</title>
+    <link>https://clojars.org/com.github.pkpkpk/gcp.global/versions/2026.12.25.113101</link>
+    <description>global malli registry &amp; utilities for gcp bindings</description>
+    <pubDate>Fri, 25 Dec 2026 11:34:40 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2066</guid>
+    <title>[org.replikativ/datahike-http-server &quot;0.8.2066&quot;]</title>
+    <link>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2066</link>
+    <description>A durable datalog implementation adaptable for distribution.</description>
+    <pubDate>Fri, 25 Dec 2026 11:09:56 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/datahike/versions/0.8.2066</guid>
+    <title>[org.replikativ/datahike &quot;0.8.2066&quot;]</title>
+    <link>https://clojars.org/org.replikativ/datahike/versions/0.8.2066</link>
+    <description>A durable datalog implementation adaptable for distribution.</description>
+    <pubDate>Fri, 25 Dec 2026 11:08:58 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/org.replikativ/datahike/versions/0.8.2065</guid>
     <title>[org.replikativ/datahike &quot;0.8.2065&quot;]</title>
@@ -1760,48 +1802,6 @@
     <link>https://clojars.org/com.wagoe/wagoe-reports/versions/1.4.1</link>
     <description>PDF and Excel report generation for Wagoe framework: Hiccup templates, declarative sections, async via jobs module</description>
     <pubDate>Tue, 22 Dec 2026 13:47:08 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/cider/cider-nrepl/versions/0.66.0-alpha3</guid>
-    <title>[cider/cider-nrepl &quot;0.66.0-alpha3&quot;]</title>
-    <link>https://clojars.org/cider/cider-nrepl/versions/0.66.0-alpha3</link>
-    <description>A collection of nREPL middleware designed to enhance Clojure editors.</description>
-    <pubDate>Tue, 22 Dec 2026 13:46:30 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.wagoe/wagoe-payments/versions/1.4.1</guid>
-    <title>[com.wagoe/wagoe-payments &quot;1.4.1&quot;]</title>
-    <link>https://clojars.org/com.wagoe/wagoe-payments/versions/1.4.1</link>
-    <description>PSP abstraction for Wagoe framework: multi-provider payment processing (Mollie, Stripe, Mock), checkout flow, webhook verification</description>
-    <pubDate>Tue, 22 Dec 2026 13:46:28 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.wagoe/wagoe-email/versions/1.4.1</guid>
-    <title>[com.wagoe/wagoe-email &quot;1.4.1&quot;]</title>
-    <link>https://clojars.org/com.wagoe/wagoe-email/versions/1.4.1</link>
-    <description>Email sending library for Wagoe framework: SMTP support, composition, validation</description>
-    <pubDate>Tue, 22 Dec 2026 13:46:07 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.wagoe/wagoe-external/versions/1.4.1</guid>
-    <title>[com.wagoe/wagoe-external &quot;1.4.1&quot;]</title>
-    <link>https://clojars.org/com.wagoe/wagoe-external/versions/1.4.1</link>
-    <description>External service adapters library for Wagoe framework</description>
-    <pubDate>Tue, 22 Dec 2026 13:45:46 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.wagoe/wagoe-search/versions/1.4.1</guid>
-    <title>[com.wagoe/wagoe-search &quot;1.4.1&quot;]</title>
-    <link>https://clojars.org/com.wagoe/wagoe-search/versions/1.4.1</link>
-    <description>Full-text search library for Wagoe framework</description>
-    <pubDate>Tue, 22 Dec 2026 13:45:26 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.wagoe/wagoe-tenant/versions/1.4.1</guid>
-    <title>[com.wagoe/wagoe-tenant &quot;1.4.1&quot;]</title>
-    <link>https://clojars.org/com.wagoe/wagoe-tenant/versions/1.4.1</link>
-    <description>Multi-tenancy library for Wagoe framework: schema isolation, tenant resolution, provisioning</description>
-    <pubDate>Tue, 22 Dec 2026 13:45:05 +0000</pubDate>
   </item>
   </channel>
 </rss>

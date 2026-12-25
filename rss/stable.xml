@@ -4,7 +4,49 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Fri, 25 Dec 2026 11:01:29 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 12:02:12 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/com.github.pkpkpk/gcp.iam-policy/versions/1.103.0.0</guid>
+    <title>[com.github.pkpkpk/gcp.iam-policy &quot;1.103.0.0&quot;]</title>
+    <link>https://clojars.org/com.github.pkpkpk/gcp.iam-policy/versions/1.103.0.0</link>
+    <description>edn bindings for the google-iam-policy sdk</description>
+    <pubDate>Fri, 25 Dec 2026 11:54:00 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.github.pkpkpk/gcp.iam-credentials/versions/2.106.0.0</guid>
+    <title>[com.github.pkpkpk/gcp.iam-credentials &quot;2.106.0.0&quot;]</title>
+    <link>https://clojars.org/com.github.pkpkpk/gcp.iam-credentials/versions/2.106.0.0</link>
+    <description>edn bindings for the google-cloud-iamcredentials sdk</description>
+    <pubDate>Fri, 25 Dec 2026 11:53:49 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.github.pkpkpk/gcp.iam-admin/versions/3.101.0.0</guid>
+    <title>[com.github.pkpkpk/gcp.iam-admin &quot;3.101.0.0&quot;]</title>
+    <link>https://clojars.org/com.github.pkpkpk/gcp.iam-admin/versions/3.101.0.0</link>
+    <description>edn bindings for the google-iam-admin sdk</description>
+    <pubDate>Fri, 25 Dec 2026 11:53:42 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/com.github.pkpkpk/gcp.global/versions/2026.12.25.113101</guid>
+    <title>[com.github.pkpkpk/gcp.global &quot;2026.12.25.113101&quot;]</title>
+    <link>https://clojars.org/com.github.pkpkpk/gcp.global/versions/2026.12.25.113101</link>
+    <description>global malli registry &amp; utilities for gcp bindings</description>
+    <pubDate>Fri, 25 Dec 2026 11:34:40 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2066</guid>
+    <title>[org.replikativ/datahike-http-server &quot;0.8.2066&quot;]</title>
+    <link>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2066</link>
+    <description>A durable datalog implementation adaptable for distribution.</description>
+    <pubDate>Fri, 25 Dec 2026 11:09:56 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/datahike/versions/0.8.2066</guid>
+    <title>[org.replikativ/datahike &quot;0.8.2066&quot;]</title>
+    <link>https://clojars.org/org.replikativ/datahike/versions/0.8.2066</link>
+    <description>A durable datalog implementation adaptable for distribution.</description>
+    <pubDate>Fri, 25 Dec 2026 11:08:58 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/org.replikativ/datahike/versions/0.8.2065</guid>
     <title>[org.replikativ/datahike &quot;0.8.2065&quot;]</title>
@@ -1760,48 +1802,6 @@
     <link>https://clojars.org/com.wagoe/wagoe-i18n/versions/1.4.1</link>
     <description>Internationalisation (i18n) for Wagoe framework: marker-based translation, locale selection, Hiccup postwalk rendering, and catalogue management</description>
     <pubDate>Tue, 22 Dec 2026 13:41:39 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.wagoe/wagoe-observability/versions/1.4.1</guid>
-    <title>[com.wagoe/wagoe-observability &quot;1.4.1&quot;]</title>
-    <link>https://clojars.org/com.wagoe/wagoe-observability/versions/1.4.1</link>
-    <description>Observability library for Wagoe framework: logging, metrics, error reporting</description>
-    <pubDate>Tue, 22 Dec 2026 13:40:40 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.github.clojure-finance/clojask/versions/2.1.6</guid>
-    <title>[com.github.clojure-finance/clojask &quot;2.1.6&quot;]</title>
-    <link>https://clojars.org/com.github.clojure-finance/clojask/versions/2.1.6</link>
-    <description>Data analysis and manipulation library with parallel computing for larger-than-memory datasets</description>
-    <pubDate>Tue, 22 Dec 2026 13:40:37 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.wagoe/wagoe-core/versions/1.4.1</guid>
-    <title>[com.wagoe/wagoe-core &quot;1.4.1&quot;]</title>
-    <link>https://clojars.org/com.wagoe/wagoe-core/versions/1.4.1</link>
-    <description>Foundation library for Wagoe framework: validation, utilities, interceptors</description>
-    <pubDate>Tue, 22 Dec 2026 13:40:20 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.wagoe/wagoe-config/versions/1.4.1</guid>
-    <title>[com.wagoe/wagoe-config &quot;1.4.1&quot;]</title>
-    <link>https://clojars.org/com.wagoe/wagoe-config/versions/1.4.1</link>
-    <description>Configuration loading and typed accessors for the Wagoe framework: Aero-based profile resolution and the accessors libraries read settings through</description>
-    <pubDate>Tue, 22 Dec 2026 13:40:00 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.github.clojure-finance/clojask-io/versions/1.0.9</guid>
-    <title>[com.github.clojure-finance/clojask-io &quot;1.0.9&quot;]</title>
-    <link>https://clojars.org/com.github.clojure-finance/clojask-io/versions/1.0.9</link>
-    <description>A Clojure library designed to extend the file support for Clojask. This library can also be used alone to read in and output dataset files.</description>
-    <pubDate>Tue, 22 Dec 2026 13:38:22 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.eldrix/trud/versions/1.0.123</guid>
-    <title>[com.eldrix/trud &quot;1.0.123&quot;]</title>
-    <link>https://clojars.org/com.eldrix/trud/versions/1.0.123</link>
-    <description>Tools to automate downloads from the UK TRUD (Technology Reference data Update Distribution)</description>
-    <pubDate>Tue, 22 Dec 2026 13:22:35 +0000</pubDate>
   </item>
   </channel>
 </rss>
