@@ -1,4 +1,3 @@
-{:created 1798077335171, :description "libsodium for Clojure on the JVM, babashka and nbb via babashka.ffi, hardened at the C boundary. NaCl-aligned, not NaCl.", :group_name "com.github.franks42", :jar_name "nacljc", :version "0.7.0"}
 {:created 1798077456813, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2047"}
 {:created 1798077503209, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2047"}
 {:created 1798079467970, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2048"}
@@ -254,3 +253,4 @@
 {:created 1798302177064, :description "A pooled connection with a lifecycle, migrations that run before anything serves, and a Ring session store that never upserts. Any JDBC database; HikariCP and ragtime underneath, Integrant only for the one optional namespace that ships its key.", :group_name "dev.arkaitz", :jar_name "db-base", :version "0.9.1"}
 {:created 1798302214600, :description "Email for a Clojure application: one function, an SMTP client with a deadline on every send, and a console transport that prints the whole message in development.", :group_name "dev.arkaitz", :jar_name "sendmail-base", :version "0.4.0"}
 {:created 1798302252776, :description "Background jobs for a JDBC application: written in the transaction of the act they follow, run at least once after it commits, retried, delayed, or daily.", :group_name "dev.arkaitz", :jar_name "jobs-base", :version "0.1.0"}
+{:created 1798304901934, :description "Markdown parser", :group_name "markdown-clj", :jar_name "markdown-clj", :version "1.12.19"}
