@@ -4,7 +4,49 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Sat, 26 Dec 2026 04:02:07 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 05:01:58 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/com.github.clojure-finance/edgarjure/versions/0.5.11</guid>
+    <title>[com.github.clojure-finance/edgarjure &quot;0.5.11&quot;]</title>
+    <link>https://clojars.org/com.github.clojure-finance/edgarjure/versions/0.5.11</link>
+    <description>A Clojure library for SEC EDGAR — filings, financials, and XBRL data, ready for research.</description>
+    <pubDate>Sat, 26 Dec 2026 04:59:16 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/dev.arkaitz/auth-base/versions/0.21.9</guid>
+    <title>[dev.arkaitz/auth-base &quot;0.21.9&quot;]</title>
+    <link>https://clojars.org/dev.arkaitz/auth-base/versions/0.21.9</link>
+    <description>Magic-link authentication as a web-base plugin: issue a challenge, redeem it once, hand back a subject, with a standard, brandable sign-in. The ceremony itself runs under any Ring host.</description>
+    <pubDate>Sat, 26 Dec 2026 04:52:29 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2071</guid>
+    <title>[org.replikativ/datahike-http-server &quot;0.8.2071&quot;]</title>
+    <link>https://clojars.org/org.replikativ/datahike-http-server/versions/0.8.2071</link>
+    <description>A durable datalog implementation adaptable for distribution.</description>
+    <pubDate>Sat, 26 Dec 2026 04:11:14 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/datahike/versions/0.8.2071</guid>
+    <title>[org.replikativ/datahike &quot;0.8.2071&quot;]</title>
+    <link>https://clojars.org/org.replikativ/datahike/versions/0.8.2071</link>
+    <description>A durable datalog implementation adaptable for distribution.</description>
+    <pubDate>Sat, 26 Dec 2026 04:10:23 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/dvergr-benchmarks/versions/0.2.448</guid>
+    <title>[org.replikativ/dvergr-benchmarks &quot;0.2.448&quot;]</title>
+    <link>https://clojars.org/org.replikativ/dvergr-benchmarks/versions/0.2.448</link>
+    <description>Benchmark providers for dvergr&#39;s evaluation path: tau2 and BFCL, transcribed and checked against upstream.</description>
+    <pubDate>Sat, 26 Dec 2026 04:06:06 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.replikativ/dvergr/versions/0.2.448</guid>
+    <title>[org.replikativ/dvergr &quot;0.2.448&quot;]</title>
+    <link>https://clojars.org/org.replikativ/dvergr/versions/0.2.448</link>
+    <description>A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.</description>
+    <pubDate>Sat, 26 Dec 2026 04:05:51 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/org.replikativ/lesart/versions/0.1.7</guid>
     <title>[org.replikativ/lesart &quot;0.1.7&quot;]</title>
@@ -1759,48 +1801,6 @@
     <link>https://clojars.org/io.github.hive-agi/autonomous/versions/0.3.8</link>
     <description></description>
     <pubDate>Wed, 23 Dec 2026 02:02:57 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/geschichte/versions/0.1.66</guid>
-    <title>[org.replikativ/geschichte &quot;0.1.66&quot;]</title>
-    <link>https://clojars.org/org.replikativ/geschichte/versions/0.1.66</link>
-    <description>Queryable, Datahike-backed version control with Git compatibility.</description>
-    <pubDate>Wed, 23 Dec 2026 01:57:28 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/image-lib/versions/0.5.0</guid>
-    <title>[image-lib &quot;0.5.0&quot;]</title>
-    <link>https://clojars.org/image-lib/versions/0.5.0</link>
-    <description>A collection of functions to retrieve data about images and keywords from a SQLite database</description>
-    <pubDate>Wed, 23 Dec 2026 01:34:47 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-agent-server-jetty/versions/1.4.1</guid>
-    <title>[im.ttalk/clj-agent-server-jetty &quot;1.4.1&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-agent-server-jetty/versions/1.4.1</link>
-    <description>clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server</description>
-    <pubDate>Wed, 23 Dec 2026 01:01:39 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-agent-server/versions/1.4.1</guid>
-    <title>[im.ttalk/clj-agent-server &quot;1.4.1&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-agent-server/versions/1.4.1</link>
-    <description>clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)</description>
-    <pubDate>Wed, 23 Dec 2026 01:01:29 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-agent-server-core/versions/1.4.1</guid>
-    <title>[im.ttalk/clj-agent-server-core &quot;1.4.1&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-agent-server-core/versions/1.4.1</link>
-    <description>clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push</description>
-    <pubDate>Wed, 23 Dec 2026 01:01:18 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/im.ttalk/clj-agent-tools/versions/1.4.1</guid>
-    <title>[im.ttalk/clj-agent-tools &quot;1.4.1&quot;]</title>
-    <link>https://clojars.org/im.ttalk/clj-agent-tools/versions/1.4.1</link>
-    <description>clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)</description>
-    <pubDate>Wed, 23 Dec 2026 01:01:08 +0000</pubDate>
   </item>
   </channel>
 </rss>
