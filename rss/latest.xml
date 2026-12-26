@@ -4,7 +4,42 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Sat, 26 Dec 2026 16:01:54 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 17:01:13 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/dev.arkaitz/jobs-base/versions/0.1.0</guid>
+    <title>[dev.arkaitz/jobs-base &quot;0.1.0&quot;]</title>
+    <link>https://clojars.org/dev.arkaitz/jobs-base/versions/0.1.0</link>
+    <description>Background jobs for a JDBC application: written in the transaction of the act they follow, run at least once after it commits, retried, delayed, or daily.</description>
+    <pubDate>Sat, 26 Dec 2026 16:24:12 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/dev.arkaitz/sendmail-base/versions/0.4.0</guid>
+    <title>[dev.arkaitz/sendmail-base &quot;0.4.0&quot;]</title>
+    <link>https://clojars.org/dev.arkaitz/sendmail-base/versions/0.4.0</link>
+    <description>Email for a Clojure application: one function, an SMTP client with a deadline on every send, and a console transport that prints the whole message in development.</description>
+    <pubDate>Sat, 26 Dec 2026 16:23:34 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/dev.arkaitz/db-base/versions/0.9.1</guid>
+    <title>[dev.arkaitz/db-base &quot;0.9.1&quot;]</title>
+    <link>https://clojars.org/dev.arkaitz/db-base/versions/0.9.1</link>
+    <description>A pooled connection with a lifecycle, migrations that run before anything serves, and a Ring session store that never upserts. Any JDBC database; HikariCP and ragtime underneath, Integrant only for the one optional namespace that ships its key.</description>
+    <pubDate>Sat, 26 Dec 2026 16:22:57 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/dev.arkaitz/auth-base/versions/0.21.11</guid>
+    <title>[dev.arkaitz/auth-base &quot;0.21.11&quot;]</title>
+    <link>https://clojars.org/dev.arkaitz/auth-base/versions/0.21.11</link>
+    <description>Magic-link authentication as a web-base plugin: issue a challenge, redeem it once, hand back a subject, with a standard, brandable sign-in. The ceremony itself runs under any Ring host.</description>
+    <pubDate>Sat, 26 Dec 2026 16:22:18 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/dev.arkaitz/web-base/versions/0.37.0</guid>
+    <title>[dev.arkaitz/web-base &quot;0.37.0&quot;]</title>
+    <link>https://clojars.org/dev.arkaitz/web-base/versions/0.37.0</link>
+    <description>A super-micro-framework for server-rendered Clojure web applications: routing, sessions, errors, a page shell, htmx.</description>
+    <pubDate>Sat, 26 Dec 2026 16:21:41 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/io.github.papachan/montalivet/versions/0.1.6</guid>
     <title>[io.github.papachan/montalivet &quot;0.1.6&quot;]</title>
@@ -1763,41 +1798,6 @@
     <link>https://clojars.org/com.github.franks42/nacljc/versions/0.7.0</link>
     <description>libsodium for Clojure on the JVM, babashka and nbb via babashka.ffi, hardened at the C boundary. NaCl-aligned, not NaCl.</description>
     <pubDate>Thu, 24 Dec 2026 01:55:35 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/stratum/versions/0.3.90</guid>
-    <title>[org.replikativ/stratum &quot;0.3.90&quot;]</title>
-    <link>https://clojars.org/org.replikativ/stratum/versions/0.3.90</link>
-    <description>SIMD-accelerated columnar analytics for the JVM</description>
-    <pubDate>Thu, 24 Dec 2026 01:41:18 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/geschichte/versions/0.1.80</guid>
-    <title>[org.replikativ/geschichte &quot;0.1.80&quot;]</title>
-    <link>https://clojars.org/org.replikativ/geschichte/versions/0.1.80</link>
-    <description>Queryable, Datahike-backed version control with Git compatibility.</description>
-    <pubDate>Thu, 24 Dec 2026 01:32:37 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.joshuadavey/ottla/versions/0.8.0</guid>
-    <title>[com.joshuadavey/ottla &quot;0.8.0&quot;]</title>
-    <link>https://clojars.org/com.joshuadavey/ottla/versions/0.8.0</link>
-    <description>Kafka&#39;s favorite sister</description>
-    <pubDate>Thu, 24 Dec 2026 01:06:51 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.github.crinklywrappr/syncopate/versions/1.0.15</guid>
-    <title>[com.github.crinklywrappr/syncopate &quot;1.0.15&quot;]</title>
-    <link>https://clojars.org/com.github.crinklywrappr/syncopate/versions/1.0.15</link>
-    <description>ragtime adaptor for datalevin</description>
-    <pubDate>Thu, 24 Dec 2026 00:59:43 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/org.replikativ/geschichte/versions/0.1.79</guid>
-    <title>[org.replikativ/geschichte &quot;0.1.79&quot;]</title>
-    <link>https://clojars.org/org.replikativ/geschichte/versions/0.1.79</link>
-    <description>Queryable, Datahike-backed version control with Git compatibility.</description>
-    <pubDate>Thu, 24 Dec 2026 00:55:51 +0000</pubDate>
   </item>
   </channel>
 </rss>
