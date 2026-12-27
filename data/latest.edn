@@ -1,19 +1,3 @@
-{:created 1798142098071, :description "Azure SDK for Clojure: generic data-driven ServiceClient.", :group_name "io.github.jeremymeng", :jar_name "cloazure-client", :version "0.1.0-alpha.3"}
-{:created 1798142104402, :description "Azure SDK for Clojure: test-proxy fixtures and recorded-test helpers.", :group_name "io.github.jeremymeng", :jar_name "cloazure-test", :version "0.1.0-alpha.3"}
-{:created 1798144526204, :description "A command line in your chat, where chat ∈ {irc,slack}.", :group_name "yetibot", :jar_name "yetibot", :version "20261224.203511.a6e36a6"}
-{:created 1798144950922, :description "Queryable, Datahike-backed version control with Git compatibility.", :group_name "org.replikativ", :jar_name "geschichte", :version "0.1.91"}
-{:created 1798144955558, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2052"}
-{:created 1798145015555, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2052"}
-{:created 1798147792602, :description "SIMD-accelerated columnar analytics for the JVM", :group_name "org.replikativ", :jar_name "stratum", :version "0.3.91"}
-{:created 1798149413634, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2054"}
-{:created 1798149471190, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2054"}
-{:created 1798149858156, :description "SIMD-accelerated columnar analytics for the JVM", :group_name "org.replikativ", :jar_name "stratum", :version "0.3.92"}
-{:created 1798150169187, :description "The esbuild shared libraries for babashka.esbuild", :group_name "org.babashka", :jar_name "libesbuild", :version "0.28.2-6"}
-{:created 1798150446092, :description "Download and cache platform-specific binaries for Clojure libraries", :group_name "org.babashka", :jar_name "artifact", :version "0.1.2"}
-{:created 1798152175854, :description "Vaelii — a contextualized common-sense knowledge base with a\n                count-aware trie index, forward/backward inference,\n                and JTMS truth maintenance, over an in-memory or on-disk store.", :group_name "com.vaelii", :jar_name "vaelii", :version "0.38.0"}
-{:created 1798152630255, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2057"}
-{:created 1798152691433, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2057"}
-{:created 1798154839807, :description "A zero-dependency, pure-functional graph and network analysis library for Clojure, ClojureScript, and Babashka.", :group_name "io.github.funcnado", :jar_name "jaal", :version "0.4.0"}
 {:created 1798154873521, :description "A promise library and concurency toolkit for Clojure and ClojureScript.", :group_name "funcool", :jar_name "promesa", :version "12.2.0-848"}
 {:created 1798155492344, :description "Double-entry accounting kernel on datahike — schema, posting/balance/period semantics, tax engine, sealing/audit, bitemporal queries.", :group_name "org.replikativ", :jar_name "kontor", :version "0.1.43"}
 {:created 1798157339559, :description "Utility functions that are used in multiple Toyokumo products", :group_name "toyokumo", :jar_name "toyokumo-commons", :version "0.6.342"}
@@ -254,3 +238,19 @@
 {:created 1798408866696, :description "Archives of Ableger's machines in any konserve store.", :group_name "org.replikativ", :jar_name "ableger-konserve", :version "0.1.39"}
 {:created 1798408871679, :description "Programs in Ableger's machines as Foerster models.", :group_name "org.replikativ", :jar_name "ableger-foerster", :version "0.1.39"}
 {:created 1798408876650, :description "Programs of Dvergr's rooms in Ableger's machines.", :group_name "org.replikativ", :jar_name "ableger-dvergr", :version "0.1.39"}
+{:created 1798408922969, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-help", :version "0.2.5"}
+{:created 1798408956558, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-dsl", :version "0.8.6"}
+{:created 1798409745281, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-di", :version "0.5.6"}
+{:created 1798409767098, :description nil, :group_name "io.github.hive-agi", :jar_name "lsp-mcp", :version "0.7.5"}
+{:created 1798409873984, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-claude", :version "0.2.6"}
+{:created 1798410011769, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-weave", :version "0.4.12"}
+{:created 1798410095492, :description "Queryable, Datahike-backed version control with Git compatibility.", :group_name "org.replikativ", :jar_name "geschichte", :version "0.1.99"}
+{:created 1798410269168, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-datahike", :version "0.2.4"}
+{:created 1798410505947, :description "Magic-link authentication as a web-base plugin: issue a challenge, redeem it once, hand back a subject, with a standard, brandable sign-in. The ceremony itself runs under any Ring host.", :group_name "dev.arkaitz", :jar_name "auth-base", :version "0.23.0"}
+{:created 1798411374305, :description nil, :group_name "io.github.hive-agi", :jar_name "propolis", :version "0.1.7"}
+{:created 1798411430607, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-ansatz", :version "0.1.8"}
+{:created 1798411594506, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-mcp", :version "1.21.6"}
+{:created 1798411884075, :description nil, :group_name "io.github.hive-agi", :jar_name "autonomous", :version "0.3.10"}
+{:created 1798412123268, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2077"}
+{:created 1798412172982, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2077"}
+{:created 1798412385099, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-repl-olympus", :version "0.1.1"}
