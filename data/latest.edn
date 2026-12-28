@@ -1,24 +1,3 @@
-{:created 1798185758223, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.2.444"}
-{:created 1798186315668, :description "Reactive computation you can fork. Incremental reactive computation for Clojure/ClojureScript with cached spins, mutable signals, copy-on-write forking, and a typed delta algebra.", :group_name "org.replikativ", :jar_name "spindel", :version "0.2.235"}
-{:created 1798187348788, :description "Configuration loading and typed accessors for the Wagoe framework: Aero-based profile resolution and the accessors libraries read settings through", :group_name "com.wagoe", :jar_name "wagoe-config", :version "1.4.2"}
-{:created 1798187360703, :description "Foundation library for Wagoe framework: validation, utilities, interceptors", :group_name "com.wagoe", :jar_name "wagoe-core", :version "1.4.2"}
-{:created 1798187372592, :description "Observability library for Wagoe framework: logging, metrics, error reporting", :group_name "com.wagoe", :jar_name "wagoe-observability", :version "1.4.2"}
-{:created 1798187409097, :description "Internationalisation (i18n) for Wagoe framework: marker-based translation, locale selection, Hiccup postwalk rendering, and catalogue management", :group_name "com.wagoe", :jar_name "wagoe-i18n", :version "1.4.2"}
-{:created 1798187422053, :description "Storage library for Wagoe framework: local filesystem and S3 adapters", :group_name "com.wagoe", :jar_name "wagoe-storage", :version "1.4.2"}
-{:created 1798187445958, :description "Cache library for Wagoe framework: in-memory and Redis cache adapters", :group_name "com.wagoe", :jar_name "wagoe-cache", :version "1.4.2"}
-{:created 1798187458793, :description "Platform library for Wagoe framework: database, HTTP, configuration, modules", :group_name "com.wagoe", :jar_name "wagoe-platform", :version "1.4.2"}
-{:created 1798187483789, :description "Jobs library for Wagoe framework: background job queuing with in-memory and Redis adapters", :group_name "com.wagoe", :jar_name "wagoe-jobs", :version "1.4.2"}
-{:created 1798187521676, :description "Realtime library for Wagoe framework: WebSocket-based real-time communication with JWT authentication", :group_name "com.wagoe", :jar_name "wagoe-realtime", :version "1.4.2"}
-{:created 1798187534428, :description "Multi-tenancy library for Wagoe framework: schema isolation, tenant resolution, provisioning", :group_name "com.wagoe", :jar_name "wagoe-tenant", :version "1.4.2"}
-{:created 1798187546933, :description "Full-text search library for Wagoe framework", :group_name "com.wagoe", :jar_name "wagoe-search", :version "1.4.2"}
-{:created 1798187559609, :description "External service adapters library for Wagoe framework", :group_name "com.wagoe", :jar_name "wagoe-external", :version "1.4.2"}
-{:created 1798187572162, :description "Email sending library for Wagoe framework: SMTP support, composition, validation", :group_name "com.wagoe", :jar_name "wagoe-email", :version "1.4.2"}
-{:created 1798187583988, :description "PSP abstraction for Wagoe framework: multi-provider payment processing (Mollie, Stripe, Mock), checkout flow, webhook verification", :group_name "com.wagoe", :jar_name "wagoe-payments", :version "1.4.2"}
-{:created 1798187607800, :description "PDF and Excel report generation for Wagoe framework: Hiccup templates, declarative sections, async via jobs module", :group_name "com.wagoe", :jar_name "wagoe-reports", :version "1.4.2"}
-{:created 1798187631594, :description "Shared UI style library for Wagoe framework: CSS/JS bundles and assets", :group_name "com.wagoe", :jar_name "wagoe-ui-style", :version "1.4.2"}
-{:created 1798187643909, :description "Shared UI library for Wagoe framework: layout, components, Hiccup rendering helpers", :group_name "com.wagoe", :jar_name "wagoe-shared-ui", :version "1.4.2"}
-{:created 1798187656691, :description "User management library for Wagoe framework: authentication, sessions, MFA", :group_name "com.wagoe", :jar_name "wagoe-user", :version "1.4.2"}
-{:created 1798187669380, :description "Workflow orchestration library for Wagoe framework", :group_name "com.wagoe", :jar_name "wagoe-workflow", :version "1.4.2"}
 {:created 1798187694824, :description "Admin interface library for Wagoe framework: auto-CRUD, schema introspection", :group_name "com.wagoe", :jar_name "wagoe-admin", :version "1.4.2"}
 {:created 1798188146621, :description "Pure-Clojure spreadsheet interpreter — formulas, dynamic arrays, LET/LAMBDA, tables, 3D refs. Cross-platform (Clojure + ClojureScript).", :group_name "org.replikativ", :jar_name "rechentafel", :version "0.1.12"}
 {:created 1798190824193, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2063"}
@@ -207,7 +186,6 @@
 {:created 1798408387053, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-fressian", :version "0.2.3"}
 {:created 1798408418061, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-weave", :version "0.4.11"}
 {:created 1798408442492, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-yggdrasil-storage", :version "0.1.4"}
-{:created 1798408515791, :description "A Clojure wrapper for Java's structured concurrency.", :group_name "com.github.seancorfield", :jar_name "structured", :version "0.0.1-SNAPSHOT"}
 {:created 1798408606431, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-elm", :version "0.1.10"}
 {:created 1798408712429, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-repl", :version "0.1.2"}
 {:created 1798408861386, :description "Linux machines as immutable values, on gVisor, and programs in them whose effects are answered outside.", :group_name "org.replikativ", :jar_name "ableger", :version "0.1.39"}
@@ -254,3 +232,25 @@
 {:created 1798422395705, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.2.451"}
 {:created 1798422409584, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.2.451"}
 {:created 1798422736695, :description "Generate malli schemas from an applied PostgreSQL schema", :group_name "io.github.chaploud", :jar_name "pgmalli", :version "0.4.5"}
+{:created 1798423568996, :description "im.ttalk clj-http - general-purpose zero-dependency HTTP client on java.net.http (request / async / line streaming / SSE / proxy)", :group_name "im.ttalk", :jar_name "clj-http", :version "1.4.2"}
+{:created 1798423580114, :description "im.ttalk clj-http-apache - optional Apache HttpClient 5 async transport", :group_name "im.ttalk", :jar_name "clj-http-apache", :version "1.4.2"}
+{:created 1798423591053, :description "im.ttalk clj-http-netty - optional Netty HTTP/1.1 transport", :group_name "im.ttalk", :jar_name "clj-http-netty", :version "1.4.2"}
+{:created 1798423602269, :description "clj-agent Core - ChatClient / ChatModel 原语与协议（对齐 Spring AI 命名）", :group_name "im.ttalk", :jar_name "clj-agent-core", :version "1.4.2"}
+{:created 1798423613501, :description "clj-agent Client - Agent runtime (client / ReAct loop / memory / subagent)", :group_name "im.ttalk", :jar_name "clj-agent-client", :version "1.4.2"}
+{:created 1798423624331, :description "clj-agent LLM - LLM Provider Abstraction Module", :group_name "im.ttalk", :jar_name "clj-agent-provider", :version "1.4.2"}
+{:created 1798423635121, :description "clj-agent MCP - Model Context Protocol client + server (Streamable HTTP / stdio)", :group_name "im.ttalk", :jar_name "clj-agent-mcp", :version "1.4.2"}
+{:created 1798423645571, :description "clj-agent AGUI - Agent runtime backend (run registry / event stream / AG-UI codec)", :group_name "im.ttalk", :jar_name "clj-agent-agui", :version "1.4.2"}
+{:created 1798423656021, :description "clj-agent A2A - Agent2Agent protocol 1.0 (tasks / store & executor adapters / framework-neutral endpoint / client)", :group_name "im.ttalk", :jar_name "clj-agent-a2a", :version "1.4.2"}
+{:created 1798423666370, :description "clj-agent Tools - workspace coding tools for agents (files / edit / apply_patch / exec / web_fetch)", :group_name "im.ttalk", :jar_name "clj-agent-tools", :version "1.4.2"}
+{:created 1798423676667, :description "clj-agent Server Core - Ring HTTP basics (routing / guard / origin / SSE / adapter shims) and the MCP Streamable HTTP endpoint with server push", :group_name "im.ttalk", :jar_name "clj-agent-server-core", :version "1.4.2"}
+{:created 1798423687045, :description "clj-agent Server - AG-UI and A2A HTTP endpoints as Ring handlers (depends on clj-agent-server-core for routing / guard / SSE / MCP)", :group_name "im.ttalk", :jar_name "clj-agent-server", :version "1.4.2"}
+{:created 1798423697318, :description "clj-agent Server Jetty - default Jetty 12 adapter/host for clj-agent-server-core / clj-agent-server", :group_name "im.ttalk", :jar_name "clj-agent-server-jetty", :version "1.4.2"}
+{:created 1798423699892, :description "A Clojure wrapper for Java's structured concurrency.", :group_name "com.github.seancorfield", :jar_name "structured", :version "0.0.1-SNAPSHOT"}
+{:created 1798425670205, :description "SuperCollider's server as a library (libscsynth), its UGen plugins and its C API, and its language (sclang), for jank.", :group_name "io.github.pfeodrippe", :jar_name "supercollider-sys", :version "2026.12.28-1486752"}
+{:created 1798425677397, :description "Utils for writing more jank than C++.", :group_name "io.github.pfeodrippe", :jar_name "jankifier", :version "2026.12.28-1486752"}
+{:created 1798425684565, :description "Prove theorems about jank functions with Lean 4, in the same process and from the same REPL.", :group_name "io.github.pfeodrippe", :jar_name "jank2lean", :version "2026.12.28-1486752"}
+{:created 1798425691749, :description "Raft consensus for jank programs, its code proved in Lean 4.", :group_name "io.github.pfeodrippe", :jar_name "raft", :version "2026.12.28-1486752"}
+{:created 1798425698898, :description "A small replicated database for jank programs, its code proved in Lean 4.", :group_name "io.github.pfeodrippe", :jar_name "db", :version "2026.12.28-1486752"}
+{:created 1798425705916, :description "A window of cards (Dear ImGui) following a jank REPL: each evaluation drawn by what its value is.", :group_name "io.github.pfeodrippe", :jar_name "cards", :version "2026.12.28-1486752"}
+{:created 1798425713341, :description "Sound from jank: SuperCollider's server in the process (supercollider-sys), driven from the REPL.", :group_name "io.github.pfeodrippe", :jar_name "bomsom", :version "2026.12.28-1486752"}
+{:created 1798425720894, :description "bomsom's cards for the cards window: the server, its levels, a scope, a spectrum and the synths with their controls, drawn every frame.", :group_name "io.github.pfeodrippe", :jar_name "bomsom-viz", :version "2026.12.28-1486752"}
