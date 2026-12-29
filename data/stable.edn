@@ -1,7 +1,3 @@
-{:created 1798408861386, :description "Linux machines as immutable values, on gVisor, and programs in them whose effects are answered outside.", :group_name "org.replikativ", :jar_name "ableger", :version "0.1.39"}
-{:created 1798408866696, :description "Archives of Ableger's machines in any konserve store.", :group_name "org.replikativ", :jar_name "ableger-konserve", :version "0.1.39"}
-{:created 1798408871679, :description "Programs in Ableger's machines as Foerster models.", :group_name "org.replikativ", :jar_name "ableger-foerster", :version "0.1.39"}
-{:created 1798408876650, :description "Programs of Dvergr's rooms in Ableger's machines.", :group_name "org.replikativ", :jar_name "ableger-dvergr", :version "0.1.39"}
 {:created 1798408922969, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-help", :version "0.2.5"}
 {:created 1798408956558, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-dsl", :version "0.8.6"}
 {:created 1798409745281, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-di", :version "0.5.6"}
@@ -254,3 +250,7 @@
 {:created 1798553830001, :description "Pagination for Reagent tables whose markup you write yourself, over a loaded list or pages from a server.", :group_name "io.github.bangmodcloud", :jar_name "reagent-datatable", :version "0.10.0"}
 {:created 1798556071010, :description "Linearizability checker", :group_name "knossos", :jar_name "knossos", :version "0.3.18"}
 {:created 1798556178740, :description "A Clojure wrapper for Java's structured concurrency.", :group_name "com.github.seancorfield", :jar_name "structured", :version "0.0.1"}
+{:created 1798559217868, :description "Markdown parser", :group_name "markdown-clj", :jar_name "markdown-clj", :version "1.12.20"}
+{:created 1798559358178, :description "A library for working with Jepsen's histories of concurrent systems.", :group_name "io.jepsen", :jar_name "history", :version "0.1.10"}
+{:created 1798559548129, :description "Generates Jepsen histories from simulated databases, for testing safety checkers", :group_name "io.jepsen", :jar_name "history.sim", :version "0.1.6"}
+{:created 1798560072334, :description "Pure functional generators for Jepsen tests", :group_name "io.jepsen", :jar_name "generator", :version "0.1.10"}
