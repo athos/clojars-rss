@@ -4,7 +4,17 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Wed, 30 Dec 2026 14:02:18 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 15:01:54 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/io.github.manetu/mpe-knowledge/versions/1.5.4</guid>
+    <title>[io.github.manetu/mpe-knowledge &quot;1.5.4&quot;]</title>
+    <link>https://clojars.org/io.github.manetu/mpe-knowledge/versions/1.5.4</link>
+    <description>Pre-built knowledge artifact (embeddings index + curated baseline) for
+    Manetu PolicyEngine LLM tooling.  The JAR bundles the static files under
+    knowledge/ so they can be fetched as a Maven dependency and embedded in
+    agent deployments without requiring a Python runtime at runtime.</description>
+    <pubDate>Wed, 30 Dec 2026 14:35:51 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/io.github.pfeodrippe/bomsom-viz/versions/2026.12.30-280fa97</guid>
     <title>[io.github.pfeodrippe/bomsom-viz &quot;2026.12.30-280fa97&quot;]</title>
@@ -1789,13 +1799,6 @@
     <link>https://clojars.org/io.github.pfeodrippe/jank2lean/versions/2026.12.28-0b86605</link>
     <description>Prove theorems about jank functions with Lean 4, in the same process and from the same REPL.</description>
     <pubDate>Mon, 28 Dec 2026 20:45:43 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.pfeodrippe/jankifier/versions/2026.12.28-0b86605</guid>
-    <title>[io.github.pfeodrippe/jankifier &quot;2026.12.28-0b86605&quot;]</title>
-    <link>https://clojars.org/io.github.pfeodrippe/jankifier/versions/2026.12.28-0b86605</link>
-    <description>Utils for writing more jank than C++.</description>
-    <pubDate>Mon, 28 Dec 2026 20:45:36 +0000</pubDate>
   </item>
   </channel>
 </rss>
