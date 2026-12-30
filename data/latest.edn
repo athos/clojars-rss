@@ -1,15 +1,3 @@
-{:created 1798412932808, :description "edn bindings for the google-cloud-tasks sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.tasks", :version "2.106.0.0"}
-{:created 1798414386745, :description nil, :group_name "io.github.hive-agi", :jar_name "murmuration", :version "0.1.0"}
-{:created 1798415410625, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-domain", :version "0.5.3"}
-{:created 1798417619118, :description "A Clojure library for Model Context Protocol Servers", :group_name "org.clojars.roklenarcic", :jar_name "mcp-server", :version "1.0.97-beta1"}
-{:created 1798417639288, :description "ClojureScript helpers for building MCP Apps", :group_name "org.clojars.roklenarcic", :jar_name "mcp-apps", :version "1.0.97-beta1"}
-{:created 1798421701578, :description "Reactive computation you can fork. Incremental reactive computation for Clojure/ClojureScript with cached spins, mutable signals, copy-on-write forking, and a typed delta algebra.", :group_name "org.replikativ", :jar_name "spindel", :version "0.2.237"}
-{:created 1798422395705, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.2.451"}
-{:created 1798422409584, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.2.451"}
-{:created 1798422736695, :description "Generate malli schemas from an applied PostgreSQL schema", :group_name "io.github.chaploud", :jar_name "pgmalli", :version "0.4.5"}
-{:created 1798423568996, :description "im.ttalk clj-http - general-purpose zero-dependency HTTP client on java.net.http (request / async / line streaming / SSE / proxy)", :group_name "im.ttalk", :jar_name "clj-http", :version "1.4.2"}
-{:created 1798423580114, :description "im.ttalk clj-http-apache - optional Apache HttpClient 5 async transport", :group_name "im.ttalk", :jar_name "clj-http-apache", :version "1.4.2"}
-{:created 1798423591053, :description "im.ttalk clj-http-netty - optional Netty HTTP/1.1 transport", :group_name "im.ttalk", :jar_name "clj-http-netty", :version "1.4.2"}
 {:created 1798423602269, :description "clj-agent Core - ChatClient / ChatModel 原语与协议（对齐 Spring AI 命名）", :group_name "im.ttalk", :jar_name "clj-agent-core", :version "1.4.2"}
 {:created 1798423613501, :description "clj-agent Client - Agent runtime (client / ReAct loop / memory / subagent)", :group_name "im.ttalk", :jar_name "clj-agent-client", :version "1.4.2"}
 {:created 1798423624331, :description "clj-agent LLM - LLM Provider Abstraction Module", :group_name "im.ttalk", :jar_name "clj-agent-provider", :version "1.4.2"}
@@ -254,3 +242,15 @@
 {:created 1798587905549, :description "A window of cards (Dear ImGui) following a jank REPL: each evaluation drawn by what its value is.", :group_name "io.github.pfeodrippe", :jar_name "cards", :version "2026.12.29-e038a9c"}
 {:created 1798587913594, :description "Sound from jank: SuperCollider's server in the process (supercollider-sys), driven from the REPL.", :group_name "io.github.pfeodrippe", :jar_name "bomsom", :version "2026.12.29-e038a9c"}
 {:created 1798587921571, :description "bomsom's cards for the cards window: the server, its levels, a scope, a spectrum and the synths with their controls, drawn every frame.", :group_name "io.github.pfeodrippe", :jar_name "bomsom-viz", :version "2026.12.29-e038a9c"}
+{:created 1798591654046, :description "Form state, validation and field arrays for Reagent.", :group_name "io.github.bangmodcloud", :jar_name "reagent-form", :version "0.10.1"}
+{:created 1798591661086, :description "Declarative HTTP/SSE API client for ClojureScript, with re-frame integration.", :group_name "io.github.bangmodcloud", :jar_name "reagent-http-api", :version "0.10.1"}
+{:created 1798591667586, :description "bidi + pushy routing for Reagent/re-frame single-page apps.", :group_name "io.github.bangmodcloud", :jar_name "reagent-router", :version "0.10.1"}
+{:created 1798591673585, :description "Pagination for Reagent tables whose markup you write yourself, over a loaded list or pages from a server.", :group_name "io.github.bangmodcloud", :jar_name "reagent-datatable", :version "0.10.1"}
+{:created 1798592362472, :description "SuperCollider's server as a library (libscsynth), its UGen plugins and its C API, and its language (sclang), for jank.", :group_name "io.github.pfeodrippe", :jar_name "supercollider-sys", :version "2026.12.30-6645daa"}
+{:created 1798592369136, :description "Utils for writing more jank than C++.", :group_name "io.github.pfeodrippe", :jar_name "jankifier", :version "2026.12.30-6645daa"}
+{:created 1798592375929, :description "Prove theorems about jank functions with Lean 4, in the same process and from the same REPL.", :group_name "io.github.pfeodrippe", :jar_name "jank2lean", :version "2026.12.30-6645daa"}
+{:created 1798592382599, :description "Raft consensus for jank programs, its code proved in Lean 4.", :group_name "io.github.pfeodrippe", :jar_name "raft", :version "2026.12.30-6645daa"}
+{:created 1798592389273, :description "A small replicated database for jank programs, its code proved in Lean 4.", :group_name "io.github.pfeodrippe", :jar_name "db", :version "2026.12.30-6645daa"}
+{:created 1798592396085, :description "A window of cards (Dear ImGui) following a jank REPL: each evaluation drawn by what its value is.", :group_name "io.github.pfeodrippe", :jar_name "cards", :version "2026.12.30-6645daa"}
+{:created 1798592403738, :description "Sound from jank: SuperCollider's server in the process (supercollider-sys), driven from the REPL.", :group_name "io.github.pfeodrippe", :jar_name "bomsom", :version "2026.12.30-6645daa"}
+{:created 1798592410632, :description "bomsom's cards for the cards window: the server, its levels, a scope, a spectrum and the synths with their controls, drawn every frame.", :group_name "io.github.pfeodrippe", :jar_name "bomsom-viz", :version "2026.12.30-6645daa"}
