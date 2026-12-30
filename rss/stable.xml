@@ -4,7 +4,63 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Tue, 29 Dec 2026 23:01:52 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 00:04:32 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/io.github.pfeodrippe/bomsom-viz/versions/2026.12.29-e038a9c</guid>
+    <title>[io.github.pfeodrippe/bomsom-viz &quot;2026.12.29-e038a9c&quot;]</title>
+    <link>https://clojars.org/io.github.pfeodrippe/bomsom-viz/versions/2026.12.29-e038a9c</link>
+    <description>bomsom&#39;s cards for the cards window: the server, its levels, a scope, a spectrum and the synths with their controls, drawn every frame.</description>
+    <pubDate>Tue, 29 Dec 2026 23:45:21 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/io.github.pfeodrippe/bomsom/versions/2026.12.29-e038a9c</guid>
+    <title>[io.github.pfeodrippe/bomsom &quot;2026.12.29-e038a9c&quot;]</title>
+    <link>https://clojars.org/io.github.pfeodrippe/bomsom/versions/2026.12.29-e038a9c</link>
+    <description>Sound from jank: SuperCollider&#39;s server in the process (supercollider-sys), driven from the REPL.</description>
+    <pubDate>Tue, 29 Dec 2026 23:45:13 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/io.github.pfeodrippe/cards/versions/2026.12.29-e038a9c</guid>
+    <title>[io.github.pfeodrippe/cards &quot;2026.12.29-e038a9c&quot;]</title>
+    <link>https://clojars.org/io.github.pfeodrippe/cards/versions/2026.12.29-e038a9c</link>
+    <description>A window of cards (Dear ImGui) following a jank REPL: each evaluation drawn by what its value is.</description>
+    <pubDate>Tue, 29 Dec 2026 23:45:05 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/io.github.pfeodrippe/db/versions/2026.12.29-e038a9c</guid>
+    <title>[io.github.pfeodrippe/db &quot;2026.12.29-e038a9c&quot;]</title>
+    <link>https://clojars.org/io.github.pfeodrippe/db/versions/2026.12.29-e038a9c</link>
+    <description>A small replicated database for jank programs, its code proved in Lean 4.</description>
+    <pubDate>Tue, 29 Dec 2026 23:44:57 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/io.github.pfeodrippe/raft/versions/2026.12.29-e038a9c</guid>
+    <title>[io.github.pfeodrippe/raft &quot;2026.12.29-e038a9c&quot;]</title>
+    <link>https://clojars.org/io.github.pfeodrippe/raft/versions/2026.12.29-e038a9c</link>
+    <description>Raft consensus for jank programs, its code proved in Lean 4.</description>
+    <pubDate>Tue, 29 Dec 2026 23:44:49 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/io.github.pfeodrippe/jank2lean/versions/2026.12.29-e038a9c</guid>
+    <title>[io.github.pfeodrippe/jank2lean &quot;2026.12.29-e038a9c&quot;]</title>
+    <link>https://clojars.org/io.github.pfeodrippe/jank2lean/versions/2026.12.29-e038a9c</link>
+    <description>Prove theorems about jank functions with Lean 4, in the same process and from the same REPL.</description>
+    <pubDate>Tue, 29 Dec 2026 23:44:41 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/io.github.pfeodrippe/jankifier/versions/2026.12.29-e038a9c</guid>
+    <title>[io.github.pfeodrippe/jankifier &quot;2026.12.29-e038a9c&quot;]</title>
+    <link>https://clojars.org/io.github.pfeodrippe/jankifier/versions/2026.12.29-e038a9c</link>
+    <description>Utils for writing more jank than C++.</description>
+    <pubDate>Tue, 29 Dec 2026 23:44:33 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/io.github.pfeodrippe/supercollider-sys/versions/2026.12.29-e038a9c</guid>
+    <title>[io.github.pfeodrippe/supercollider-sys &quot;2026.12.29-e038a9c&quot;]</title>
+    <link>https://clojars.org/io.github.pfeodrippe/supercollider-sys/versions/2026.12.29-e038a9c</link>
+    <description>SuperCollider&#39;s server as a library (libscsynth), its UGen plugins and its C API, and its language (sclang), for jank.</description>
+    <pubDate>Tue, 29 Dec 2026 23:44:25 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/io.jepsen/redis/versions/0.2.1</guid>
     <title>[io.jepsen/redis &quot;0.2.1&quot;]</title>
@@ -1740,62 +1796,6 @@
     <link>https://clojars.org/com.github.pkpkpk/gcp.secretmanager/versions/2.106.0.0</link>
     <description>edn bindings for the google-cloud-secretmanager sdk</description>
     <pubDate>Sun, 27 Dec 2026 23:08:05 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.github.pkpkpk/gcp.scheduler/versions/2.106.0.0</guid>
-    <title>[com.github.pkpkpk/gcp.scheduler &quot;2.106.0.0&quot;]</title>
-    <link>https://clojars.org/com.github.pkpkpk/gcp.scheduler/versions/2.106.0.0</link>
-    <description>edn bindings for the google-cloud-scheduler sdk</description>
-    <pubDate>Sun, 27 Dec 2026 23:07:53 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.github.pkpkpk/gcp.run/versions/0.106.0.0</guid>
-    <title>[com.github.pkpkpk/gcp.run &quot;0.106.0.0&quot;]</title>
-    <link>https://clojars.org/com.github.pkpkpk/gcp.run/versions/0.106.0.0</link>
-    <description>edn bindings for the google-cloud-run sdk</description>
-    <pubDate>Sun, 27 Dec 2026 23:07:44 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.github.pkpkpk/gcp.pubsub/versions/1.164.0.1</guid>
-    <title>[com.github.pkpkpk/gcp.pubsub &quot;1.164.0.1&quot;]</title>
-    <link>https://clojars.org/com.github.pkpkpk/gcp.pubsub/versions/1.164.0.1</link>
-    <description>edn bindings for the google-cloud-pubsub sdk</description>
-    <pubDate>Sun, 27 Dec 2026 23:07:15 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.github.pkpkpk/gcp.logging/versions/3.47.0.1</guid>
-    <title>[com.github.pkpkpk/gcp.logging &quot;3.47.0.1&quot;]</title>
-    <link>https://clojars.org/com.github.pkpkpk/gcp.logging/versions/3.47.0.1</link>
-    <description>edn bindings for the google-cloud-logging sdk</description>
-    <pubDate>Sun, 27 Dec 2026 23:06:57 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.github.pkpkpk/gcp.iam-policy/versions/1.103.0.1</guid>
-    <title>[com.github.pkpkpk/gcp.iam-policy &quot;1.103.0.1&quot;]</title>
-    <link>https://clojars.org/com.github.pkpkpk/gcp.iam-policy/versions/1.103.0.1</link>
-    <description>edn bindings for the google-iam-policy sdk</description>
-    <pubDate>Sun, 27 Dec 2026 23:06:47 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.github.pkpkpk/gcp.iam-credentials/versions/2.106.0.1</guid>
-    <title>[com.github.pkpkpk/gcp.iam-credentials &quot;2.106.0.1&quot;]</title>
-    <link>https://clojars.org/com.github.pkpkpk/gcp.iam-credentials/versions/2.106.0.1</link>
-    <description>edn bindings for the google-cloud-iamcredentials sdk</description>
-    <pubDate>Sun, 27 Dec 2026 23:06:32 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.github.pkpkpk/gcp.iam-admin/versions/3.101.0.1</guid>
-    <title>[com.github.pkpkpk/gcp.iam-admin &quot;3.101.0.1&quot;]</title>
-    <link>https://clojars.org/com.github.pkpkpk/gcp.iam-admin/versions/3.101.0.1</link>
-    <description>edn bindings for the google-iam-admin sdk</description>
-    <pubDate>Sun, 27 Dec 2026 23:06:22 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/com.github.pkpkpk/gcp.genai/versions/2.12.0.1</guid>
-    <title>[com.github.pkpkpk/gcp.genai &quot;2.12.0.1&quot;]</title>
-    <link>https://clojars.org/com.github.pkpkpk/gcp.genai/versions/2.12.0.1</link>
-    <description>edn bindings for the google-genai sdk</description>
-    <pubDate>Sun, 27 Dec 2026 23:06:09 +0000</pubDate>
   </item>
   </channel>
 </rss>
