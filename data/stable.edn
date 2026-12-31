@@ -1,18 +1,3 @@
-{:created 1798518547166, :description "bomsom's cards for the cards window: the server, its levels, a scope, a spectrum and the synths with their controls, drawn every frame.", :group_name "io.github.pfeodrippe", :jar_name "bomsom-viz", :version "2026.12.29-da4052e"}
-{:created 1798519181676, :description "Статический справочник по биметаллическим ленточным полотнам M42 и M51: состав, твёрдость, области применения и сравнение марок. Автор: Камышенко Андрей Владимирович, ООО «Станкоторг».", :group_name "io.github.stankotorgm-creator", :jar_name "bandsaw-m42-m51-reference", :version "0.1.0"}
-{:created 1798520915347, :description "Inspectable Plan-IR GraphQL engine for JVM Clojure with a Lean 4 verified kernel.", :group_name "io.github.conao3", :jar_name "grafir", :version "0.4.0"}
-{:created 1798520920498, :description "PostgreSQL read-query batch SQL adapter for grafir.", :group_name "io.github.conao3", :jar_name "grafir-pg", :version "0.4.0"}
-{:created 1798523199890, :description "Inspectable DynamoDB adapter and AWS Lambda runtime helper for grafir with a Lean 4 verified access kernel.", :group_name "io.github.conao3", :jar_name "grafir-ddb", :version "0.2.0"}
-{:created 1798525654470, :description "SuperCollider's server as a library (libscsynth), its UGen plugins and its C API, and its language (sclang), for jank.", :group_name "io.github.pfeodrippe", :jar_name "supercollider-sys", :version "2026.12.29-abf801d"}
-{:created 1798525661412, :description "Utils for writing more jank than C++.", :group_name "io.github.pfeodrippe", :jar_name "jankifier", :version "2026.12.29-abf801d"}
-{:created 1798525668399, :description "Prove theorems about jank functions with Lean 4, in the same process and from the same REPL.", :group_name "io.github.pfeodrippe", :jar_name "jank2lean", :version "2026.12.29-abf801d"}
-{:created 1798525675381, :description "Raft consensus for jank programs, its code proved in Lean 4.", :group_name "io.github.pfeodrippe", :jar_name "raft", :version "2026.12.29-abf801d"}
-{:created 1798525682356, :description "A small replicated database for jank programs, its code proved in Lean 4.", :group_name "io.github.pfeodrippe", :jar_name "db", :version "2026.12.29-abf801d"}
-{:created 1798525689276, :description "A window of cards (Dear ImGui) following a jank REPL: each evaluation drawn by what its value is.", :group_name "io.github.pfeodrippe", :jar_name "cards", :version "2026.12.29-abf801d"}
-{:created 1798525696263, :description "Sound from jank: SuperCollider's server in the process (supercollider-sys), driven from the REPL.", :group_name "io.github.pfeodrippe", :jar_name "bomsom", :version "2026.12.29-abf801d"}
-{:created 1798525703003, :description "bomsom's cards for the cards window: the server, its levels, a scope, a spectrum and the synths with their controls, drawn every frame.", :group_name "io.github.pfeodrippe", :jar_name "bomsom-viz", :version "2026.12.29-abf801d"}
-{:created 1798527402482, :description "A Clojure library for SEC EDGAR — filings, financials, and XBRL data, ready for research.", :group_name "com.github.clojure-finance", :jar_name "edgarjure", :version "0.5.16"}
-{:created 1798528099063, :description "Declarative local neighborhood search for Clojure, built on JAMES", :group_name "com.github.engelberg", :jar_name "mister-rogers", :version "1.0.0"}
 {:created 1798528813075, :description "Linux machines as immutable values, on gVisor, and programs in them whose effects are answered outside.", :group_name "org.replikativ", :jar_name "ableger", :version "0.1.41"}
 {:created 1798528817900, :description "Archives of Ableger's machines in any konserve store.", :group_name "org.replikativ", :jar_name "ableger-konserve", :version "0.1.41"}
 {:created 1798528822633, :description "Programs in Ableger's machines as Foerster models.", :group_name "org.replikativ", :jar_name "ableger-foerster", :version "0.1.41"}
@@ -254,3 +239,18 @@
 {:created 1798675064178, :description "Static web generator with hot-code reloading in development", :group_name "orgpad", :jar_name "volcano", :version "0.2.2"}
 {:created 1798675158177, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2084"}
 {:created 1798675214642, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2084"}
+{:created 1798677796625, :description "SIMD-accelerated columnar analytics for the JVM", :group_name "org.replikativ", :jar_name "stratum", :version "0.3.94"}
+{:created 1798677954286, :description nil, :group_name "org.replikativ", :jar_name "konserve-lmdb", :version "0.1.26"}
+{:created 1798678179995, :description "Copy-on-write branching for Apache Lucene with Git-like semantics", :group_name "org.replikativ", :jar_name "scriptum", :version "0.1.38"}
+{:created 1798678561965, :description "Durable cross-platform key-value store protocol with core.async.", :group_name "org.replikativ", :jar_name "konserve", :version "0.9.430"}
+{:created 1798678573853, :description "Persistent vector database with version control for the JVM", :group_name "org.replikativ", :jar_name "proximum", :version "0.1.54"}
+{:created 1798678637132, :description "Unified copy-on-write memory model protocols for heterogeneous storage systems", :group_name "org.replikativ", :jar_name "yggdrasil", :version "0.5.77"}
+{:created 1798678646678, :description "Spring AI VectorStore adapter for proximum", :group_name "org.replikativ", :jar_name "proximum-spring-ai", :version "0.1.54"}
+{:created 1798678655589, :description "LangChain4j EmbeddingStore adapter for proximum", :group_name "org.replikativ", :jar_name "proximum-langchain4j", :version "0.1.54"}
+{:created 1798678722367, :description "Konserve DynamoDB Backend", :group_name "org.replikativ", :jar_name "konserve-dynamodb", :version "0.1.39"}
+{:created 1798678732380, :description "Konserve Redis Backend", :group_name "org.replikativ", :jar_name "konserve-redis", :version "0.1.33"}
+{:created 1798678775590, :description "Azure Blob Storage backend for konserve", :group_name "org.replikativ", :jar_name "konserve-azure-blob", :version "0.1.8"}
+{:created 1798678794271, :description "Konserve RocksDB Backend", :group_name "org.replikativ", :jar_name "konserve-rocksdb", :version "0.2.30"}
+{:created 1798678800392, :description "A generic JDBC backend for konserve.", :group_name "org.replikativ", :jar_name "konserve-jdbc", :version "0.2.106"}
+{:created 1798678890535, :description "Konserve S3 Backend", :group_name "org.replikativ", :jar_name "konserve-s3", :version "0.1.51"}
+{:created 1798678913349, :description "Konserve GCS Backend", :group_name "org.replikativ", :jar_name "konserve-gcs", :version "0.1.26"}
