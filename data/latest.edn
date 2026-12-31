@@ -1,27 +1,3 @@
-{:created 1798612090248, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2083"}
-{:created 1798612137533, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.2.463"}
-{:created 1798612142227, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2083"}
-{:created 1798612152842, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.2.463"}
-{:created 1798612680273, :description "SuperCollider's server as a library (libscsynth), its UGen plugins and its C API, and its language (sclang), for jank.", :group_name "io.github.pfeodrippe", :jar_name "supercollider-sys", :version "2026.12.30-8d1a535"}
-{:created 1798612687202, :description "Utils for writing more jank than C++.", :group_name "io.github.pfeodrippe", :jar_name "jankifier", :version "2026.12.30-8d1a535"}
-{:created 1798612694039, :description "Prove theorems about jank functions with Lean 4, in the same process and from the same REPL.", :group_name "io.github.pfeodrippe", :jar_name "jank2lean", :version "2026.12.30-8d1a535"}
-{:created 1798612700867, :description "Raft consensus for jank programs, its code proved in Lean 4.", :group_name "io.github.pfeodrippe", :jar_name "raft", :version "2026.12.30-8d1a535"}
-{:created 1798612707591, :description "A small replicated database for jank programs, its code proved in Lean 4.", :group_name "io.github.pfeodrippe", :jar_name "db", :version "2026.12.30-8d1a535"}
-{:created 1798612714692, :description "A window of cards (Dear ImGui) following a jank REPL: each evaluation drawn by what its value is.", :group_name "io.github.pfeodrippe", :jar_name "cards", :version "2026.12.30-8d1a535"}
-{:created 1798612721478, :description "Sound from jank: SuperCollider's server in the process (supercollider-sys), driven from the REPL.", :group_name "io.github.pfeodrippe", :jar_name "bomsom", :version "2026.12.30-8d1a535"}
-{:created 1798612728165, :description "bomsom's cards for the cards window: the server, its levels, a scope, a spectrum and the synths with their controls, drawn every frame.", :group_name "io.github.pfeodrippe", :jar_name "bomsom-viz", :version "2026.12.30-8d1a535"}
-{:created 1798613704456, :description "Idiomatic Clojure wrapper over the official OpenAI Java SDK.", :group_name "net.clojars.savya", :jar_name "openai-clj", :version "1.10.1"}
-{:created 1798613992239, :description "Idiomatic Clojure wrapper over the official Anthropic Java SDK", :group_name "net.clojars.savya", :jar_name "anthropic-clj", :version "2.0.1"}
-{:created 1798614290002, :description "PostgreSQL helpers for Clojure: environment- and .pgpass-aware connection specs, HikariCP pooling, and next.jdbc type coercion for JSON/JSONB, arrays, inet and enums. PostGIS support lives in the psql-clj-gis companion.", :group_name "net.clojars.savya", :jar_name "psql-clj", :version "2.4.12"}
-{:created 1798614303087, :description "AWS RDS/Aurora IAM authentication for psql-clj: build a db-spec whose password is a short-lived RDS IAM auth token.", :group_name "net.clojars.savya", :jar_name "psql-clj-aws", :version "3.0.11"}
-{:created 1798618278528, :description "Linux machines as immutable values, on gVisor, and programs in them whose effects are answered outside.", :group_name "org.replikativ", :jar_name "ableger", :version "0.1.45"}
-{:created 1798618283344, :description "Archives of Ableger's machines in any konserve store.", :group_name "org.replikativ", :jar_name "ableger-konserve", :version "0.1.45"}
-{:created 1798618288055, :description "Programs in Ableger's machines as Foerster models.", :group_name "org.replikativ", :jar_name "ableger-foerster", :version "0.1.45"}
-{:created 1798618292821, :description "Programs of Dvergr's rooms in Ableger's machines.", :group_name "org.replikativ", :jar_name "ableger-dvergr", :version "0.1.45"}
-{:created 1798619654615, :description "im.ttalk clj-http - general-purpose zero-dependency HTTP client on java.net.http (request / async / line streaming / SSE / proxy)", :group_name "im.ttalk", :jar_name "clj-http", :version "1.5.0"}
-{:created 1798619665511, :description "im.ttalk clj-http-apache - optional Apache HttpClient 5 async transport", :group_name "im.ttalk", :jar_name "clj-http-apache", :version "1.5.0"}
-{:created 1798619675845, :description "im.ttalk clj-http-netty - optional Netty HTTP/1.1 transport", :group_name "im.ttalk", :jar_name "clj-http-netty", :version "1.5.0"}
-{:created 1798619686344, :description "clj-agent Core - ChatClient / ChatModel 原语与协议（对齐 Spring AI 命名）", :group_name "im.ttalk", :jar_name "clj-agent-core", :version "1.5.0"}
 {:created 1798619696956, :description "clj-agent Client - Agent runtime (client / ReAct loop / memory / subagent)", :group_name "im.ttalk", :jar_name "clj-agent-client", :version "1.5.0"}
 {:created 1798619707853, :description "clj-agent LLM - LLM Provider Abstraction Module", :group_name "im.ttalk", :jar_name "clj-agent-provider", :version "1.5.0"}
 {:created 1798619719067, :description "clj-agent MCP - Model Context Protocol client + server (Streamable HTTP / stdio)", :group_name "im.ttalk", :jar_name "clj-agent-mcp", :version "1.5.0"}
@@ -254,3 +230,27 @@
 {:created 1798750574550, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-addon", :version "1.1.19"}
 {:created 1798750857008, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-vessel", :version "0.2.8"}
 {:created 1798750897574, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-cabi", :version "0.1.2"}
+{:created 1798750915112, :description nil, :group_name "io.github.hive-agi", :jar_name "clj-kondo-mcp", :version "0.3.5"}
+{:created 1798750936809, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-kdenlive", :version "0.3.7"}
+{:created 1798751098262, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-proximum", :version "0.2.6"}
+{:created 1798751218226, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-qdrant", :version "0.2.11"}
+{:created 1798751257122, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-ttracking", :version "0.2.8"}
+{:created 1798751296005, :description nil, :group_name "io.github.hive-agi", :jar_name "scc-mcp", :version "0.2.5"}
+{:created 1798751505112, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-ansatz", :version "0.1.9"}
+{:created 1798751555614, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-carto-flow-vim", :version "0.2.6"}
+{:created 1798751675965, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-connectors", :version "0.2.7"}
+{:created 1798751794047, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-deepseek", :version "0.2.6"}
+{:created 1798751816641, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-cljs", :version "0.3.11"}
+{:created 1798752227831, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-olympus", :version "0.2.10"}
+{:created 1798752231888, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-overarch", :version "0.2.8"}
+{:created 1798752281149, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-milvus", :version "0.6.8"}
+{:created 1798752283161, :description nil, :group_name "io.github.hive-agi", :jar_name "basic-tools-mcp", :version "0.4.7"}
+{:created 1798752417865, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-gimp", :version "0.3.9"}
+{:created 1798752966388, :description "A log4j2 alternative to clojure.tools.logging.", :group_name "com.github.seancorfield", :jar_name "logging4j2", :version "1.0.11-SNAPSHOT"}
+{:created 1798753061665, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-tmux", :version "0.2.15"}
+{:created 1798753111535, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-claude", :version "0.2.7"}
+{:created 1798753326035, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-vscode", :version "0.2.5"}
+{:created 1798753513039, :description nil, :group_name "io.github.hive-agi", :jar_name "lsp-mcp", :version "0.7.6"}
+{:created 1798753708053, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-dirge", :version "0.2.7"}
+{:created 1798754158036, :description nil, :group_name "io.github.hive-agi", :jar_name "autonomous", :version "0.4.1"}
+{:created 1798754392552, :description "A Clojure library for Model Context Protocol Servers", :group_name "org.clojars.roklenarcic", :jar_name "mcp-server", :version "1.0.107-beta1"}
