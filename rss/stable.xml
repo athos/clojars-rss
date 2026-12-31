@@ -4,7 +4,59 @@
   <title>Clojars Latest Updates</title>
   <link>https://clojars.org/</link>
   <description>Unofficially generated RSS feed for libraries recently registered on Clojars</description>
-  <lastBuildDate>Thu, 31 Dec 2026 17:02:01 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 18:02:06 +0000</lastBuildDate>
+  <item>
+    <guid>https://clojars.org/io.github.manetu/mpe-knowledge/versions/1.5.7</guid>
+    <title>[io.github.manetu/mpe-knowledge &quot;1.5.7&quot;]</title>
+    <link>https://clojars.org/io.github.manetu/mpe-knowledge/versions/1.5.7</link>
+    <description>Pre-built knowledge artifact (embeddings index + curated baseline) for
+    Manetu PolicyEngine LLM tooling.  The JAR bundles the static files under
+    knowledge/ so they can be fetched as a Maven dependency and embedded in
+    agent deployments without requiring a Python runtime at runtime.</description>
+    <pubDate>Thu, 31 Dec 2026 17:55:46 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/io.github.hive-agi/hive-olympus-emacs/versions/0.1.2</guid>
+    <title>[io.github.hive-agi/hive-olympus-emacs &quot;0.1.2&quot;]</title>
+    <link>https://clojars.org/io.github.hive-agi/hive-olympus-emacs/versions/0.1.2</link>
+    <description></description>
+    <pubDate>Thu, 31 Dec 2026 17:37:14 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/org.clojars.roklenarcic/equibytes/versions/0.1.23</guid>
+    <title>[org.clojars.roklenarcic/equibytes &quot;0.1.23&quot;]</title>
+    <link>https://clojars.org/org.clojars.roklenarcic/equibytes/versions/0.1.23</link>
+    <description>Canonical byte serialization of Clojure values for deterministic hashing and comparison.</description>
+    <pubDate>Thu, 31 Dec 2026 17:33:47 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/io.github.hive-agi/hive-carto/versions/0.5.1</guid>
+    <title>[io.github.hive-agi/hive-carto &quot;0.5.1&quot;]</title>
+    <link>https://clojars.org/io.github.hive-agi/hive-carto/versions/0.5.1</link>
+    <description></description>
+    <pubDate>Thu, 31 Dec 2026 17:32:55 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/markdown-clj/versions/1.12.22</guid>
+    <title>[markdown-clj &quot;1.12.22&quot;]</title>
+    <link>https://clojars.org/markdown-clj/versions/1.12.22</link>
+    <description>Markdown parser</description>
+    <pubDate>Thu, 31 Dec 2026 17:28:13 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/io.github.hive-agi/hive-mcp/versions/1.21.7</guid>
+    <title>[io.github.hive-agi/hive-mcp &quot;1.21.7&quot;]</title>
+    <link>https://clojars.org/io.github.hive-agi/hive-mcp/versions/1.21.7</link>
+    <description></description>
+    <pubDate>Thu, 31 Dec 2026 17:04:43 +0000</pubDate>
+  </item>
+  <item>
+    <guid>https://clojars.org/io.github.hive-agi/hive-shape-bash/versions/0.2.1</guid>
+    <title>[io.github.hive-agi/hive-shape-bash &quot;0.2.1&quot;]</title>
+    <link>https://clojars.org/io.github.hive-agi/hive-shape-bash/versions/0.2.1</link>
+    <description></description>
+    <pubDate>Thu, 31 Dec 2026 17:02:11 +0000</pubDate>
+  </item>
   <item>
     <guid>https://clojars.org/io.github.hive-agi/hive-addon/versions/1.1.18</guid>
     <title>[io.github.hive-agi/hive-addon &quot;1.1.18&quot;]</title>
@@ -1756,55 +1808,6 @@
     <link>https://clojars.org/io.github.pfeodrippe/jank2lean/versions/2026.12.30-7c20a89</link>
     <description>Prove theorems about jank functions with Lean 4, in the same process and from the same REPL.</description>
     <pubDate>Wed, 30 Dec 2026 01:37:14 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.pfeodrippe/jankifier/versions/2026.12.30-7c20a89</guid>
-    <title>[io.github.pfeodrippe/jankifier &quot;2026.12.30-7c20a89&quot;]</title>
-    <link>https://clojars.org/io.github.pfeodrippe/jankifier/versions/2026.12.30-7c20a89</link>
-    <description>Utils for writing more jank than C++.</description>
-    <pubDate>Wed, 30 Dec 2026 01:37:07 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.pfeodrippe/supercollider-sys/versions/2026.12.30-7c20a89</guid>
-    <title>[io.github.pfeodrippe/supercollider-sys &quot;2026.12.30-7c20a89&quot;]</title>
-    <link>https://clojars.org/io.github.pfeodrippe/supercollider-sys/versions/2026.12.30-7c20a89</link>
-    <description>SuperCollider&#39;s server as a library (libscsynth), its UGen plugins and its C API, and its language (sclang), for jank.</description>
-    <pubDate>Wed, 30 Dec 2026 01:37:01 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.pfeodrippe/bomsom-viz/versions/2026.12.30-6645daa</guid>
-    <title>[io.github.pfeodrippe/bomsom-viz &quot;2026.12.30-6645daa&quot;]</title>
-    <link>https://clojars.org/io.github.pfeodrippe/bomsom-viz/versions/2026.12.30-6645daa</link>
-    <description>bomsom&#39;s cards for the cards window: the server, its levels, a scope, a spectrum and the synths with their controls, drawn every frame.</description>
-    <pubDate>Wed, 30 Dec 2026 01:00:10 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.pfeodrippe/bomsom/versions/2026.12.30-6645daa</guid>
-    <title>[io.github.pfeodrippe/bomsom &quot;2026.12.30-6645daa&quot;]</title>
-    <link>https://clojars.org/io.github.pfeodrippe/bomsom/versions/2026.12.30-6645daa</link>
-    <description>Sound from jank: SuperCollider&#39;s server in the process (supercollider-sys), driven from the REPL.</description>
-    <pubDate>Wed, 30 Dec 2026 01:00:03 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.pfeodrippe/cards/versions/2026.12.30-6645daa</guid>
-    <title>[io.github.pfeodrippe/cards &quot;2026.12.30-6645daa&quot;]</title>
-    <link>https://clojars.org/io.github.pfeodrippe/cards/versions/2026.12.30-6645daa</link>
-    <description>A window of cards (Dear ImGui) following a jank REPL: each evaluation drawn by what its value is.</description>
-    <pubDate>Wed, 30 Dec 2026 00:59:56 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.pfeodrippe/db/versions/2026.12.30-6645daa</guid>
-    <title>[io.github.pfeodrippe/db &quot;2026.12.30-6645daa&quot;]</title>
-    <link>https://clojars.org/io.github.pfeodrippe/db/versions/2026.12.30-6645daa</link>
-    <description>A small replicated database for jank programs, its code proved in Lean 4.</description>
-    <pubDate>Wed, 30 Dec 2026 00:59:49 +0000</pubDate>
-  </item>
-  <item>
-    <guid>https://clojars.org/io.github.pfeodrippe/raft/versions/2026.12.30-6645daa</guid>
-    <title>[io.github.pfeodrippe/raft &quot;2026.12.30-6645daa&quot;]</title>
-    <link>https://clojars.org/io.github.pfeodrippe/raft/versions/2026.12.30-6645daa</link>
-    <description>Raft consensus for jank programs, its code proved in Lean 4.</description>
-    <pubDate>Wed, 30 Dec 2026 00:59:42 +0000</pubDate>
   </item>
   </channel>
 </rss>
