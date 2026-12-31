@@ -1,18 +1,3 @@
-{:created 1798528822633, :description "Programs in Ableger's machines as Foerster models.", :group_name "org.replikativ", :jar_name "ableger-foerster", :version "0.1.41"}
-{:created 1798528827395, :description "Programs of Dvergr's rooms in Ableger's machines.", :group_name "org.replikativ", :jar_name "ableger-dvergr", :version "0.1.41"}
-{:created 1798528921982, :description "SuperCollider's server as a library (libscsynth), its UGen plugins and its C API, and its language (sclang), for jank.", :group_name "io.github.pfeodrippe", :jar_name "supercollider-sys", :version "2026.12.29-e978fa5"}
-{:created 1798528928692, :description "Utils for writing more jank than C++.", :group_name "io.github.pfeodrippe", :jar_name "jankifier", :version "2026.12.29-e978fa5"}
-{:created 1798528935409, :description "Prove theorems about jank functions with Lean 4, in the same process and from the same REPL.", :group_name "io.github.pfeodrippe", :jar_name "jank2lean", :version "2026.12.29-e978fa5"}
-{:created 1798528942149, :description "Raft consensus for jank programs, its code proved in Lean 4.", :group_name "io.github.pfeodrippe", :jar_name "raft", :version "2026.12.29-e978fa5"}
-{:created 1798528948905, :description "A small replicated database for jank programs, its code proved in Lean 4.", :group_name "io.github.pfeodrippe", :jar_name "db", :version "2026.12.29-e978fa5"}
-{:created 1798528955730, :description "A window of cards (Dear ImGui) following a jank REPL: each evaluation drawn by what its value is.", :group_name "io.github.pfeodrippe", :jar_name "cards", :version "2026.12.29-e978fa5"}
-{:created 1798528962497, :description "Sound from jank: SuperCollider's server in the process (supercollider-sys), driven from the REPL.", :group_name "io.github.pfeodrippe", :jar_name "bomsom", :version "2026.12.29-e978fa5"}
-{:created 1798528969506, :description "bomsom's cards for the cards window: the server, its levels, a scope, a spectrum and the synths with their controls, drawn every frame.", :group_name "io.github.pfeodrippe", :jar_name "bomsom-viz", :version "2026.12.29-e978fa5"}
-{:created 1798529692256, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.2.458"}
-{:created 1798529707192, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.2.458"}
-{:created 1798531335952, :description "Queryable, Datahike-backed version control with Git compatibility.", :group_name "org.replikativ", :jar_name "geschichte", :version "0.1.107"}
-{:created 1798534552736, :description "Linux machines as immutable values, on gVisor, and programs in them whose effects are answered outside.", :group_name "org.replikativ", :jar_name "ableger", :version "0.1.42"}
-{:created 1798534557622, :description "Archives of Ableger's machines in any konserve store.", :group_name "org.replikativ", :jar_name "ableger-konserve", :version "0.1.42"}
 {:created 1798534562381, :description "Programs in Ableger's machines as Foerster models.", :group_name "org.replikativ", :jar_name "ableger-foerster", :version "0.1.42"}
 {:created 1798534567082, :description "Programs of Dvergr's rooms in Ableger's machines.", :group_name "org.replikativ", :jar_name "ableger-dvergr", :version "0.1.42"}
 {:created 1798536085781, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.2.460"}
@@ -254,3 +239,18 @@
 {:created 1798678800392, :description "A generic JDBC backend for konserve.", :group_name "org.replikativ", :jar_name "konserve-jdbc", :version "0.2.106"}
 {:created 1798678890535, :description "Konserve S3 Backend", :group_name "org.replikativ", :jar_name "konserve-s3", :version "0.1.51"}
 {:created 1798678913349, :description "Konserve GCS Backend", :group_name "org.replikativ", :jar_name "konserve-gcs", :version "0.1.26"}
+{:created 1798679254806, :description "Konserve RocksDB Backend", :group_name "org.replikativ", :jar_name "konserve-rocksdb", :version "0.2.31"}
+{:created 1798679262420, :description "SSRF-safe HTTP client for Clojure (JVM)", :group_name "io.github.sami-gor", :jar_name "clj-egress", :version "0.2.0"}
+{:created 1798679265335, :description "Azure Blob Storage backend for konserve", :group_name "org.replikativ", :jar_name "konserve-azure-blob", :version "0.1.9"}
+{:created 1798679384441, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2085"}
+{:created 1798679390559, :description "Konserve Redis Backend", :group_name "org.replikativ", :jar_name "konserve-redis", :version "0.1.34"}
+{:created 1798679405496, :description "Konserve DynamoDB Backend", :group_name "org.replikativ", :jar_name "konserve-dynamodb", :version "0.1.40"}
+{:created 1798679438193, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2085"}
+{:created 1798679452754, :description "Konserve GCS Backend", :group_name "org.replikativ", :jar_name "konserve-gcs", :version "0.1.27"}
+{:created 1798679522446, :description "A generic JDBC backend for konserve.", :group_name "org.replikativ", :jar_name "konserve-jdbc", :version "0.2.107"}
+{:created 1798679530437, :description "Konserve S3 Backend", :group_name "org.replikativ", :jar_name "konserve-s3", :version "0.1.52"}
+{:created 1798680022105, :description "Copy-on-write branching for Apache Lucene with Git-like semantics", :group_name "org.replikativ", :jar_name "scriptum", :version "0.1.39"}
+{:created 1798680325662, :description nil, :group_name "org.replikativ", :jar_name "konserve-lmdb", :version "0.1.28"}
+{:created 1798682446947, :description "Reusable Game Master runtime library for Intergraph", :group_name "ai.intergraph", :jar_name "game-master", :version "0.1.40"}
+{:created 1798682497110, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.3.469"}
+{:created 1798682512222, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.3.469"}
