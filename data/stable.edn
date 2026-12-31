@@ -1,12 +1,3 @@
-{:created 1798547932035, :description "edn bindings for the google-cloud-logging sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.logging", :version "3.47.0.2"}
-{:created 1798547940747, :description "edn bindings for the google-cloud-pubsub sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.pubsub", :version "1.164.0.2"}
-{:created 1798547949863, :description "edn bindings for the google-cloud-run sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.run", :version "0.106.0.2"}
-{:created 1798547958285, :description "edn bindings for the google-cloud-scheduler sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.scheduler", :version "2.106.0.1"}
-{:created 1798547966528, :description "edn bindings for the google-cloud-secretmanager sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.secretmanager", :version "2.106.0.1"}
-{:created 1798547975000, :description "edn bindings for the google-cloud-storage sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.storage", :version "2.82.0.2"}
-{:created 1798547983718, :description "edn bindings for the google-cloud-storage-control sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.storage-control", :version "2.82.0.3"}
-{:created 1798547992562, :description "edn bindings for the google-cloud-tasks sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.tasks", :version "2.106.0.2"}
-{:created 1798553814319, :description "Form state, validation and field arrays for Reagent.", :group_name "io.github.bangmodcloud", :jar_name "reagent-form", :version "0.10.0"}
 {:created 1798553820033, :description "Declarative HTTP/SSE API client for ClojureScript, with re-frame integration.", :group_name "io.github.bangmodcloud", :jar_name "reagent-http-api", :version "0.10.0"}
 {:created 1798553825325, :description "bidi + pushy routing for Reagent/re-frame single-page apps.", :group_name "io.github.bangmodcloud", :jar_name "reagent-router", :version "0.10.0"}
 {:created 1798553830001, :description "Pagination for Reagent tables whose markup you write yourself, over a loaded list or pages from a server.", :group_name "io.github.bangmodcloud", :jar_name "reagent-datatable", :version "0.10.0"}
@@ -254,3 +245,12 @@
 {:created 1798704002296, :description "Persistent vector database with version control for the JVM", :group_name "org.replikativ", :jar_name "proximum", :version "0.1.55"}
 {:created 1798704009070, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.3.471"}
 {:created 1798704024431, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.3.471"}
+{:created 1798704239632, :description "Spring AI VectorStore adapter for proximum", :group_name "org.replikativ", :jar_name "proximum-spring-ai", :version "0.1.55"}
+{:created 1798704245554, :description "LangChain4j EmbeddingStore adapter for proximum", :group_name "org.replikativ", :jar_name "proximum-langchain4j", :version "0.1.55"}
+{:created 1798705197064, :description "Linux machines as immutable values, on gVisor, and programs in them whose effects are answered outside.", :group_name "org.replikativ", :jar_name "ableger", :version "0.1.47"}
+{:created 1798705201847, :description "Archives of Ableger's machines in any konserve store.", :group_name "org.replikativ", :jar_name "ableger-konserve", :version "0.1.47"}
+{:created 1798705206422, :description "Programs in Ableger's machines as Foerster models.", :group_name "org.replikativ", :jar_name "ableger-foerster", :version "0.1.47"}
+{:created 1798705211131, :description "Programs of Dvergr's rooms in Ableger's machines.", :group_name "org.replikativ", :jar_name "ableger-dvergr", :version "0.1.47"}
+{:created 1798705216583, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.3.472"}
+{:created 1798705231458, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.3.472"}
+{:created 1798705357834, :description "Unified copy-on-write memory model protocols for heterogeneous storage systems", :group_name "org.replikativ", :jar_name "yggdrasil", :version "0.5.81"}
