@@ -1,24 +1,3 @@
-{:created 1798606765623, :description "Client for the Verdictan gateway and control-plane API", :group_name "org.clojars.helloverdictan", :jar_name "verdictan-clojure", :version "0.1.0"}
-{:created 1798606888601, :description "SuperCollider's server as a library (libscsynth), its UGen plugins and its C API, and its language (sclang), for jank.", :group_name "io.github.pfeodrippe", :jar_name "supercollider-sys", :version "2026.12.30-53c3d5a"}
-{:created 1798606895745, :description "Utils for writing more jank than C++.", :group_name "io.github.pfeodrippe", :jar_name "jankifier", :version "2026.12.30-53c3d5a"}
-{:created 1798606903266, :description "Prove theorems about jank functions with Lean 4, in the same process and from the same REPL.", :group_name "io.github.pfeodrippe", :jar_name "jank2lean", :version "2026.12.30-53c3d5a"}
-{:created 1798606910360, :description "Raft consensus for jank programs, its code proved in Lean 4.", :group_name "io.github.pfeodrippe", :jar_name "raft", :version "2026.12.30-53c3d5a"}
-{:created 1798606918135, :description "A small replicated database for jank programs, its code proved in Lean 4.", :group_name "io.github.pfeodrippe", :jar_name "db", :version "2026.12.30-53c3d5a"}
-{:created 1798607594302, :description "Reactive computation you can fork. Incremental reactive computation for Clojure/ClojureScript with cached spins, mutable signals, copy-on-write forking, and a typed delta algebra.", :group_name "org.replikativ", :jar_name "spindel", :version "0.2.239"}
-{:created 1798610112616, :description "Probabilistic inference in forkable worlds: SMC, particle MCMC, MCMC over traces, HMC blocks, variational inference and counterfactuals on spindel savepoints.", :group_name "org.replikativ", :jar_name "foerster", :version "0.2.172"}
-{:created 1798610186476, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.2.462"}
-{:created 1798610200991, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.2.462"}
-{:created 1798610409224, :description "SuperCollider's server as a library (libscsynth), its UGen plugins and its C API, and its language (sclang), for jank.", :group_name "io.github.pfeodrippe", :jar_name "supercollider-sys", :version "2026.12.30-7d941b5"}
-{:created 1798610416359, :description "Utils for writing more jank than C++.", :group_name "io.github.pfeodrippe", :jar_name "jankifier", :version "2026.12.30-7d941b5"}
-{:created 1798610423797, :description "Prove theorems about jank functions with Lean 4, in the same process and from the same REPL.", :group_name "io.github.pfeodrippe", :jar_name "jank2lean", :version "2026.12.30-7d941b5"}
-{:created 1798610430927, :description "Raft consensus for jank programs, its code proved in Lean 4.", :group_name "io.github.pfeodrippe", :jar_name "raft", :version "2026.12.30-7d941b5"}
-{:created 1798610437923, :description "A small replicated database for jank programs, its code proved in Lean 4.", :group_name "io.github.pfeodrippe", :jar_name "db", :version "2026.12.30-7d941b5"}
-{:created 1798610445193, :description "A window of cards (Dear ImGui) following a jank REPL: each evaluation drawn by what its value is.", :group_name "io.github.pfeodrippe", :jar_name "cards", :version "2026.12.30-7d941b5"}
-{:created 1798610452119, :description "Sound from jank: SuperCollider's server in the process (supercollider-sys), driven from the REPL.", :group_name "io.github.pfeodrippe", :jar_name "bomsom", :version "2026.12.30-7d941b5"}
-{:created 1798610458961, :description "bomsom's cards for the cards window: the server, its levels, a scope, a spectrum and the synths with their controls, drawn every frame.", :group_name "io.github.pfeodrippe", :jar_name "bomsom-viz", :version "2026.12.30-7d941b5"}
-{:created 1798610664886, :description "Clojure client for the Verdictan gateway and control-plane API", :group_name "org.clojars.helloverdictan", :jar_name "verdictan-clojure", :version "0.1.1"}
-{:created 1798610937335, :description nil, :group_name "org.replikativ", :jar_name "logging", :version "0.1.8"}
-{:created 1798611042324, :description "Zero-dependency Clojure library for inspecting binary portrait image headers (PNG, JPEG, WebP, GIF) and validating public visual-search source URLs.", :group_name "net.clojars.facelookup", :jar_name "portrait-source-check", :version "0.1.0"}
 {:created 1798612090248, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2083"}
 {:created 1798612137533, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.2.463"}
 {:created 1798612142227, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2083"}
@@ -254,3 +233,24 @@
 {:created 1798746933781, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-di", :version "0.5.7"}
 {:created 1798747047574, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-providers", :version "0.2.8"}
 {:created 1798747242406, :description nil, :group_name "io.github.hive-agi", :jar_name "modex-bb", :version "0.2.6"}
+{:created 1798747314222, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-yggdrasil-storage", :version "0.1.5"}
+{:created 1798747319192, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-weave", :version "0.5.2"}
+{:created 1798747623642, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-spi", :version "1.6.4"}
+{:created 1798748079030, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-cache", :version "0.2.2"}
+{:created 1798748112963, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-contracts", :version "0.3.2"}
+{:created 1798748162886, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-hot", :version "0.2.9"}
+{:created 1798748173518, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-datascript", :version "0.2.7"}
+{:created 1798748214749, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-datahike", :version "0.2.5"}
+{:created 1798748374900, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-logic", :version "0.2.2"}
+{:created 1798748382503, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-datalevin", :version "0.2.6"}
+{:created 1798748400154, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-ingest-kit", :version "0.2.6"}
+{:created 1798748470159, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-recife", :version "0.2.7"}
+{:created 1798748481126, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-schemas", :version "0.2.8"}
+{:created 1798748716662, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-system", :version "0.4.9"}
+{:created 1798748719031, :description nil, :group_name "io.github.hive-agi", :jar_name "milvus-clj", :version "0.3.3"}
+{:created 1798748740385, :description nil, :group_name "io.github.hive-agi", :jar_name "murmuration", :version "0.1.3"}
+{:created 1798750198155, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-license", :version "0.3.5"}
+{:created 1798750208245, :description nil, :group_name "io.github.hive-agi", :jar_name "bb-depsolve", :version "0.6.12"}
+{:created 1798750574550, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-addon", :version "1.1.19"}
+{:created 1798750857008, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-vessel", :version "0.2.8"}
+{:created 1798750897574, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-cabi", :version "0.1.2"}
