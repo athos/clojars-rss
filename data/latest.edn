@@ -1,7 +1,3 @@
-{:created 1798635380163, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.3.464"}
-{:created 1798635395846, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.3.464"}
-{:created 1798635786564, :description "Reactive computation you can fork. Incremental reactive computation for Clojure/ClojureScript with cached spins, mutable signals, copy-on-write forking, and a typed delta algebra.", :group_name "org.replikativ", :jar_name "spindel", :version "0.3.243"}
-{:created 1798636102015, :description "SuperCollider's server as a library (libscsynth), its UGen plugins and its C API, and its language (sclang), for jank.", :group_name "io.github.pfeodrippe", :jar_name "supercollider-sys", :version "2026.12.30-280fa97"}
 {:created 1798636107940, :description "Utils for writing more jank than C++.", :group_name "io.github.pfeodrippe", :jar_name "jankifier", :version "2026.12.30-280fa97"}
 {:created 1798636113950, :description "Prove theorems about jank functions with Lean 4, in the same process and from the same REPL.", :group_name "io.github.pfeodrippe", :jar_name "jank2lean", :version "2026.12.30-280fa97"}
 {:created 1798636119935, :description "Raft consensus for jank programs, its code proved in Lean 4.", :group_name "io.github.pfeodrippe", :jar_name "raft", :version "2026.12.30-280fa97"}
@@ -254,3 +250,7 @@
 {:created 1798773149238, :description nil, :group_name "org.clojars.lispyclouds", :jar_name "claxon", :version "1.7"}
 {:created 1798783014614, :description "clipper a high-performance, zero-dependency GeoIP solution for determine country of origin of a  given IP.", :group_name "org.clojars.jj", :jar_name "clipper", :version "1.0.14"}
 {:created 1798785307452, :description "Spindel RPC, signal sync and durable stream replication over Kabel", :group_name "org.replikativ", :jar_name "spindel-distributed", :version "0.1.68"}
+{:created 1798789566589, :description "Linux machines as immutable values, on gVisor, and programs in them whose effects are answered outside.", :group_name "org.replikativ", :jar_name "ableger", :version "0.1.48"}
+{:created 1798789571254, :description "Archives of Ableger's machines in any konserve store.", :group_name "org.replikativ", :jar_name "ableger-konserve", :version "0.1.48"}
+{:created 1798789575999, :description "Programs in Ableger's machines as Foerster models.", :group_name "org.replikativ", :jar_name "ableger-foerster", :version "0.1.48"}
+{:created 1798789580586, :description "Programs of Dvergr's rooms in Ableger's machines.", :group_name "org.replikativ", :jar_name "ableger-dvergr", :version "0.1.48"}
