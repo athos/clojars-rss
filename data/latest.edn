@@ -1,6 +1,3 @@
-{:created 1798678573853, :description "Persistent vector database with version control for the JVM", :group_name "org.replikativ", :jar_name "proximum", :version "0.1.54"}
-{:created 1798678637132, :description "Unified copy-on-write memory model protocols for heterogeneous storage systems", :group_name "org.replikativ", :jar_name "yggdrasil", :version "0.5.77"}
-{:created 1798678646678, :description "Spring AI VectorStore adapter for proximum", :group_name "org.replikativ", :jar_name "proximum-spring-ai", :version "0.1.54"}
 {:created 1798678655589, :description "LangChain4j EmbeddingStore adapter for proximum", :group_name "org.replikativ", :jar_name "proximum-langchain4j", :version "0.1.54"}
 {:created 1798678722367, :description "Konserve DynamoDB Backend", :group_name "org.replikativ", :jar_name "konserve-dynamodb", :version "0.1.39"}
 {:created 1798678732380, :description "Konserve Redis Backend", :group_name "org.replikativ", :jar_name "konserve-redis", :version "0.1.33"}
@@ -225,7 +222,6 @@
 {:created 1798831864899, :description nil, :group_name "io.github.hive-agi", :jar_name "cadence", :version "0.2.1"}
 {:created 1798831903538, :description "A log4j2 alternative to clojure.tools.logging.", :group_name "org.corfield", :jar_name "logging4j2", :version "1.0.15-SNAPSHOT"}
 {:created 1798832205685, :description nil, :group_name "io.github.hive-agi", :jar_name "hive-offload", :version "0.2.1"}
-{:created 1798832396964, :description "A Clojure wrapper for Java's structured concurrency.", :group_name "org.corfield", :jar_name "structured", :version "0.0.5-SNAPSHOT"}
 {:created 1798833715314, :description "Double-entry accounting kernel on datahike — schema, posting/balance/period semantics, tax engine, sealing/audit, bitemporal queries.", :group_name "org.replikativ", :jar_name "kontor", :version "0.1.45"}
 {:created 1798833972566, :description "A B-tree based persistent sorted set for Clojure and ClojureScript. Supports transients, custom comparators, fast iteration, efficient slices and reverse slices.", :group_name "org.replikativ", :jar_name "persistent-sorted-set", :version "0.5.158"}
 {:created 1798834382828, :description "kzre-clj-build-template", :group_name "top.kzre", :jar_name "kzre.session", :version "0.1.0"}
@@ -254,3 +250,7 @@
 {:created 1798849127686, :description "bomsom's cards for the cards window: the server, its levels, a scope, a spectrum and the synths with their controls, drawn every frame.", :group_name "io.github.pfeodrippe", :jar_name "bomsom-viz", :version "2027.01.02-543de09"}
 {:created 1798849565045, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.3.475"}
 {:created 1798849579858, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.3.475"}
+{:created 1798851950065, :description "Idiomatic Clojure wrapper over the official OpenAI Java SDK.", :group_name "net.clojars.savya", :jar_name "openai-clj", :version "1.11.0"}
+{:created 1798852554625, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.3.476"}
+{:created 1798852567979, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.3.476"}
+{:created 1798855216721, :description "A Clojure wrapper for Java's structured concurrency.", :group_name "org.corfield", :jar_name "structured", :version "0.0.5-SNAPSHOT"}
