@@ -1,22 +1,3 @@
-{:created 1798680022105, :description "Copy-on-write branching for Apache Lucene with Git-like semantics", :group_name "org.replikativ", :jar_name "scriptum", :version "0.1.39"}
-{:created 1798680325662, :description nil, :group_name "org.replikativ", :jar_name "konserve-lmdb", :version "0.1.28"}
-{:created 1798682446947, :description "Reusable Game Master runtime library for Intergraph", :group_name "ai.intergraph", :jar_name "game-master", :version "0.1.40"}
-{:created 1798682497110, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.3.469"}
-{:created 1798682512222, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.3.469"}
-{:created 1798685468161, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2086"}
-{:created 1798685521053, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2086"}
-{:created 1798686185104, :description "Durable cross-platform key-value store protocol with core.async.", :group_name "org.replikativ", :jar_name "konserve", :version "0.9.431"}
-{:created 1798687088648, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike", :version "0.8.2087"}
-{:created 1798687139032, :description "A durable datalog implementation adaptable for distribution.", :group_name "org.replikativ", :jar_name "datahike-http-server", :version "0.8.2087"}
-{:created 1798696471508, :description "A Clojure agentic programming framework — continuous-time collaborative multi-agent rooms.", :group_name "org.replikativ", :jar_name "dvergr", :version "0.3.470"}
-{:created 1798696486121, :description "Benchmark providers for dvergr's evaluation path: tau2 and BFCL, transcribed and checked against upstream.", :group_name "org.replikativ", :jar_name "dvergr-benchmarks", :version "0.3.470"}
-{:created 1798697863082, :description "Unified copy-on-write memory model protocols for heterogeneous storage systems", :group_name "org.replikativ", :jar_name "yggdrasil", :version "0.5.78"}
-{:created 1798700312721, :description "A B-tree based persistent sorted set for Clojure and ClojureScript. Supports transients, custom comparators, fast iteration, efficient slices and reverse slices.", :group_name "org.replikativ", :jar_name "persistent-sorted-set", :version "0.5.157"}
-{:created 1798701851046, :description "Unified copy-on-write memory model protocols for heterogeneous storage systems", :group_name "org.replikativ", :jar_name "yggdrasil", :version "0.5.79"}
-{:created 1798701971904, :description "SuperCollider's server as a library (libscsynth), its UGen plugins and its C API, and its language (sclang), for jank.", :group_name "io.github.pfeodrippe", :jar_name "supercollider-sys", :version "2026.12.31-64f7f5d"}
-{:created 1798701979749, :description "Utils for writing more jank than C++.", :group_name "io.github.pfeodrippe", :jar_name "jankifier", :version "2026.12.31-64f7f5d"}
-{:created 1798701987730, :description "Prove theorems about jank functions with Lean 4, in the same process and from the same REPL.", :group_name "io.github.pfeodrippe", :jar_name "jank2lean", :version "2026.12.31-64f7f5d"}
-{:created 1798701995563, :description "Raft consensus for jank programs, its code proved in Lean 4.", :group_name "io.github.pfeodrippe", :jar_name "raft", :version "2026.12.31-64f7f5d"}
 {:created 1798702003450, :description "A small replicated database for jank programs, its code proved in Lean 4.", :group_name "io.github.pfeodrippe", :jar_name "db", :version "2026.12.31-64f7f5d"}
 {:created 1798702011221, :description "A window of cards (Dear ImGui) following a jank REPL: each evaluation drawn by what its value is.", :group_name "io.github.pfeodrippe", :jar_name "cards", :version "2026.12.31-64f7f5d"}
 {:created 1798702019117, :description "Sound from jank: SuperCollider's server in the process (supercollider-sys), driven from the REPL.", :group_name "io.github.pfeodrippe", :jar_name "bomsom", :version "2026.12.31-64f7f5d"}
@@ -254,3 +235,22 @@
 {:created 1798881741758, :description "Brotli compression for Clojure and babashka", :group_name "org.babashka", :jar_name "brotli", :version "0.1.0"}
 {:created 1798881764006, :description "Zstandard compression for Clojure and babashka", :group_name "org.babashka", :jar_name "zstd", :version "0.1.1"}
 {:created 1798886456079, :description "deps.clj: a Clojure port of the clojure bash script", :group_name "borkdude", :jar_name "deps.clj", :version "1.12.8.1699-SNAPSHOT"}
+{:created 1798892207051, :description "Fast, portable CBOR serialization for Clojure and ClojureScript, in a format other languages can read.", :group_name "org.replikativ", :jar_name "boring", :version "0.1.47"}
+{:created 1798893084475, :description "global malli registry & utilities for gcp bindings", :group_name "com.github.pkpkpk", :jar_name "gcp.global", :version "2027.01.02.113212"}
+{:created 1798893092854, :description "edn bindings for the google-cloud-artifact-registry sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.artifact-registry", :version "1.105.0.3"}
+{:created 1798893101285, :description "edn bindings for the google-cloud-bigquery sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.bigquery", :version "2.80.0.3"}
+{:created 1798893109666, :description "edn bindings for the google-cloud-build sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.cloudbuild", :version "3.108.0.0"}
+{:created 1798893117481, :description "edn bindings for the google-cloud-developer-knowledge sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.developer-knowledge", :version "0.14.0.3"}
+{:created 1798893126467, :description "edn bindings for the google-genai sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.genai", :version "2.12.0.4"}
+{:created 1798893134731, :description "edn bindings for the google-iam-admin sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.iam-admin", :version "3.101.0.3"}
+{:created 1798893142965, :description "edn bindings for the google-cloud-iamcredentials sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.iam-credentials", :version "2.106.0.3"}
+{:created 1798893152421, :description "edn bindings for the google-iam-policy sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.iam-policy", :version "1.103.0.4"}
+{:created 1798893161009, :description "edn bindings for the google-cloud-logging sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.logging", :version "3.47.0.3"}
+{:created 1798893170579, :description "edn bindings for the google-cloud-pubsub sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.pubsub", :version "1.164.0.3"}
+{:created 1798893179538, :description "edn bindings for the google-cloud-run sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.run", :version "0.106.0.3"}
+{:created 1798893187594, :description "edn bindings for the google-cloud-scheduler sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.scheduler", :version "2.106.0.2"}
+{:created 1798893195799, :description "edn bindings for the google-cloud-secretmanager sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.secretmanager", :version "2.106.0.2"}
+{:created 1798893204277, :description "edn bindings for the google-cloud-storage sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.storage", :version "2.82.0.3"}
+{:created 1798893212679, :description "edn bindings for the google-cloud-storage-control sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.storage-control", :version "2.82.0.4"}
+{:created 1798893221267, :description "edn bindings for the google-cloud-tasks sdk", :group_name "com.github.pkpkpk", :jar_name "gcp.tasks", :version "2.106.0.3"}
+{:created 1798893272030, :description "Brotli compression for Clojure and babashka", :group_name "org.babashka", :jar_name "brotli", :version "0.1.1"}
